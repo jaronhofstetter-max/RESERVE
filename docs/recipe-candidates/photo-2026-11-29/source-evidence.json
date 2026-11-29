@@ -1,0 +1,56 @@
+{
+  "reviewedAt": "2026-11-29",
+  "scope": "Photo addition to existing RESERVE recipe plus correction of a missing celery allergen. No external recipe text imported.",
+  "recipe": {
+    "id": "ragu-alla-bolognese",
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/8c7da15400753e7e0c1e50442fabbbc007b3a881/data/quality-batch-italian-v1.json",
+    "externalTextLicense": null,
+    "note": "Vorhandener RESERVE-Text. Keine neue Textübernahme oder Lizenzbehauptung. Zutaten, Schritte, Portionen und Nährwertschätzungen bleiben unverändert. Sellerie wird als Allergen ergänzt, weil die Zutaten bereits 60 g Stangensellerie enthalten."
+  },
+  "photo": {
+    "recipeId": "ragu-alla-bolognese",
+    "path": "assets/recipe-photos/ragu-alla-bolognese.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ragu%27alla_bolognese.jpg",
+    "author": "T.SASAKI (Tameumaken)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Ragu'alla bolognese",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional auf 700 × 526 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert.",
+    "review": "Serviervorschlag: Ragù alla Bolognese mit Tagliatelle und Kräutern. Das RESERVE-Rezept beschreibt die Sauce; abgebildete Pasta und Garnitur sind nicht Bestandteil seiner Zutaten, Allergene oder Nährwertschätzung. Genaue Rezeptur und Portionsgrösse des Fotos sind nicht belegt.",
+    "reviewedAt": "2026-11-29",
+    "originalPhotoUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ragu%27alla_bolognese.jpg",
+    "originalPhotoSha256": "92842f8455d56ebcc1826f300c4d39780c28b60bda0b700c2940f228ad088f45"
+  },
+  "licenseEvidence": {
+    "url": "https://commons.wikimedia.org/w/index.php?title=File:Ragu%27alla_bolognese.jpg&oldid=980074214",
+    "author": "T.SASAKI (Tameumaken)",
+    "ownWork": true,
+    "descriptionDate": "2019-09-01",
+    "exifDate": "2019-09-04",
+    "dateNote": "Beschreibung und Kamera-EXIF unterscheiden sich um drei Tage; beide Angaben dokumentiert, keine genaue Aufnahmedatumsbehauptung.",
+    "uploadDate": "2021-03-01",
+    "camera": "Panasonic DMC-GX7MK2",
+    "originalDimensions": [
+      4592,
+      3448
+    ],
+    "originalSha1": "f9b9495c0d66b9c339ce475681898ec5251f3774",
+    "license": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true,
+    "creditProvided": "Ragu'alla bolognese · T.SASAKI (Tameumaken) · Wikimedia Commons · CC BY-SA 4.0; Quelle, Lizenzlink und Anpassungen in den Bildnachweisen.",
+    "localDerivativeLicense": "CC BY-SA 4.0, ohne zusätzliche Einschränkungen.",
+    "sourceReview": "Commons-Originaldateiseite und permanenter Stand direkt gelesen. Eigenes Werk des Fotografen, historische Aufnahme von 2019 und Upload 2021 mit Kamera-EXIF. Originaldownload visuell geprüft und SHA-1 mit Commons abgeglichen; keine KI-generierte Abbildung."
+  },
+  "otherSources": {
+    "chuchitisch": "Originalseite am 29.11.2026 nicht erreichbar (Timeout); kein neuer Import.",
+    "pexels": "Aktuelle Original-Lizenzseite direkt geprüft; gewählt wurde eine eindeutige Ragù-Aufnahme auf Commons.",
+    "notSelected": "Spaghetti Bolognese Lokal K.jpg: Autorentext nennt CC BY-SA 4.0, Lizenzvorlage CC BY-SA 3.0. Wegen widersprüchlicher Versionsangaben nicht ausgewählt."
+  }
+}
