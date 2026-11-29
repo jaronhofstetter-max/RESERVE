@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-11-28",
+  "reviewedAt": "2026-11-29",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1026,6 +1026,23 @@
       "reviewedAt": "2026-11-28",
       "originalPhotoUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Couscous_with_Roasted_Vegetables_%26_Feta.jpg",
       "originalPhotoSha256": "98e29c494d0a13f218829918526476af6263c7435598eecbb7b5ebab72f379c6"
+    },
+    {
+      "recipeId": "ragu-alla-bolognese",
+      "path": "assets/recipe-photos/ragu-alla-bolognese.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ragu%27alla_bolognese.jpg",
+      "author": "T.SASAKI (Tameumaken)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Ragu'alla bolognese",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Proportional auf 700 × 526 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert.",
+      "review": "Serviervorschlag: Ragù alla Bolognese mit Tagliatelle und Kräutern. Das RESERVE-Rezept beschreibt die Sauce; abgebildete Pasta und Garnitur sind nicht Bestandteil seiner Zutaten, Allergene oder Nährwertschätzung. Genaue Rezeptur und Portionsgrösse des Fotos sind nicht belegt.",
+      "reviewedAt": "2026-11-29",
+      "originalPhotoUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ragu%27alla_bolognese.jpg",
+      "originalPhotoSha256": "92842f8455d56ebcc1826f300c4d39780c28b60bda0b700c2940f228ad088f45"
     }
   ]
 }
