@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-11-29",
+  "reviewedAt": "2026-11-30",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1043,6 +1043,23 @@
       "reviewedAt": "2026-11-29",
       "originalPhotoUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ragu%27alla_bolognese.jpg",
       "originalPhotoSha256": "92842f8455d56ebcc1826f300c4d39780c28b60bda0b700c2940f228ad088f45"
+    },
+    {
+      "recipeId": "spinat-ruehrei",
+      "path": "assets/recipe-photos/spinat-ruehrei.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Potatoes,_Spinach_%26_Scrambled_Eggs_(4419885608).jpg",
+      "author": "Katrin Gilger",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Potatoes, Spinach & Scrambled Eggs",
+      "provider": "Wikimedia Commons / Flickr",
+      "adaptation": "Proportional auf 700 × 467 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert.",
+      "review": "Serviervorschlag: Rührei mit separat angerichtetem Spinat und zusätzlichen Kartoffeln. Im RESERVE-Rezept wird der Spinat in das Rührei eingerührt; Kartoffeln sind nicht enthalten. Genaue Bildrezeptur und Portionsgrösse sind nicht belegt. Beilagen und mögliche weitere Fotozutaten sind nicht Bestandteil der Zutaten-, Allergen- oder Nährwertangaben des Rezepts.",
+      "reviewedAt": "2026-11-30",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Potatoes%2C_Spinach_%26_Scrambled_Eggs_%284419885608%29.jpg",
+      "originalPhotoSha256": "8ea318303bc56fc253baa18a771382296f388554f3c1ee1ddca435f417134328"
     }
   ]
 }
