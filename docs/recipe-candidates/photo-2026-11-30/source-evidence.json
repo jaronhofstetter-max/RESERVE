@@ -1,0 +1,53 @@
+{
+  "reviewedAt": "2026-11-30",
+  "scope": "Photo addition to existing RESERVE recipe. No external recipe text imported.",
+  "recipe": {
+    "id": "spinat-ruehrei",
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/9e08d77634b3242326c23476e9556814ff335aab/data/quality-batch-01.json",
+    "externalTextLicense": null,
+    "note": "Vorhandener RESERVE-Text; keine neue Textübernahme oder Lizenzbehauptung. Zutaten, Schritte, Portionen, Allergene und Nährwertschätzungen unverändert."
+  },
+  "photo": {
+    "recipeId": "spinat-ruehrei",
+    "path": "assets/recipe-photos/spinat-ruehrei.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Potatoes,_Spinach_%26_Scrambled_Eggs_(4419885608).jpg",
+    "author": "Katrin Gilger",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Potatoes, Spinach & Scrambled Eggs",
+    "provider": "Wikimedia Commons / Flickr",
+    "adaptation": "Proportional auf 700 × 467 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert.",
+    "review": "Serviervorschlag: Rührei mit separat angerichtetem Spinat und zusätzlichen Kartoffeln. Im RESERVE-Rezept wird der Spinat in das Rührei eingerührt; Kartoffeln sind nicht enthalten. Genaue Bildrezeptur und Portionsgrösse sind nicht belegt. Beilagen und mögliche weitere Fotozutaten sind nicht Bestandteil der Zutaten-, Allergen- oder Nährwertangaben des Rezepts.",
+    "reviewedAt": "2026-11-30",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Potatoes%2C_Spinach_%26_Scrambled_Eggs_%284419885608%29.jpg",
+    "originalPhotoSha256": "8ea318303bc56fc253baa18a771382296f388554f3c1ee1ddca435f417134328"
+  },
+  "licenseEvidence": {
+    "url": "https://commons.wikimedia.org/w/index.php?oldid=1121902566&title=File:Potatoes,_Spinach_%26_Scrambled_Eggs_(4419885608).jpg",
+    "originalAuthorPage": "https://www.flickr.com/photos/diekatrin/4419885608/",
+    "author": "Katrin Gilger",
+    "photoDate": "2010-03-09",
+    "uploadToCommons": "2020-05-07",
+    "camera": "Canon EOS 400D DIGITAL",
+    "originalDimensions": [
+      2816,
+      1880
+    ],
+    "license": "Creative Commons Attribution-ShareAlike 2.0 Generic",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.de",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true,
+    "creditProvided": "Potatoes, Spinach & Scrambled Eggs · Katrin Gilger · Wikimedia Commons / Flickr · CC BY-SA 2.0; Quelle, Lizenzlink und Anpassungen in den Bildnachweisen.",
+    "localDerivativeLicense": "CC BY-SA 2.0, ohne zusätzliche Einschränkungen.",
+    "sourceReview": "Commons-Dateiseite und permanenter Stand direkt gelesen. Flickr-Originalseite direkt geöffnet, Lizenzlink verweist auf CC BY-SA 2.0. Commons bestätigt Flickr-Lizenzprüfung vom 07.05.2020. Historisches Kamerafoto von 2010, Download visuell geprüft; keine KI-generierte Abbildung."
+  },
+  "localPhotoSha256": "c0465d0fabf34c8f8c2c02263902789cdfdb6689e801026bfa56b9003c87a448",
+  "otherSources": {
+    "chuchitisch": "Originalseite am 30.11.2026 mit 502 nicht erreichbar; kein Import.",
+    "pexels": "Original-Lizenzseite direkt geprüft. Gewählt wurde ein historisches, eindeutig beschriebenes Commons-/Flickr-Foto."
+  }
+}
