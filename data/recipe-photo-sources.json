@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-11-30",
+  "reviewedAt": "2026-12-01",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1060,6 +1060,23 @@
       "reviewedAt": "2026-11-30",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Potatoes%2C_Spinach_%26_Scrambled_Eggs_%284419885608%29.jpg",
       "originalPhotoSha256": "8ea318303bc56fc253baa18a771382296f388554f3c1ee1ddca435f417134328"
+    },
+    {
+      "recipeId": "frittata-zucchine",
+      "path": "assets/recipe-photos/frittata-zucchine.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:-2019-08-09_Courgette,_spring_onion_and_cheese_melt_fritter,_Cromer.JPG",
+      "author": "Kolforn (Wikimedia)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Courgette, spring onion and cheese melt frittata, Cromer",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Proportional auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert.",
+      "review": "Serviervorschlag: Zucchini-Frittata mit Frühlingszwiebeln und Käse. Das RESERVE-Rezept verwendet Zwiebel und Parmesan; Käseart, weitere Fotozutaten und Portionsgrösse sind nicht belegt. Bildrezeptur und Anrichtung können abweichen; die Rezeptzutaten, Allergene und Nährwertschätzung beschreiben ausschliesslich die RESERVE-Fassung.",
+      "reviewedAt": "2026-12-01",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/-2019-08-09_Courgette%2C_spring_onion_and_cheese_melt_fritter%2C_Cromer.JPG",
+      "originalPhotoSha256": "20624719848cc4a09396a2b1ce67d4328e80182b076e12f05b58703abc92fe86"
     }
   ]
 }
