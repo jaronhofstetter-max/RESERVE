@@ -1,0 +1,56 @@
+{
+  "reviewedAt": "2026-12-01",
+  "scope": "Photograph added to existing recipe; no external recipe text imported.",
+  "recipe": {
+    "id": "frittata-zucchine",
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/dcf6a838961cafbf08a1a7686d772153cb3a65a1/data/quality-batch-italian-v1-part2.json",
+    "externalTextLicense": null,
+    "note": "Bestehender RESERVE-Text; keine neue Textübernahme oder Lizenzbehauptung. Zutaten, Schritte, Portionen, Allergene und Nährwertschätzungen unverändert."
+  },
+  "photo": {
+    "recipeId": "frittata-zucchine",
+    "path": "assets/recipe-photos/frittata-zucchine.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:-2019-08-09_Courgette,_spring_onion_and_cheese_melt_fritter,_Cromer.JPG",
+    "author": "Kolforn (Wikimedia)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Courgette, spring onion and cheese melt frittata, Cromer",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert.",
+    "review": "Serviervorschlag: Zucchini-Frittata mit Frühlingszwiebeln und Käse. Das RESERVE-Rezept verwendet Zwiebel und Parmesan; Käseart, weitere Fotozutaten und Portionsgrösse sind nicht belegt. Bildrezeptur und Anrichtung können abweichen; die Rezeptzutaten, Allergene und Nährwertschätzung beschreiben ausschliesslich die RESERVE-Fassung.",
+    "reviewedAt": "2026-12-01",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/-2019-08-09_Courgette%2C_spring_onion_and_cheese_melt_fritter%2C_Cromer.JPG",
+    "originalPhotoSha256": "20624719848cc4a09396a2b1ce67d4328e80182b076e12f05b58703abc92fe86"
+  },
+  "licenseEvidence": {
+    "url": "https://commons.wikimedia.org/w/index.php?oldid=734518387&title=File:-2019-08-09_Courgette,_spring_onion_and_cheese_melt_fritter,_Cromer.JPG",
+    "author": "Kolforn (Wikimedia)",
+    "ownWork": true,
+    "photoDate": "2019-08-09",
+    "uploadDate": "2019-08-09",
+    "camera": "Canon PowerShot SX430 IS",
+    "originalDimensions": [
+      5152,
+      3864
+    ],
+    "originalSha1": "67172df341c1386c39abba096d3ced6d3d1db0a2",
+    "license": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true,
+    "creditProvided": "Courgette, spring onion and cheese melt frittata, Cromer · Kolforn (Wikimedia) · Wikimedia Commons · CC BY-SA 4.0; Quelle, Lizenzlink und Anpassungen in den Bildnachweisen.",
+    "localDerivativeLicense": "CC BY-SA 4.0, ohne zusätzliche Einschränkungen.",
+    "sourceReview": "Commons-Originaldateiseite und permanenter Stand direkt gelesen. Historisches eigenes Kamerafoto von 2019, SHA-1 des Downloads stimmt mit Commons überein. Lokal visuell geprüft; keine KI-generierte Abbildung.",
+    "additionalPermissions": "Die Seite bietet zusätzlich eine Attribution-only-Freigabe an. Für RESERVE wird ausdrücklich CC BY-SA 4.0 gewählt und erfüllt. Die Bitte um eine E-Mail ist als freiwillige Bitte formuliert; keine Kontaktaufnahme erfolgt."
+  },
+  "localPhotoSha256": "8788fbfaf0a6395adc4ed129f49defbc190a5261736652b4a5e12dd238a75991",
+  "otherSources": {
+    "chuchitisch": "Originalseite am 01.12.2026 nicht erreichbar (Timeout); kein Import.",
+    "pexels": "Original-Lizenzseite direkt geprüft; ausgewählt wurde ein auf Commons klar als Zucchini-Frittata beschriebenes historisches Foto.",
+    "notSelected": "Frittata.jpg von Fir0002: CC-Lizenz enthält NC; die alternative GFDL 1.2 wird nicht für diesen Import eingesetzt. Frittata slice.jpg zeigt Spinat statt Zucchini und wurde nicht ausgewählt."
+  }
+}
