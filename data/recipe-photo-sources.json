@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-01",
+  "reviewedAt": "2026-12-02",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1077,6 +1077,23 @@
       "reviewedAt": "2026-12-01",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/-2019-08-09_Courgette%2C_spring_onion_and_cheese_melt_fritter%2C_Cromer.JPG",
       "originalPhotoSha256": "20624719848cc4a09396a2b1ce67d4328e80182b076e12f05b58703abc92fe86"
+    },
+    {
+      "recipeId": "apfel-porridge",
+      "path": "assets/recipe-photos/apfel-porridge.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Apple_cinnamon_oatmeal.jpg",
+      "author": "Shisma",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Apple cinnamon oatmeal",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Proportional auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert.",
+      "review": "Serviervorschlag: Apfel-Porridge mit Zimt und zusätzlicher Garnitur. Das RESERVE-Rezept enthält Haferflocken, Haferdrink und Apfel; Zimt und Foto-Garnitur gehören nicht zu seinen Zutaten oder Nährwerten. Flüssigkeit, Garniturzutaten und Portionsgrösse des Fotos sind nicht belegt; die Aufnahme belegt keine vegane oder allergenfreie Zubereitung. Rezeptzutaten und Allergene beschreiben ausschliesslich die RESERVE-Fassung.",
+      "reviewedAt": "2026-12-02",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Apple_cinnamon_oatmeal.jpg",
+      "originalPhotoSha256": "1be714be48bae9952a06f13381aacaa2eff754c1052ba76c7153b5c70ec5294d"
     }
   ]
 }
