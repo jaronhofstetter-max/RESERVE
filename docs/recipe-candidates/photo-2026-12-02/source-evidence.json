@@ -1,0 +1,54 @@
+{
+  "reviewedAt": "2026-12-02",
+  "scope": "Photograph added to existing recipe; no external recipe text imported.",
+  "recipe": {
+    "id": "apfel-porridge",
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/421f70d75e5f158c41e98edb56aea05155902137/data/recipes.json",
+    "externalTextLicense": null,
+    "note": "Vorhandener RESERVE-Text; keine neue Textübernahme oder Lizenzbehauptung. Zutaten, Schritte, Portionen, Allergene und Nährwertschätzungen bleiben unverändert."
+  },
+  "photo": {
+    "recipeId": "apfel-porridge",
+    "path": "assets/recipe-photos/apfel-porridge.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_cinnamon_oatmeal.jpg",
+    "author": "Shisma",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Apple cinnamon oatmeal",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert.",
+    "review": "Serviervorschlag: Apfel-Porridge mit Zimt und zusätzlicher Garnitur. Das RESERVE-Rezept enthält Haferflocken, Haferdrink und Apfel; Zimt und Foto-Garnitur gehören nicht zu seinen Zutaten oder Nährwerten. Flüssigkeit, Garniturzutaten und Portionsgrösse des Fotos sind nicht belegt; die Aufnahme belegt keine vegane oder allergenfreie Zubereitung. Rezeptzutaten und Allergene beschreiben ausschliesslich die RESERVE-Fassung.",
+    "reviewedAt": "2026-12-02",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Apple_cinnamon_oatmeal.jpg",
+    "originalPhotoSha256": "1be714be48bae9952a06f13381aacaa2eff754c1052ba76c7153b5c70ec5294d"
+  },
+  "licenseEvidence": {
+    "url": "https://commons.wikimedia.org/w/index.php?oldid=1101909398&title=File:Apple_cinnamon_oatmeal.jpg",
+    "author": "Shisma",
+    "ownWork": true,
+    "photoDate": "2020-02-27",
+    "uploadDate": "2021-02-24",
+    "originalDimensions": [
+      4032,
+      3024
+    ],
+    "originalSha1": "9ffdc90e9b5eeed827008e72e1b6cd2a615e4773",
+    "license": "Creative Commons Attribution 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.de",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": false,
+    "creditProvided": "Apple cinnamon oatmeal · Shisma · Wikimedia Commons · CC BY 4.0; Quelle, Lizenzlink und Anpassungen in den Bildnachweisen.",
+    "localDerivativeLicense": "CC BY 4.0; keine zusätzlichen Einschränkungen.",
+    "sourceReview": "Originaldateiseite und permanenter Stand direkt gelesen. Eigenes historisches Foto mit Kamera-EXIF von 2020 und Upload 2021. Download visuell geprüft und SHA-1 abgeglichen; keine KI-generierte Abbildung. Standortangaben werden nicht übernommen; Metadaten der lokalen Bilddatei entfernt."
+  },
+  "localPhotoSha256": "31b62ea598975377b3407d6beeab9eb751dd629ed79c369301392bdb3ad1bee8",
+  "otherSources": {
+    "chuchitisch": "Originalseite am 02.12.2026 beim Direktaufruf nicht erreichbar (Timeout); kein Import.",
+    "pexels": "Aktuelle Original-Lizenzseite direkt gelesen; gewählt wurde ein historisches, ausdrücklich als Apfel-Porridge beschriebenes Commons-Foto.",
+    "notSelected": "Apple oatmeal.jpg: ebenfalls CC BY 4.0, aber nicht für einen weiteren nahezu identischen Import ausgewählt. Porridge Apfel-Rosine 1.jpg enthält laut Quelle Rum-Rosinen und wurde für dieses einfache Frühstück nicht ausgewählt."
+  }
+}
