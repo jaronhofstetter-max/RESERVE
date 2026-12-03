@@ -1,0 +1,55 @@
+{
+  "reviewedAt": "2026-12-03",
+  "scope": "Photograph added to existing recipe; no external recipe text imported.",
+  "recipe": {
+    "id": "porridge-banane",
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/c3af6d7679269e0194275bd55e08c43730997716/data/recipes.json",
+    "externalTextLicense": null,
+    "note": "Vorhandener RESERVE-Text; keine neue Textübernahme oder Lizenzbehauptung. Zutaten, Schritte, Portionen, Allergene und Nährwertschätzungen bleiben unverändert."
+  },
+  "photo": {
+    "recipeId": "porridge-banane",
+    "path": "assets/recipe-photos/porridge-banane.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Banana_oatmeal_2.jpg",
+    "author": "Shisma",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Banana oatmeal 2",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert.",
+    "review": "Serviervorschlag: Bananen-Porridge mit zusätzlichem Guss und möglicher weiterer Garnitur. Das RESERVE-Rezept enthält Haferflocken, Banane und Haferdrink; der abgebildete Guss gehört nicht zu seinen Zutaten oder Nährwerten. Flüssigkeit, Guss, weitere Fotozutaten und Portionsgrösse sind nicht belegt. Das Foto belegt keine vegane oder allergenfreie Zubereitung; Zutaten- und Allergenangaben beschreiben ausschliesslich die RESERVE-Fassung.",
+    "reviewedAt": "2026-12-03",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Banana_oatmeal_2.jpg",
+    "originalPhotoSha256": "413f37836dbdf0cf6bd5856a7c0876c10f02efd2f948a4aa7bd3ff79f9795efd"
+  },
+  "licenseEvidence": {
+    "url": "https://commons.wikimedia.org/w/index.php?oldid=1090708521&title=File:Banana_oatmeal_2.jpg",
+    "author": "Shisma",
+    "ownWork": true,
+    "photoDate": "2020-08-03",
+    "uploadDate": "2021-02-24",
+    "originalDimensions": [
+      4032,
+      3024
+    ],
+    "originalSha1": "5c59d2dfc629678602479ca02f42c9d56ba6c707",
+    "license": "Creative Commons Attribution 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.de",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": false,
+    "creditProvided": "Banana oatmeal 2 · Shisma · Wikimedia Commons · CC BY 4.0; Quelle, Lizenzlink und Anpassungen in den Bildnachweisen.",
+    "localDerivativeLicense": "CC BY 4.0; keine zusätzlichen Einschränkungen.",
+    "sourceReview": "Originaldateiseite und permanenter Stand direkt gelesen. Eigenes historisches Foto mit Kamera-EXIF von 2020 und Upload 2021. Download visuell geprüft und SHA-1 abgeglichen; keine KI-generierte Abbildung. Standortangaben nicht übernommen, Metadaten der lokalen Bilddatei entfernt."
+  },
+  "localPhotoSha256": "45a5e26048c2af4bae9070ca83ad7eae8e29f1f7d63df9eb8db59aad2e249672",
+  "otherSources": {
+    "chuchitisch": "Originalseite am 03.12.2026 beim Direktaufruf nicht zugänglich; kein Import.",
+    "pexels": "Aktuelle Original-Lizenzseite direkt gelesen; ausgewählt wurde ein historisches, ausdrücklich als Bananen-Porridge beschriebenes Commons-Foto.",
+    "wikibooks": "Milchreis-Originalseite direkt geöffnet, aber Rezept bereits am 15.10.2026 importiert; übersprungen.",
+    "notSelected": "Banana oatmeal.jpg: ebenfalls geprüft, keine zweite nahezu identische Bildzuordnung angelegt."
+  }
+}
