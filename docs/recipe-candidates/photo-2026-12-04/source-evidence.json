@@ -1,0 +1,54 @@
+{
+  "reviewedAt": "2026-12-04",
+  "scope": "Photograph added to existing recipe; no external recipe text imported.",
+  "recipe": {
+    "id": "kichererbsen-curry-reis",
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/ecb8a76b67c2550ef956ff38328499a6836e5ebb/data/quality-batch-03.json",
+    "externalTextLicense": null,
+    "note": "Bestehender RESERVE-Text; keine neue Textübernahme oder Lizenzbehauptung. Zutaten, Schritte, Portionen, Allergene und Nährwertschätzungen bleiben unverändert."
+  },
+  "photo": {
+    "recipeId": "kichererbsen-curry-reis",
+    "path": "assets/recipe-photos/kichererbsen-curry-reis.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Chole_Chawal.jpg",
+    "author": "Prarthita Jain",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Chole Chawal",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional auf 525 × 700 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert.",
+    "review": "Serviervorschlag: Chole Chawal, eine verwandte Kichererbsen-Zubereitung mit Reis, separat angerichteter roher Zwiebel, Chili und Pickle. Die RESERVE-Fassung gart die Zwiebel im Curry und enthält weder Chili noch Pickle als Beilage. Genaue Foto-Rezeptur und Portionsgrösse sind nicht belegt; Beilagen und weitere Fotozutaten sind nicht Teil der Zutaten-, Allergen- oder Nährwertangaben des Rezepts.",
+    "reviewedAt": "2026-12-04",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Chole_Chawal.jpg",
+    "originalPhotoSha256": "c41239f372f2c98d75599fe5bdf330a04091763b40880010ec5de671d9941a0e"
+  },
+  "licenseEvidence": {
+    "url": "https://commons.wikimedia.org/w/index.php?oldid=857582787&title=File:Chole_Chawal.jpg",
+    "author": "Prarthita Jain",
+    "ownWork": true,
+    "sourceDate": "2015-06-15",
+    "uploadDate": "2015-06-15",
+    "originalDimensions": [
+      960,
+      1280
+    ],
+    "originalSha1": "61fcd68239e6442bb36bf316339674cd237c7cfc",
+    "license": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true,
+    "creditProvided": "Chole Chawal · Prarthita Jain · Wikimedia Commons · CC BY-SA 4.0; Quelle, Lizenzlink und Anpassungen in den Bildnachweisen.",
+    "localDerivativeLicense": "CC BY-SA 4.0; keine zusätzlichen Einschränkungen.",
+    "sourceReview": "Originaldateiseite und permanenter Stand direkt gelesen. Eigenes Foto des Autorenkontos, historischer Upload zum Fotowettbewerb Wiki Loves Food 2015. Originaldownload visuell geprüft, SHA-1 mit Commons abgeglichen; keine KI-generierte Abbildung."
+  },
+  "localPhotoSha256": "58b64c9a516675195dbd6528d3de194c9a712e2db8511ebebb81daeb13ff70de",
+  "otherSources": {
+    "chuchitisch": "Originalseite am 04.12.2026 beim Direktaufruf nicht zugänglich; kein Import.",
+    "pexels": "Aktuelle Original-Lizenzseite direkt geprüft. Gewählt wurde eine historisch belegte Aufnahme von Kichererbsen und Reis.",
+    "otherCommons": "Weitere Curry-Fotografien geprüft. Die ausgewählte Aufnahme zeigt beide Hauptbestandteile; keine weiteren Importe oder Doppelzuordnungen."
+  }
+}
