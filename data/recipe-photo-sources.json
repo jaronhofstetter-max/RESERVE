@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-04",
+  "reviewedAt": "2026-12-05",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1128,6 +1128,23 @@
       "reviewedAt": "2026-12-04",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Chole_Chawal.jpg",
       "originalPhotoSha256": "c41239f372f2c98d75599fe5bdf330a04091763b40880010ec5de671d9941a0e"
+    },
+    {
+      "recipeId": "kichererbsen-spinat-curry",
+      "path": "assets/recipe-photos/kichererbsen-spinat-curry.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Spinach-Chickpea_Curry_(3117324894).jpg",
+      "author": "Kari Sullivan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Spinach-Chickpea Curry",
+      "provider": "Wikimedia Commons / Flickr",
+      "adaptation": "Proportional auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert.",
+      "review": "Serviervorschlag: Kichererbsen-Spinat-Curry mit zusätzlicher Beilage und Kräutergarnitur. Die Beilage ist in der Quelle nicht näher bezeichnet und wird nicht als der Reis des RESERVE-Rezepts ausgegeben. Genaue Foto-Rezeptur, weitere Zutaten und Portionsgrösse sind nicht belegt. Die Zutaten-, Allergen- und Nährwertangaben beschreiben ausschliesslich die RESERVE-Fassung; die Aufnahme belegt keine allergenfreie Zubereitung.",
+      "reviewedAt": "2026-12-05",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Spinach-Chickpea_Curry_%283117324894%29.jpg",
+      "originalPhotoSha256": "1fe1caa1a303d5933666e38d31b6da7ff59e3ed9f1bdad9673ddffd413b30fb2"
     }
   ]
 }
