@@ -1,0 +1,55 @@
+{
+  "reviewedAt": "2026-12-05",
+  "scope": "Photograph added to existing recipe; no external recipe text imported.",
+  "recipe": {
+    "id": "kichererbsen-spinat-curry",
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/aa99e4c993ede1888b4e6e26abab84ee2c17e2e0/data/quality-batch-07.json",
+    "externalTextLicense": null,
+    "note": "Bestehender RESERVE-Text; keine neue Textübernahme oder Lizenzbehauptung. Qualitätscharge 07 ersetzt die ältere gleichnamige ID aus Charge 05 und enthält Reis. Zutaten, Schritte, Portionen, Allergene und Nährwertschätzungen bleiben unverändert."
+  },
+  "photo": {
+    "recipeId": "kichererbsen-spinat-curry",
+    "path": "assets/recipe-photos/kichererbsen-spinat-curry.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Spinach-Chickpea_Curry_(3117324894).jpg",
+    "author": "Kari Sullivan",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Spinach-Chickpea Curry",
+    "provider": "Wikimedia Commons / Flickr",
+    "adaptation": "Proportional auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert.",
+    "review": "Serviervorschlag: Kichererbsen-Spinat-Curry mit zusätzlicher Beilage und Kräutergarnitur. Die Beilage ist in der Quelle nicht näher bezeichnet und wird nicht als der Reis des RESERVE-Rezepts ausgegeben. Genaue Foto-Rezeptur, weitere Zutaten und Portionsgrösse sind nicht belegt. Die Zutaten-, Allergen- und Nährwertangaben beschreiben ausschliesslich die RESERVE-Fassung; die Aufnahme belegt keine allergenfreie Zubereitung.",
+    "reviewedAt": "2026-12-05",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Spinach-Chickpea_Curry_%283117324894%29.jpg",
+    "originalPhotoSha256": "1fe1caa1a303d5933666e38d31b6da7ff59e3ed9f1bdad9673ddffd413b30fb2"
+  },
+  "licenseEvidence": {
+    "url": "https://commons.wikimedia.org/w/index.php?oldid=1206154567&title=File:Spinach-Chickpea_Curry_(3117324894).jpg",
+    "originalAuthorPage": "https://www.flickr.com/photos/ilovemypit/3117324894/",
+    "author": "Kari Sullivan",
+    "photoDate": "2008-12-17",
+    "uploadToCommons": "2014-09-28",
+    "camera": "Canon PowerShot G9",
+    "originalDimensions": [
+      4000,
+      3000
+    ],
+    "originalSha1": "e441fea71f769711c3a06cbd67b11e760557e866",
+    "license": "Creative Commons Attribution 2.0 Generic",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.de",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": false,
+    "creditProvided": "Spinach-Chickpea Curry · Kari Sullivan · Wikimedia Commons / Flickr · CC BY 2.0; Quelle, Lizenzlink und Anpassungen in den Bildnachweisen.",
+    "localDerivativeLicense": "CC BY 2.0; keine zusätzlichen Einschränkungen.",
+    "sourceReview": "Commons-Originaldateiseite und permanenter Stand direkt gelesen. Explizite CC-BY-2.0-Lizenz, bestätigt durch FlickreviewR am 28.09.2014. Historisches Kamerafoto von 2008, Download visuell geprüft und SHA-1 abgeglichen; keine KI-generierte Abbildung.",
+    "flickrAvailability": "Flickr-Originalseite über Namen und numerische Konto-ID direkt aufgerufen, am 05.12.2026 nicht erreichbar. Keine Behauptung einer aktuellen Flickr-Seitenprüfung; Rechtebeleg ist die Commons-Dateiseite mit bestätigter historischer Lizenzprüfung."
+  },
+  "localPhotoSha256": "90aa601a213857c2bcbedba4c105a5f7ab93c5a6d40b111ea722b389739467c2",
+  "otherSources": {
+    "chuchitisch": "Originalseite am 05.12.2026 beim Direktaufruf nicht zugänglich; kein Import.",
+    "pexels": "Aktuelle Original-Lizenzseite direkt geprüft. Gewählt wurde eine historisch belegte Aufnahme des benannten Gerichts."
+  }
+}
