@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-05",
+  "reviewedAt": "2026-12-06",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1145,6 +1145,23 @@
       "reviewedAt": "2026-12-05",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Spinach-Chickpea_Curry_%283117324894%29.jpg",
       "originalPhotoSha256": "1fe1caa1a303d5933666e38d31b6da7ff59e3ed9f1bdad9673ddffd413b30fb2"
+    },
+    {
+      "recipeId": "rotes-linsen-dal",
+      "path": "assets/recipe-photos/rotes-linsen-dal.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lentil_dahl.png",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Lentil dahl",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Bereits freigestelltes Original proportional auf 700 × 323 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; vorhandene Transparenz erhalten, Bildinhalt unverändert.",
+      "review": "Serviervorschlag: Linsen-Dal in einer Schale. Die genaue Linsensorte, Foto-Rezeptur und Portionsgrösse sind nicht belegt; das Bild wird nicht als Nachweis für rote Linsen ausgegeben. Der Reis des RESERVE-Rezepts ist nicht abgebildet. Zutaten-, Allergen- und Nährwertangaben beziehen sich ausschliesslich auf die RESERVE-Fassung; weitere Fotozutaten gehören nicht dazu.",
+      "reviewedAt": "2026-12-06",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Lentil_dahl.png",
+      "originalPhotoSha256": "93275f0697fea2b1650e8839ad0bf79187d84df383c0a171680a5a40af145153"
     }
   ]
 }

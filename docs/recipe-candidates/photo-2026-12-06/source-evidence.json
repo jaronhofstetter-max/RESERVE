@@ -1,0 +1,58 @@
+{
+  "reviewedAt": "2026-12-06",
+  "scope": "Photograph added to existing recipe; no external recipe text imported.",
+  "recipe": {
+    "id": "rotes-linsen-dal",
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/b5f64bab00a857595da188beb0c5632ce4a1f023/data/quality-batch-03.json",
+    "externalTextLicense": null,
+    "note": "Vorhandener RESERVE-Text; keine neue Textübernahme oder Lizenzbehauptung. Zutaten, Schritte, Portionen, Allergene und Nährwertschätzungen unverändert."
+  },
+  "photo": {
+    "recipeId": "rotes-linsen-dal",
+    "path": "assets/recipe-photos/rotes-linsen-dal.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Lentil_dahl.png",
+    "author": "Tiia Monto",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Lentil dahl",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Bereits freigestelltes Original proportional auf 700 × 323 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; vorhandene Transparenz erhalten, Bildinhalt unverändert.",
+    "review": "Serviervorschlag: Linsen-Dal in einer Schale. Die genaue Linsensorte, Foto-Rezeptur und Portionsgrösse sind nicht belegt; das Bild wird nicht als Nachweis für rote Linsen ausgegeben. Der Reis des RESERVE-Rezepts ist nicht abgebildet. Zutaten-, Allergen- und Nährwertangaben beziehen sich ausschliesslich auf die RESERVE-Fassung; weitere Fotozutaten gehören nicht dazu.",
+    "reviewedAt": "2026-12-06",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Lentil_dahl.png",
+    "originalPhotoSha256": "93275f0697fea2b1650e8839ad0bf79187d84df383c0a171680a5a40af145153"
+  },
+  "licenseEvidence": {
+    "url": "https://commons.wikimedia.org/wiki/File:Lentil_dahl.png",
+    "permanentLink": "https://commons.wikimedia.org/w/index.php?title=File:Lentil_dahl.png&oldid=593597948",
+    "permanentLinkNote": "Versionskennung aus der direkt gelesenen aktuellen Originaldateiseite gesichert; separater Abruf der Permanent-URL war nicht zugänglich.",
+    "author": "Tiia Monto",
+    "uploader": "Kulmalukko",
+    "ownWork": true,
+    "photoDateFromExif": "2021-08-05",
+    "uploadDate": "2021-08-23",
+    "camera": "Panasonic DMC-TZ100",
+    "sourceCountry": "Switzerland",
+    "originalDimensions": [
+      3943,
+      1820
+    ],
+    "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true,
+    "creditProvided": "Lentil dahl · Tiia Monto · Wikimedia Commons · CC BY-SA 3.0; Quelle, Lizenzlink und Anpassungen in den Bildnachweisen.",
+    "localDerivativeLicense": "CC BY-SA 3.0; keine zusätzlichen Einschränkungen.",
+    "sourceReview": "Originaldateiseite direkt gelesen. Eigenes Kamerafoto mit Aufnahme-EXIF und historischem Upload, bereits transparent freigestellt. Originaldownload und lokale WebP-Fassung visuell geprüft; keine KI-generierte Abbildung. Die Originalseite ordnet die Aufnahme der Schweiz zu."
+  },
+  "localPhotoSha256": "3fe7cadc7a83f3ffec71f55cf6675b7ba40128715fe52e17ad8cf9595f7a1252",
+  "otherSources": {
+    "chuchitisch": "Originalseite am 06.12.2026 beim Direktaufruf nicht zugänglich; kein Import.",
+    "pexels": "Aktuelle Original-Lizenzseite direkt geprüft; gewählt wurde eine in der Schweiz aufgenommene Dal-Fotografie mit deutschsprachiger Beschreibung.",
+    "notSelected": "Rohfotografien von roten Linsen und Linsen-Pakora nicht als Foto des fertigen Dal verwendet. Weitere Dal-Seiten geprüft, keine Doppelimporte."
+  }
+}
