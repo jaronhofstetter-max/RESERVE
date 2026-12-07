@@ -1,0 +1,228 @@
+[
+  {
+    "id": "wikibooks-wurst-kaese-salat-emmentaler",
+    "name": "Wurst-Käse-Salat nach Emmentaler Art",
+    "type": "Hauptmahlzeit",
+    "diet": "Alles",
+    "dish": "🥗",
+    "cuisine": "Schweiz · Emmental",
+    "mealTimes": [
+      "Mittagessen",
+      "Abendessen"
+    ],
+    "prepMinutes": 15,
+    "cookMinutes": 0,
+    "waitMinutes": 30,
+    "difficulty": "Sehr einfach",
+    "allergens": [
+      "Milch",
+      "Ei",
+      "Senf"
+    ],
+    "tags": [
+      "Wikibooks",
+      "Schweizer Küche",
+      "Cervelat",
+      "Emmentaler",
+      "Salat",
+      "Ohne Kochen"
+    ],
+    "ingredients": [
+      {
+        "name": "Cervelat",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Emmentaler",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Tomaten",
+        "amount": 45,
+        "unit": "g"
+      },
+      {
+        "name": "Petersilie frisch",
+        "amount": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Cornichons abgetropft",
+        "amount": 37.5,
+        "unit": "g"
+      },
+      {
+        "name": "Weissweinessig",
+        "amount": 2.5,
+        "unit": "ml"
+      },
+      {
+        "name": "Senf",
+        "amount": 1.875,
+        "unit": "g"
+      },
+      {
+        "name": "Mayonnaise",
+        "amount": 1.875,
+        "unit": "g"
+      },
+      {
+        "name": "Sonnenblumenöl",
+        "amount": 2.5,
+        "unit": "ml"
+      },
+      {
+        "name": "Salz",
+        "amount": 0.5,
+        "unit": "g"
+      },
+      {
+        "name": "Pfeffer schwarz",
+        "amount": 0.125,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Tomaten und Petersilie waschen und abtropfen lassen. Zwiebel schälen und in feine Ringe schneiden. Tomaten in kleine Stücke schneiden, Petersilie fein hacken und abgetropfte Cornichons zerkleinern.",
+      "Die Haut der verzehrfertigen Cervelat abziehen. Die Wurst längs halbieren und in dünne Halbkreise schneiden. Emmentaler am Stück in mundgerechte Streifen oder Würfel schneiden.",
+      "Weissweinessig, Senf, Mayonnaise und Sonnenblumenöl in einer ausreichend grossen Schüssel gründlich verrühren. Zunächst sparsam salzen und pfeffern; Wurst und Käse enthalten bereits Salz.",
+      "Wurst, Käse, Zwiebel, Tomaten, Petersilie und Cornichons zur Sauce geben und vorsichtig vermengen, bis alles gleichmässig benetzt ist.",
+      "Die Schüssel abdecken und den Salat 30 Minuten im Kühlschrank durchziehen lassen. Anschliessend nochmals mischen, nach Geschmack abschmecken und gekühlt servieren."
+    ],
+    "nutritionEstimate": {
+      "method": "Zutatenbasierte Schätzung aus Schweizer Produktetiketten und USDA SR Legacy; keine Messung der fertigen Speise.",
+      "basis": "Eine von vier Originalportionen. Stück- und Tassenmengen als offengelegte Arbeitsgewichte umgerechnet; Salz/Pfeffer ergänzt. Verfügbare Kohlenhydrate ohne Ballaststoffe. Weissweinessig durch destillierten Essig angenähert. Mayonnaise-Werte unter 0.5 g mit 0.25 g/100 g angesetzt.",
+      "sources": "docs/recipe-candidates/import-2026-12-07/nutrition-values.json",
+      "ingredients": [
+        {
+          "name": "Cervelat",
+          "grams": 100,
+          "foodKey": "cervelat",
+          "excluded": false
+        },
+        {
+          "name": "Emmentaler",
+          "grams": 100,
+          "foodKey": "emmentaler",
+          "excluded": false
+        },
+        {
+          "name": "Zwiebel",
+          "grams": 50,
+          "foodKey": "170000",
+          "excluded": false
+        },
+        {
+          "name": "Tomaten",
+          "grams": 45,
+          "foodKey": "170457",
+          "excluded": false
+        },
+        {
+          "name": "Petersilie frisch",
+          "grams": 15,
+          "foodKey": "170416",
+          "excluded": false
+        },
+        {
+          "name": "Cornichons abgetropft",
+          "grams": 37.5,
+          "foodKey": "cornichons",
+          "excluded": false
+        },
+        {
+          "name": "Weissweinessig",
+          "grams": 2.5,
+          "foodKey": "172237",
+          "excluded": false
+        },
+        {
+          "name": "Senf",
+          "grams": 1.875,
+          "foodKey": "mustard",
+          "excluded": false
+        },
+        {
+          "name": "Mayonnaise",
+          "grams": 1.875,
+          "foodKey": "mayo",
+          "excluded": false
+        },
+        {
+          "name": "Sonnenblumenöl",
+          "grams": 2.3,
+          "foodKey": "oil",
+          "excluded": false
+        },
+        {
+          "name": "Salz",
+          "grams": 0.5,
+          "foodKey": "salt",
+          "excluded": false
+        },
+        {
+          "name": "Pfeffer schwarz",
+          "grams": 0.125,
+          "foodKey": "170931",
+          "excluded": false
+        }
+      ]
+    },
+    "status": "approved",
+    "description": "Schweizer Wurst-Käse-Salat mit Cervelat, Emmentaler, Zwiebeln, Tomaten, Petersilie und Cornichons in einer Senf-Mayonnaise-Sauce.",
+    "equipment": [
+      "Küchenwaage",
+      "Messer",
+      "Schneidebrett",
+      "Schüssel",
+      "Messlöffel",
+      "Kühlschrank"
+    ],
+    "prepNotes": [
+      "Die Quelle gilt für vier Personen. Alle angezeigten Mengen und Nährwerte gelten für eine Portion; für den Originalansatz auf vier Personen stellen.",
+      "Original: 4 Cervelats, 400 g Emmentaler, 2 Zwiebeln, 1½ Tomaten sowie je 1 Tasse gehackte Petersilie und Cornichons. Für die App angenommen: 100 g je Cervelat, 100 g geschälte Zwiebel, 120 g je Tomate, 60 g Petersilie und 150 g abgetropfte Cornichons je Tasse. Diese Arbeitsgewichte sind keine exakten Originalangaben.",
+      "Originalsauce für vier: 2 TL Weissweinessig, je 1½ TL Senf und Mayonnaise sowie 2 TL Sonnenblumenöl. Umrechnung: TL = 5 ml; Senf/Mayonnaise je 5 g/TL, Essig 1 g/ml, Öl 0.92 g/ml als Annahmen.",
+      "Salz und Pfeffer sind im Original unbeziffert. Ergänzte Richtmengen je vier Portionen: 2 g Salz und 0.5 g Pfeffer; nach Geschmack anpassen. Die Zubereitungszeit von 10–15 Minuten wird mit 15 Minuten angesetzt, zusätzlich 30 Minuten gekühltes Durchziehen.",
+      "Die Quellennährwerte und die dort angeführten 220 g je Person wurden wegen fehlender nachvollziehbarer Berechnung nicht übernommen. Die App verwendet die dokumentierten Zutatengewichte für eine eigene Schätzung.",
+      "Das Foto ist ein Serviervorschlag für Wurstsalat mit Käse. Wurst- und Käsesorte sowie Sauce sind nicht belegt. Blattgarnitur und rotes Gewürz auf dem Foto gehören nicht zur berechneten Fassung."
+    ],
+    "doneness": "Wurst und Käse sind mundgerecht geschnitten, alle Zutaten mit Sauce benetzt und der Salat ist nach 30 Minuten im Kühlschrank gut durchgezogen.",
+    "substitutions": [
+      "Eine andere verzehrfertige Brühwurst kann Cervelat ersetzen; dies ist eine Abwandlung, deren Allergene und Nährwerte produktabhängig abweichen."
+    ],
+    "leftovers": "Abgedeckt bei höchstens 5 °C aufbewahren und innerhalb eines Tages verbrauchen. Nicht länger als nötig ungekühlt stehen lassen.",
+    "safety": "Nur verzehrfertige Cervelat verwenden; der Salat wird nicht erhitzt. Kühlkette einhalten und Gemüse sauber verarbeiten. Produktetiketten von Wurst, Cornichons, Senf und Mayonnaise prüfen; die ausgewählten Cornichons können Spuren von Sulfit enthalten.",
+    "recipeCredit": {
+      "author": "Chefkoch und weitere Wikibooks-Mitwirkende",
+      "provider": "Wikibooks",
+      "source": "https://de.wikibooks.org/w/index.php?title=Kochbuch/_Wurst-K%C3%A4se_Salat_nach_Emmentaler_Art&oldid=899398",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+      "originalServings": 4,
+      "adaptation": "Neu formuliert und auf eine von vier Portionen umgerechnet. Stück-, Tassen- und TL-Mengen mit dokumentierten Arbeitsgewichten; unbeziffertes Salz/Pfeffer ergänzt, Schneiden von Käse/Tomaten und gekühltes Durchziehen erläutert. Nährwerte unabhängig geschätzt. Bearbeiteter Text unter CC BY-SA 4.0. Autorenhistorie: https://de.wikibooks.org/w/index.php?action=history&title=Kochbuch/_Wurst-K%C3%A4se_Salat_nach_Emmentaler_Art"
+    },
+    "resilience": {
+      "power": "none",
+      "refrigeration": "required",
+      "shelfStableShare": 0.1,
+      "waterMl": 0,
+      "noCook": true,
+      "onePot": false
+    },
+    "image": "assets/recipe-photos/wikibooks-wurst-kaese-salat-emmentaler.webp",
+    "nutrition": {
+      "kcal": 707.9,
+      "protein": 44.91,
+      "carbs": 6.51,
+      "fat": 55.21,
+      "fiber": 2.39
+    }
+  }
+]

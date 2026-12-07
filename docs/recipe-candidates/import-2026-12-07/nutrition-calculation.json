@@ -1,0 +1,144 @@
+{
+  "basis": "Eine von vier Portionen; Schweizer Etikettwerte liefern verfügbare Kohlenhydrate. USDA: Gesamtkohlenhydrate minus Ballaststoffe.",
+  "ingredients": [
+    {
+      "ingredient": "Cervelat",
+      "grams": 100,
+      "nutrition": {
+        "kcal": 236.0,
+        "protein": 14.0,
+        "carbs": 0.0,
+        "fat": 20.0,
+        "fiber": 0.0
+      }
+    },
+    {
+      "ingredient": "Emmentaler",
+      "grams": 100,
+      "nutrition": {
+        "kcal": 395.0,
+        "protein": 29.0,
+        "carbs": 0.0,
+        "fat": 31.0,
+        "fiber": 0.0
+      }
+    },
+    {
+      "ingredient": "Zwiebel",
+      "grams": 50,
+      "nutrition": {
+        "kcal": 20.0,
+        "protein": 0.55,
+        "carbs": 3.82,
+        "fat": 0.05,
+        "fiber": 0.85
+      }
+    },
+    {
+      "ingredient": "Tomaten",
+      "grams": 45,
+      "nutrition": {
+        "kcal": 8.1,
+        "protein": 0.396,
+        "carbs": 1.2105000000000001,
+        "fat": 0.09,
+        "fiber": 0.54
+      }
+    },
+    {
+      "ingredient": "Petersilie frisch",
+      "grams": 15,
+      "nutrition": {
+        "kcal": 5.4,
+        "protein": 0.44550000000000006,
+        "carbs": 0.4545,
+        "fat": 0.11850000000000001,
+        "fiber": 0.495
+      }
+    },
+    {
+      "ingredient": "Cornichons abgetropft",
+      "grams": 37.5,
+      "nutrition": {
+        "kcal": 6.0,
+        "protein": 0.375,
+        "carbs": 0.9,
+        "fat": 0.0,
+        "fiber": 0.4125
+      }
+    },
+    {
+      "ingredient": "Weissweinessig",
+      "grams": 2.5,
+      "nutrition": {
+        "kcal": 0.45,
+        "protein": 0.001,
+        "carbs": 0.001,
+        "fat": 0.0,
+        "fiber": 0.0
+      }
+    },
+    {
+      "ingredient": "Senf",
+      "grams": 1.875,
+      "nutrition": {
+        "kcal": 2.08125,
+        "protein": 0.118125,
+        "carbs": 0.07125,
+        "fat": 0.12375,
+        "fiber": 0.054375
+      }
+    },
+    {
+      "ingredient": "Mayonnaise",
+      "grams": 1.875,
+      "nutrition": {
+        "kcal": 13.85625,
+        "protein": 0.015,
+        "carbs": 0.0046875,
+        "fat": 1.51875,
+        "fiber": 0.0046875
+      }
+    },
+    {
+      "ingredient": "Sonnenblumenöl",
+      "grams": 2.3,
+      "nutrition": {
+        "kcal": 20.7,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 2.3,
+        "fiber": 0.0
+      }
+    },
+    {
+      "ingredient": "Salz",
+      "grams": 0.5,
+      "nutrition": {
+        "kcal": 0.0,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 0.0,
+        "fiber": 0.0
+      }
+    },
+    {
+      "ingredient": "Pfeffer schwarz",
+      "grams": 0.125,
+      "nutrition": {
+        "kcal": 0.31375,
+        "protein": 0.013000000000000001,
+        "carbs": 0.048375,
+        "fat": 0.004075,
+        "fiber": 0.031625
+      }
+    }
+  ],
+  "perPortionEstimate": {
+    "kcal": 707.9,
+    "protein": 44.91,
+    "carbs": 6.51,
+    "fat": 55.21,
+    "fiber": 2.39
+  }
+}

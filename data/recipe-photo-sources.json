@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-06",
+  "reviewedAt": "2026-12-07",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1162,6 +1162,23 @@
       "reviewedAt": "2026-12-06",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Lentil_dahl.png",
       "originalPhotoSha256": "93275f0697fea2b1650e8839ad0bf79187d84df383c0a171680a5a40af145153"
+    },
+    {
+      "recipeId": "wikibooks-wurst-kaese-salat-emmentaler",
+      "path": "assets/recipe-photos/wikibooks-wurst-kaese-salat-emmentaler.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:AaIMG_9118_Wurstsalat_mit_K%C3%A4se.jpg",
+      "author": "Xocolatl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "AaIMG 9118 Wurstsalat mit Käse",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Proportional auf 700 × 479 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 4.0.",
+      "review": "Das Foto ist ein Serviervorschlag für Wurstsalat mit Käse. Wurst- und Käsesorte sowie Sauce sind nicht belegt. Blattgarnitur und rotes Gewürz auf dem Foto gehören nicht zur berechneten Fassung. Die Foto-Rezeptur und Portionsgrösse sind unbekannt; Zutaten, Allergene und Nährwerte beschreiben ausschliesslich die RESERVE-Fassung.",
+      "reviewedAt": "2026-12-07",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/AaIMG_9118_Wurstsalat_mit_K%C3%A4se.jpg",
+      "originalPhotoSha256": "8a4daf28c1ddba62b3beb4431f6e81a9b1524d868243834a28ecdf72671ed1ab"
     }
   ]
 }

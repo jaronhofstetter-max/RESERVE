@@ -1,0 +1,167 @@
+{
+  "170000": {
+    "description": "Onions, raw",
+    "per100g": {
+      "fat": 0.1,
+      "carbs": 9.34,
+      "kcal": 40.0,
+      "protein": 1.1,
+      "fiber": 1.7
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+    "carbohydrateBasis": "total-including-fiber",
+    "reuseNote": "USDA SR Legacy, bereits im Repository gesicherte Referenzwerte; keine neue Messung."
+  },
+  "170457": {
+    "description": "Tomatoes, red, ripe, raw, year round average",
+    "per100g": {
+      "carbs": 3.89,
+      "kcal": 18.0,
+      "fat": 0.2,
+      "fiber": 1.2,
+      "protein": 0.88
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+    "carbohydrateBasis": "total-including-fiber",
+    "reuseNote": "USDA SR Legacy, bereits im Repository gesicherte Referenzwerte; keine neue Messung."
+  },
+  "170416": {
+    "description": "Parsley, fresh",
+    "per100g": {
+      "carbs": 6.33,
+      "kcal": 36.0,
+      "fat": 0.79,
+      "protein": 2.97,
+      "fiber": 3.3
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170416/nutrients",
+    "carbohydrateBasis": "total-including-fiber",
+    "reuseNote": "USDA SR Legacy, bereits im Repository gesicherte Referenzwerte; keine neue Messung."
+  },
+  "170931": {
+    "fdcId": 170931,
+    "description": "Spices, pepper, black",
+    "per100g": {
+      "fat": 3.26,
+      "carbs": 64.0,
+      "kcal": 251,
+      "protein": 10.4,
+      "fiber": 25.3
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170931/nutrients",
+    "carbohydrateBasis": "total-including-fiber",
+    "reuseNote": "USDA SR Legacy, bereits im Repository gesicherte Referenzwerte; keine neue Messung."
+  },
+  "172237": {
+    "description": "Vinegar, distilled",
+    "per100g": {
+      "kcal": 18,
+      "protein": 0.04,
+      "carbs": 0.04,
+      "fat": 0,
+      "fiber": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172237/nutrients",
+    "carbohydrateBasis": "total-including-fiber",
+    "reuseNote": "USDA SR Legacy, bereits im Repository gesicherte Referenzwerte; keine neue Messung.",
+    "note": "Destillierter Essig als offengelegte Näherung für Weissweinessig; Dichte 1 g/ml."
+  },
+  "cervelat": {
+    "description": "Coop Cervelas",
+    "source": "https://www.coop.ch/de/lebensmittel/fleisch-fisch/charcuterie-wurstwaren/wuerste/bratwuerste-cervelas/cervelas/p/3481704",
+    "per100g": {
+      "kcal": 236,
+      "protein": 14,
+      "carbs": 0,
+      "fat": 20,
+      "fiber": 0
+    },
+    "carbohydrateBasis": "available",
+    "retrievedAt": "2026-12-07",
+    "note": ""
+  },
+  "emmentaler": {
+    "description": "Coop Emmentaler mild",
+    "source": "https://www.coop.ch/de/lebensmittel/milchprodukte-eier/abgepackter-kaese/hartkaese-halbhartkaese/emmentaler-kaltbach/emmentaler-mild-ca/p/3080213",
+    "per100g": {
+      "kcal": 395,
+      "protein": 29,
+      "carbs": 0,
+      "fat": 31,
+      "fiber": 0
+    },
+    "carbohydrateBasis": "available",
+    "retrievedAt": "2026-12-07",
+    "note": ""
+  },
+  "cornichons": {
+    "description": "Prix Garantie Cornichons, abgetropft",
+    "source": "https://www.coop.ch/de/lebensmittel/vorraete/konserven/essig-salatkonserven/essiggurken/prix-garantie-cornichons/p/7324138",
+    "per100g": {
+      "kcal": 16,
+      "protein": 1,
+      "carbs": 2.4,
+      "fat": 0,
+      "fiber": 1.1
+    },
+    "carbohydrateBasis": "available",
+    "retrievedAt": "2026-12-07",
+    "note": ""
+  },
+  "mustard": {
+    "description": "THOMY Senf mild",
+    "source": "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/senf/thomy-senf-mild/p/3022520",
+    "per100g": {
+      "kcal": 111,
+      "protein": 6.3,
+      "carbs": 3.8,
+      "fat": 6.6,
+      "fiber": 2.9
+    },
+    "carbohydrateBasis": "available",
+    "retrievedAt": "2026-12-07",
+    "note": ""
+  },
+  "mayo": {
+    "description": "THOMY Mayonnaise à la Française",
+    "source": "https://www.coop.ch/de/lebensmittel/vorraete/salatsaucen-kalte-saucen/mayonnaise/thomy-mayonnaise-a-la-francaise/p/3022364",
+    "per100g": {
+      "kcal": 739,
+      "protein": 0.8,
+      "carbs": 0.25,
+      "fat": 81,
+      "fiber": 0.25
+    },
+    "carbohydrateBasis": "available",
+    "retrievedAt": "2026-12-07",
+    "note": "Quelle: Kohlenhydrate und Ballaststoffe jeweils <0.5 g/100 g. Rechenannahme jeweils 0.25 g, keine exakte Herstellerangabe."
+  },
+  "oil": {
+    "description": "Coop Sonnenblumenöl",
+    "source": "https://www.coop.ch/de/lebensmittel/vorraete/essig-oel/oel/sonnenblumen-pflanzenoel/sonnenblumenoel/p/5863648",
+    "per100g": {
+      "kcal": 900,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 100,
+      "fiber": 0
+    },
+    "carbohydrateBasis": "available",
+    "retrievedAt": "2026-12-07",
+    "note": "Originaletikett je 100 ml: 828 kcal, 92 g Fett, sonst 0; mit angenommener Dichte 0.92 g/ml auf 100 g umgerechnet."
+  },
+  "salt": {
+    "description": "Kochsalz",
+    "source": "https://fdc.nal.usda.gov/",
+    "per100g": {
+      "kcal": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "fiber": 0
+    },
+    "carbohydrateBasis": "available",
+    "retrievedAt": "2026-12-07",
+    "note": "Makronährstoffe null; Salzmenge ist eine ergänzte Richtmenge."
+  }
+}
