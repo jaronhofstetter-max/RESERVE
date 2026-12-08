@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-07",
+  "reviewedAt": "2026-12-08",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1179,6 +1179,23 @@
       "reviewedAt": "2026-12-07",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/AaIMG_9118_Wurstsalat_mit_K%C3%A4se.jpg",
       "originalPhotoSha256": "8a4daf28c1ddba62b3beb4431f6e81a9b1524d868243834a28ecdf72671ed1ab"
+    },
+    {
+      "recipeId": "tessiner-polenta-pilze",
+      "path": "assets/recipe-photos/tessiner-polenta-pilze.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Polenta_con_funghi.jpg",
+      "author": "FakirNL",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Polenta con funghi",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Proportional auf 700 × 394 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 4.0.",
+      "review": "Serviervorschlag: Polenta mit Pilzen. Die Aufnahme zeigt feste Polentastücke mit Pilzsauce; das RESERVE-Rezept wird als cremige Polenta mit gebratenen Champignons zubereitet. Pilzart, Käse, Sauce, weitere Zutaten und Portionsgrösse des Fotos sind nicht belegt. Die Aufnahme ist kein Nachweis einer Tessiner Herkunft oder einer vegetarischen bzw. allergenfreien Foto-Rezeptur. Zutaten, Allergene und Nährwerte gelten ausschliesslich für die RESERVE-Fassung.",
+      "reviewedAt": "2026-12-08",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Polenta_con_funghi.jpg",
+      "originalPhotoSha256": "55a29f5700b75ff34f2748bbd4537bf34485b628befcdc5235fd05ffec60453e"
     }
   ]
 }

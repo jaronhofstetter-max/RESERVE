@@ -1,0 +1,66 @@
+{
+  "reviewedAt": "2026-12-08",
+  "scope": "Neues echtes Foto für vorhandenes Rezept; kein externer Rezepttext importiert.",
+  "recipe": {
+    "id": "tessiner-polenta-pilze",
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/583f2d04d2e8ca21ed444a5f90da1a39ece59aac/data/quality-batch-swiss-v1.json",
+    "externalTextLicense": null,
+    "rightsCheck": "Vorhandener RESERVE-Text im eigenen Projekt; kein neuer Fremdtext, keine Ableitung einer Textlizenz aus der Fotolizenz. Zutaten, Schritte, Portionen, Allergene und bestehende Nährwertschätzung werden nicht verändert."
+  },
+  "photo": {
+    "recipeId": "tessiner-polenta-pilze",
+    "path": "assets/recipe-photos/tessiner-polenta-pilze.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Polenta_con_funghi.jpg",
+    "author": "FakirNL",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Polenta con funghi",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional auf 700 × 394 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 4.0.",
+    "review": "Serviervorschlag: Polenta mit Pilzen. Die Aufnahme zeigt feste Polentastücke mit Pilzsauce; das RESERVE-Rezept wird als cremige Polenta mit gebratenen Champignons zubereitet. Pilzart, Käse, Sauce, weitere Zutaten und Portionsgrösse des Fotos sind nicht belegt. Die Aufnahme ist kein Nachweis einer Tessiner Herkunft oder einer vegetarischen bzw. allergenfreien Foto-Rezeptur. Zutaten, Allergene und Nährwerte gelten ausschliesslich für die RESERVE-Fassung.",
+    "reviewedAt": "2026-12-08",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Polenta_con_funghi.jpg",
+    "originalPhotoSha256": "55a29f5700b75ff34f2748bbd4537bf34485b628befcdc5235fd05ffec60453e"
+  },
+  "licenseEvidence": {
+    "source": "https://commons.wikimedia.org/w/index.php?title=File:Polenta_con_funghi.jpg&oldid=732349877",
+    "ownWork": true,
+    "author": "FakirNL",
+    "dateTaken": "2017-03-14",
+    "uploadDate": "2017-12-09",
+    "camera": "Samsung SM-G903F",
+    "dimensions": [
+      3264,
+      1836
+    ],
+    "license": "CC BY-SA 4.0",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true,
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "checked": "Originaldateiseite, eigener Lizenzabschnitt und verlinkte Creative-Commons-Lizenz getrennt gelesen. Namensnennung, Quell- und Lizenzlink, Bearbeitungshinweis und Share-Alike werden im Bildnachweis ausgeliefert."
+  },
+  "visualReview": {
+    "genuinePhoto": "Historischer Upload von 2017, eigenes Werk, Kamera-Metadaten und sichtbares Essensfoto konsistent; keine KI-generierte Darstellung.",
+    "appearance": "Gelbe Polentastücke mit Pilzen und Sauce auf weissem Teller; keine Personen oder sichtbaren Marken.",
+    "matching": "Verwandte Zubereitung; ausdrücklich Serviervorschlag, keine behauptete Identität der Zutaten oder regionalen Herkunft."
+  },
+  "deduplication": "Aktueller Bestand mit 164 Rezepten, 74 Fotozuordnungen und Kandidatenverzeichnis abgeglichen. Weder Rezept-ID als Fotozuordnung noch Originalfoto zuvor importiert.",
+  "otherSources": [
+    {
+      "url": "https://chuchitisch.ch/recipes/504",
+      "result": "Originalseite nicht abrufbar; kein Import nur auf Basis einer Suchvorschau."
+    },
+    {
+      "url": "https://www.chuchitisch.ch/recipes/571",
+      "result": "Originalseite nicht abrufbar; zusätzlich keine ausreichend bezifferten Hauptzutaten in Suchvorschau."
+    },
+    {
+      "url": "https://www.pexels.com/license/",
+      "result": "Aktuelle Original-Lizenzseite geprüft: kommerzielle App-Nutzung und Bearbeitung erlaubt; keine neue eindeutig passende Fotozuordnung ausgewählt."
+    }
+  ]
+}
