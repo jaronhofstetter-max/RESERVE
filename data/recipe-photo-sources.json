@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-08",
+  "reviewedAt": "2026-12-09",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1196,6 +1196,23 @@
       "reviewedAt": "2026-12-08",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Polenta_con_funghi.jpg",
       "originalPhotoSha256": "55a29f5700b75ff34f2748bbd4537bf34485b628befcdc5235fd05ffec60453e"
+    },
+    {
+      "recipeId": "fotzelschnitten-apfelkompott",
+      "path": "assets/recipe-photos/fotzelschnitten-apfelkompott.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Dutch_Wentelteefjes_-_(French_toast)_-_(arme_riddere).jpg",
+      "author": "Filip H.F. \"FiXato\" Slagter",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Dutch Wentelteefjes - (French toast) - (arme riddere)",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Proportional auf 700 × 467 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 3.0.",
+      "review": "Serviervorschlag: verwandte niederländische Arme-Ritter-Variante aus Maisbrot mit Muscovado-Zucker laut Originalquelle. Das Apfelkompott des RESERVE-Rezepts ist nicht abgebildet. Genaue Eiermilch-Rezeptur und Portionsgrösse des Fotos sind nicht belegt; keine behauptete Schweizer Herkunft. Zutaten, Allergene und Nährwerte gelten ausschliesslich für die RESERVE-Fassung; das Foto belegt keine allergenfreie Zubereitung.",
+      "reviewedAt": "2026-12-09",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Dutch_Wentelteefjes_-_%28French_toast%29_-_%28arme_riddere%29.jpg",
+      "originalPhotoSha256": "955281e52c703f4bb07629643b7a58c3064bfe251025418c3f9315115fc8b0c7"
     }
   ]
 }

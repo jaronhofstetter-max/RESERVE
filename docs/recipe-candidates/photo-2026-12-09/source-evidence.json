@@ -1,0 +1,64 @@
+{
+  "reviewedAt": "2026-12-09",
+  "scope": "Neues echtes Foto für vorhandene Fotzelschnitten; kein neuer externer Rezepttext.",
+  "recipe": {
+    "id": "fotzelschnitten-apfelkompott",
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/8f330f7847e9ec26b4dba520f38b90ca1e15e40d/data/quality-batch-swiss-v1.json",
+    "externalTextLicense": null,
+    "separateTextRightsReview": "Vorhandene RESERVE-Fassung im eigenen Projekt. Keine Fremdtextübernahme und keine aus der Fotolizenz abgeleitete Textlizenz. Zutaten, Zubereitung, Portionen, Allergene und bestehende Nährwertschätzung werden nicht verändert."
+  },
+  "photo": {
+    "recipeId": "fotzelschnitten-apfelkompott",
+    "path": "assets/recipe-photos/fotzelschnitten-apfelkompott.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Dutch_Wentelteefjes_-_(French_toast)_-_(arme_riddere).jpg",
+    "author": "Filip H.F. \"FiXato\" Slagter",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Dutch Wentelteefjes - (French toast) - (arme riddere)",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional auf 700 × 467 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 3.0.",
+    "review": "Serviervorschlag: verwandte niederländische Arme-Ritter-Variante aus Maisbrot mit Muscovado-Zucker laut Originalquelle. Das Apfelkompott des RESERVE-Rezepts ist nicht abgebildet. Genaue Eiermilch-Rezeptur und Portionsgrösse des Fotos sind nicht belegt; keine behauptete Schweizer Herkunft. Zutaten, Allergene und Nährwerte gelten ausschliesslich für die RESERVE-Fassung; das Foto belegt keine allergenfreie Zubereitung.",
+    "reviewedAt": "2026-12-09",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Dutch_Wentelteefjes_-_%28French_toast%29_-_%28arme_riddere%29.jpg",
+    "originalPhotoSha256": "955281e52c703f4bb07629643b7a58c3064bfe251025418c3f9315115fc8b0c7"
+  },
+  "licenseEvidence": {
+    "url": "https://commons.wikimedia.org/w/index.php?title=File:Dutch_Wentelteefjes_-_(French_toast)_-_(arme_riddere).jpg&oldid=1216071579",
+    "ownWork": true,
+    "author": "Filip H.F. \"FiXato\" Slagter",
+    "dateTaken": "2013-05-23",
+    "uploadDate": "2013-05-25",
+    "camera": "Canon EOS 1000D",
+    "dimensions": [
+      3888,
+      2592
+    ],
+    "originalSha1": "6e11967ffac6700c5861990419d11937a2578d14",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+    "requiredCredit": "Dutch Wentelteefjes - (French toast) - (arme riddere), Filip H.F. \"FiXato\" Slagter, Wikimedia Commons, CC BY-SA 3.0; verkleinert und als WebP komprimiert.",
+    "checked": "Dateibeschreibungsseite samt Lizenzabschnitt gelesen; verlinkte CC-Lizenz gesondert geöffnet. Titel, Urheber, Quelle, Lizenz, Änderungen und Share-Alike sind im ausgelieferten Bildnachweis enthalten."
+  },
+  "visualReview": "Echte historische Kameraaufnahme eines gebratenen, mit braunem Zucker bestreuten Brots auf einem Teller. Keine Personen oder sichtbaren Marken. Beschreibung, Kamera-EXIF und Upload von 2013 sind konsistent; keine KI-Erzeugung. Verwandtes Gericht, ausdrücklich Serviervorschlag.",
+  "deduplication": "164 Rezepte, 75 Fotozuordnungen und Kandidatendokumente abgeglichen; Rezept hatte noch kein Foto, Originalfoto bisher nicht importiert.",
+  "otherSources": [
+    {
+      "url": "https://chuchitisch.ch",
+      "result": "Originalseite weiterhin nicht abrufbar; kein Import aus Suchvorschau."
+    },
+    {
+      "url": "https://www.pexels.com/license/",
+      "result": "Aktuelle Lizenzseite gelesen; kommerzielle App-Nutzung/Bearbeitung möglich, aber kein neuer konkreter Fototreffer übernommen."
+    },
+    {
+      "url": "https://de.wikibooks.org/wiki/Kochbuch/_Arme_Ritter",
+      "result": "Originalseite nicht abrufbar; vorhandenes RESERVE-Rezept nicht durch ungesicherten Fremdtext ersetzt."
+    }
+  ]
+}
