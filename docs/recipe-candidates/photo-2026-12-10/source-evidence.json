@@ -1,0 +1,74 @@
+{
+  "reviewedAt": "2026-12-10",
+  "scope": "Echtes Foto für vorhandenen Beeren-Porridge; kein neuer Rezepttextimport.",
+  "recipe": {
+    "id": "beeren-porridge",
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/a3d32f87bccac5ad2d5feea7304330e3bf90cd1d/data/quality-batch-01.json",
+    "externalTextLicense": null,
+    "separateRightsCheck": "Vorhandener RESERVE-Text im eigenen Repository; kein externer Text übernommen und keine Textlizenz aus der Fotolizenz abgeleitet. Zutaten, Schritte, Portionen, Allergene, vegane Haferdrink-Fassung und bestehende Nährwertschätzung bleiben unverändert."
+  },
+  "photo": {
+    "recipeId": "beeren-porridge",
+    "path": "assets/recipe-photos/beeren-porridge.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Porridge_with_berries.JPG",
+    "author": "Maryjeanne.li",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Porridge with berries",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Helle obere und untere Rahmenränder beschnitten (2000 × 1334 Pixel ab y=333), proportional auf 700 × 467 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Speise unverändert; bearbeitetes Foto unter CC BY-SA 3.0.",
+    "review": "Serviervorschlag: Porridge mit Beeren. Die Foto-Variante enthält laut Originalquelle fettarme Milch und ist daher nicht vegan bzw. milchfrei. Die RESERVE-Fassung verwendet Haferdrink. Genaue Rezeptur, Garzustand und Portionsgrösse der Aufnahme sind nicht belegt. Zutaten, Allergene und Nährwerte beschreiben ausschliesslich die RESERVE-Fassung, nicht die Foto-Variante.",
+    "reviewedAt": "2026-12-10",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Porridge_with_berries.JPG",
+    "originalPhotoSha256": "9701c484d603b9c34cc00d4d328b44b07b1d20563a15d827a3638aeca6d47605"
+  },
+  "licenseEvidence": {
+    "url": "https://commons.wikimedia.org/w/index.php?title=File:Porridge_with_berries.JPG&oldid=898041142",
+    "ownWork": true,
+    "author": "Maryjeanne.li",
+    "descriptionDate": "2013-11-01 09:55:36",
+    "uploadDate": "2013-10-31 22:56 UTC",
+    "dateNote": "Beschreibungsdatum und UTC-Upload liegen in benachbarten Kalendertagen; keine sekundengenaue Aufnahmezeit behauptet. GPS-Datum 2013-09-08 ist gesondert abweichend; historische Aufnahme von 2013 gesichert.",
+    "software": "Instagram",
+    "dimensions": [
+      2000,
+      2000
+    ],
+    "originalSha1": "9a0c02a217fee64a9156b358da050e23132a2e05",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlikeRequired": true,
+    "requiredCredit": "Porridge with berries — Maryjeanne.li, Wikimedia Commons, CC BY-SA 3.0; Rahmenränder beschnitten, verkleinert und WebP-komprimiert.",
+    "checked": "Originaldateiseite, eigener Lizenzabschnitt und verlinkte Creative-Commons-Lizenz getrennt gelesen. Titel, Urheber, Quelle, Lizenz und Änderungen werden im Bildnachweis ausgeliefert."
+  },
+  "visualReview": "Historische Fotografie von 2013: Haferflocken, Milch und Beeren in einer weissen Schale mit Löffel. Vorhandener Instagram-Farblook; kein KI-generiertes Bild. Nur helle Rahmenränder entfernt; keine Speisezutaten verändert. Die Foto-Variante wird ausdrücklich als milchhaltiger Serviervorschlag beschrieben.",
+  "deduplication": "164 bestehende Rezepte, 76 Fotozuordnungen und Kandidaten abgeglichen. Rezept hatte kein Foto; Datei und Autor bislang nicht importiert.",
+  "otherSources": [
+    {
+      "url": "https://chuchitisch.ch/recipes/504",
+      "result": "Originalseite im Webwerkzeug nicht erreichbar."
+    },
+    {
+      "url": "https://chuchitisch.ch/recipes/529",
+      "result": "Zusätzlicher direkter Abruf lieferte HTTP 503; keine Übernahme aus Suchvorschauen."
+    },
+    {
+      "url": "https://www.pexels.com/license/",
+      "result": "Aktuelle Original-Lizenzseite gelesen; keine neue konkrete Bildzuordnung ausgewählt."
+    }
+  ],
+  "additionalCandidateReview": {
+    "name": "Easy Overnight Oats and Berries — USDA Team Nutrition",
+    "recipeSource": "https://theicn.org/cnrb/pdfs/cacfp_breakfast_planner_family_recipes_ages_6-18/usdacacfp_breakfast_family_Easy-Overnight-Oats-and-Berries_ages6-18_508c.pdf",
+    "photoSource": "https://www.flickr.com/photos/usdagov/52644423356",
+    "rightsSource": "https://www.usda.gov/about-usda/policies-and-links",
+    "status": "Nicht importiert",
+    "reason": "USDA-PDF, USDA-Policy, Flickr-Original und Commons-Public-Domain-Mark geprüft. Keine weltweit explizite Freigabe für diesen konkreten Text/Foto-Nachweis gesichert; US-Gemeinfreiheit nicht stillschweigend als weltweite Lizenz behauptet. Für spätere Prüfung dokumentiert.",
+    "preparationNote": "Original verwendet Tiefkühlbeeren ohne Erhitzen. Vor einer möglichen App-Übernahme Wärmebehandlung anhand BfR-Hinweisen prüfen: https://www.bfr.bund.de/presseinformation/tiefkuehlbeeren-vor-dem-verzehr-besser-gut-durchkochen/"
+  }
+}
