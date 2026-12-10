@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-09",
+  "reviewedAt": "2026-12-10",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1213,6 +1213,23 @@
       "reviewedAt": "2026-12-09",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Dutch_Wentelteefjes_-_%28French_toast%29_-_%28arme_riddere%29.jpg",
       "originalPhotoSha256": "955281e52c703f4bb07629643b7a58c3064bfe251025418c3f9315115fc8b0c7"
+    },
+    {
+      "recipeId": "beeren-porridge",
+      "path": "assets/recipe-photos/beeren-porridge.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Porridge_with_berries.JPG",
+      "author": "Maryjeanne.li",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Porridge with berries",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Helle obere und untere Rahmenränder beschnitten (2000 × 1334 Pixel ab y=333), proportional auf 700 × 467 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Speise unverändert; bearbeitetes Foto unter CC BY-SA 3.0.",
+      "review": "Serviervorschlag: Porridge mit Beeren. Die Foto-Variante enthält laut Originalquelle fettarme Milch und ist daher nicht vegan bzw. milchfrei. Die RESERVE-Fassung verwendet Haferdrink. Genaue Rezeptur, Garzustand und Portionsgrösse der Aufnahme sind nicht belegt. Zutaten, Allergene und Nährwerte beschreiben ausschliesslich die RESERVE-Fassung, nicht die Foto-Variante.",
+      "reviewedAt": "2026-12-10",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Porridge_with_berries.JPG",
+      "originalPhotoSha256": "9701c484d603b9c34cc00d4d328b44b07b1d20563a15d827a3638aeca6d47605"
     }
   ]
 }
