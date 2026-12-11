@@ -1,0 +1,37 @@
+[
+  {
+    "name": "recipe-original",
+    "url": "https://de.wikibooks.org/w/index.php?title=Kochbuch/_Waffeln&oldid=900010",
+    "retrievedAt": "2026-12-11",
+    "htmlSha256": "2e0606fb074f13d4c42c5936d7b94d392707724e999c9d68517c2d84d9afd5c3",
+    "snapshotSha256": "21280b41749818d4ccf6fb2f1c2f34b0c67a48842729ef23c80083caaa97a499"
+  },
+  {
+    "name": "recipe-history",
+    "url": "https://de.wikibooks.org/w/index.php?action=history&title=Kochbuch/_Waffeln",
+    "retrievedAt": "2026-12-11",
+    "htmlSha256": "b1c543de2ce5e035aad2eaaeaeba253a410c548b82c32f4f7f58895d45d93335",
+    "snapshotSha256": "9f1f541b09d939d7649d803fcc2fff1e0e160bb79532e5f390b5972c5284e3a4"
+  },
+  {
+    "name": "photo-original-page",
+    "url": "https://commons.wikimedia.org/wiki/File:01_Waffel_2012.JPG",
+    "retrievedAt": "2026-12-11",
+    "htmlSha256": "6b6b4991c6fc0cd7f84753466eb18de21e4f639a78909610bbe6b65294dd3169",
+    "snapshotSha256": "12dda256e70109fbca5b3f48f2e26193c9e8e9d40c95f052f5cfe3a4531b864f"
+  },
+  {
+    "name": "license-text-cc-by-sa-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "retrievedAt": "2026-12-11",
+    "htmlSha256": "d7cd41bd895a6b1f45b9af0f3f4b8dc71bf1e4ba0527ace68944288a99abf228",
+    "snapshotSha256": "5dcff9c3e8dcd89501992321bb2cb911d30527933562383d34f1ac0811a5d931"
+  },
+  {
+    "name": "license-photo-cc-by-sa-3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+    "retrievedAt": "2026-12-11",
+    "htmlSha256": "cb3f0fbf0e2f7ba852a8d4ed745ab6da5f7f3c6201acdb3e79a3a47f3aac0fcc",
+    "snapshotSha256": "3fd11778cc38531ff77d786ac8847a64cee51450e36e36d9c7d32cf953ad2824"
+  }
+]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-10",
+  "reviewedAt": "2026-12-11",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1230,6 +1230,23 @@
       "reviewedAt": "2026-12-10",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Porridge_with_berries.JPG",
       "originalPhotoSha256": "9701c484d603b9c34cc00d4d328b44b07b1d20563a15d827a3638aeca6d47605"
+    },
+    {
+      "recipeId": "wikibooks-waffeln-grundrezept",
+      "path": "assets/recipe-photos/wikibooks-waffeln-grundrezept.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:01_Waffel_2012.JPG",
+      "author": "Silar",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "01 Waffel 2012",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Proportional auf 700 × 467 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 3.0.",
+      "review": "Serviervorschlag: Herzwaffeln mit Fruchtbelag und Himbeeren. Genaue Foto-Rezeptur und Portionsgrösse sind unbekannt; kein Foto des Wikibooks-Grundrezepts. Fruchtbelag und Beeren sind nicht Bestandteil der berechneten RESERVE-Fassung. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das Grundrezept.",
+      "reviewedAt": "2026-12-11",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/01_Waffel_2012.JPG",
+      "originalPhotoSha256": "fcfee95501a792226c9bb84456b7a96726e4211313734427aaa0edccce6e4c8f"
     }
   ]
 }

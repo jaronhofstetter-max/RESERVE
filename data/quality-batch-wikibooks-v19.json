@@ -1,0 +1,184 @@
+[
+  {
+    "id": "wikibooks-waffeln-grundrezept",
+    "name": "Waffeln – Grundrezept",
+    "type": "Dessert",
+    "diet": "Vegetarisch",
+    "dish": "🧇",
+    "cuisine": "Deutschsprachig",
+    "mealTimes": [
+      "Frühstück",
+      "Zwischenmahlzeit"
+    ],
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "difficulty": "Einfach",
+    "allergens": [
+      "Gluten",
+      "Ei",
+      "Milch"
+    ],
+    "tags": [
+      "Wikibooks",
+      "Waffeln",
+      "Gebäck",
+      "Waffeleisen"
+    ],
+    "ingredients": [
+      {
+        "name": "Weizenmehl",
+        "amount": 50,
+        "unit": "g"
+      },
+      {
+        "name": "Backpulver",
+        "amount": 1.6,
+        "unit": "g"
+      },
+      {
+        "name": "Butter ungesalzen",
+        "amount": 15,
+        "unit": "g"
+      },
+      {
+        "name": "Ei ohne Schale",
+        "amount": 30,
+        "unit": "g"
+      },
+      {
+        "name": "Zucker",
+        "amount": 10,
+        "unit": "g"
+      },
+      {
+        "name": "Vollmilch",
+        "amount": 50,
+        "unit": "ml"
+      },
+      {
+        "name": "Vanillezucker",
+        "amount": 0.8,
+        "unit": "g"
+      },
+      {
+        "name": "Salz",
+        "amount": 0.05,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Mehl und Backpulver in einer Schüssel vermischen. Butter bei geringer Hitze schmelzen und wieder abkühlen lassen; sie soll noch flüssig, aber nicht heiss sein.",
+      "Eier ohne Schale abwiegen und schaumig schlagen. Zucker unterrühren, danach Milch, Vanillezucker und Salz einarbeiten. Die abgekühlte Butter unter Rühren dazugeben.",
+      "Die Mehlmischung nach und nach zur Eiermilch geben und gründlich zu einem gleichmässigen Teig verrühren. Das Waffeleisen nach Herstellerangabe vorheizen.",
+      "Eine zur Form passende Teigmenge in das heisse Waffeleisen geben, schliessen und ungefähr 2–3 Minuten backen. Die Waffel soll goldbraun und im Inneren vollständig durchgebacken sein; die genaue Zeit hängt vom Gerät ab.",
+      "Die fertige Waffel vorsichtig mit hitzefestem Werkzeug herausnehmen. Den übrigen Teig portionsweise ebenso backen. Waffeln einzeln auf einem Rost ablegen, damit sie nicht durch Stapeln weich werden."
+    ],
+    "status": "approved",
+    "description": "Klassischer Waffelteig mit Mehl, Butter, Eiern und Milch. Eine App-Portion entspricht einem Zehntel des Originalansatzes, ungefähr einer grossen Waffel.",
+    "equipment": [
+      "Waffeleisen",
+      "Küchenwaage",
+      "Schüsseln",
+      "Handrührgerät oder Schneebesen",
+      "Kleiner Topf",
+      "Schöpfkelle",
+      "Hitzefeste Zange",
+      "Kuchengitter"
+    ],
+    "prepNotes": [
+      "Die Quelle nennt 10–20 Waffeln je nach Grösse des Waffeleisens, keine Personenzahl. Berechnungsbasis ist die niedrigere Ausbeute von zehn grossen Waffeln: eine App-Portion = 1/10 des Ansatzes. Bei 20 kleinen Waffeln entsprechen zwei kleine einer App-Portion. Dies ist keine garantierte Stückzahl.",
+      "Für den vollständigen Originalansatz auf zehn App-Portionen stellen: 500 g Mehl, 1 Päckchen Backpulver, 150 g Butter, 6 Eier, 100 g Zucker, 500 ml Milch, 1 Päckchen Vanillezucker und 1 Prise Salz.",
+      "Offengelegte Arbeitsannahmen: Backpulverpäckchen 16 g, Vanillezuckerpäckchen 8 g, Ei ohne Schale 50 g und Prise Salz 0.5 g. Packungen und Eier können abweichen; diese Gewichte sind keine exakten Mengenangaben des Originals. Pro App-Portion werden 30 g Ei benötigt: Ei verquirlen und abwiegen oder den vollständigen Ansatz mit sechs Eiern zubereiten.",
+      "15 Minuten Vorbereitung und 30 Minuten Backzeit sind App-Schätzungen für zehn nacheinander gebackene grosse Waffeln. Die Quelle nennt nur 2–3 Minuten je Backvorgang; bei mehr Backvorgängen oder anderen Geräten kann es länger dauern.",
+      "Berechnet mit Vollmilch, ungesalzener Butter und Weizenmehl. Einfetten des Eisens ist im Original nicht beziffert: Gerät nach Anleitung verwenden; zusätzlich erforderliches Fett ist nicht in den Nährwerten enthalten.",
+      "Serviervorschlag: Herzwaffeln mit Fruchtbelag und Himbeeren. Genaue Foto-Rezeptur und Portionsgrösse sind unbekannt; kein Foto des Wikibooks-Grundrezepts. Fruchtbelag und Beeren sind nicht Bestandteil der berechneten RESERVE-Fassung. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das Grundrezept."
+    ],
+    "doneness": "Die Waffeln sind goldbraun, lösen sich von der Form und haben innen keinen flüssigen, rohen Teig mehr. Bei Bedarf etwas länger backen.",
+    "substitutions": [
+      "Andere Milch- oder Mehlprodukte ergeben eine Abwandlung. Konsistenz, Allergene und Nährwerte verändern sich; für glutenfreie Waffeln ein dafür ausgelegtes Rezept verwenden."
+    ],
+    "leftovers": "Auf dem Rost vollständig abkühlen lassen, abgedeckt im Kühlschrank aufbewahren und innerhalb von zwei Tagen verbrauchen. Vor dem Essen gründlich erhitzen; auf einem Rost werden sie wieder knuspriger.",
+    "safety": "Waffeleisen und austretender Dampf sind heiss. Nur geeignete hitzefeste Werkzeuge verwenden. Rohen Teig wegen roher Eier und rohen Mehls nicht probieren, Waffeln vollständig durchbacken. Produktetiketten auf Allergene prüfen.",
+    "recipeCredit": {
+      "author": "Wikibooks-Mitwirkende (siehe Versionsgeschichte)",
+      "provider": "Wikibooks",
+      "source": "https://de.wikibooks.org/w/index.php?title=Kochbuch/_Waffeln&oldid=900010",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+      "originalServings": 10,
+      "originalServingsUnit": "Waffeln (untere Ausbeute; keine Personenangabe)",
+      "adaptation": "Neu formuliert, auf 1/10 des Ansatzes umgerechnet. Originalausbeute 10–20 Waffeln, nicht Personen. Päckchen, Eier und Prise durch dokumentierte Arbeitsgewichte ergänzt; Zeit, Geräte-, Gar- und Aufbewahrungshinweise ergänzt. Nährwerte unabhängig geschätzt; Belag nicht enthalten. Bearbeiteter Text unter CC BY-SA 4.0. Autorenhistorie: https://de.wikibooks.org/w/index.php?action=history&title=Kochbuch/_Waffeln"
+    },
+    "resilience": {
+      "power": "normal",
+      "refrigeration": "required",
+      "shelfStableShare": 0.4,
+      "waterMl": 0,
+      "noCook": false,
+      "onePot": false
+    },
+    "image": "assets/recipe-photos/wikibooks-waffeln-grundrezept.webp",
+    "nutritionEstimate": {
+      "method": "Zutatenbasierte Schätzung aus USDA SR Legacy und Schweizer Produktetiketten; keine Messung der fertigen Speise.",
+      "basis": "1/10 des Originalansatzes, ungefähr eine grosse oder zwei kleine Waffeln; keine belegte Personenportion. Eier 50 g ohne Schale, Backpulver 16 g/Päckchen, Vanillezucker 8 g/Päckchen, Salz 0.5 g/Prise; Milchdichte 1.03 g/ml angenommen. Verfügbare Kohlenhydrate ohne Ballaststoffe. Kein Belag oder zusätzliches Fett zum Einfetten.",
+      "sources": "docs/recipe-candidates/import-2026-12-11/nutrition-values.json",
+      "ingredients": [
+        {
+          "name": "Weizenmehl",
+          "grams": 50,
+          "foodKey": "169761",
+          "excluded": false
+        },
+        {
+          "name": "Backpulver",
+          "grams": 1.6,
+          "foodKey": "baking-powder",
+          "excluded": false
+        },
+        {
+          "name": "Butter ungesalzen",
+          "grams": 15,
+          "foodKey": "173430",
+          "excluded": false
+        },
+        {
+          "name": "Ei ohne Schale",
+          "grams": 30,
+          "foodKey": "171287",
+          "excluded": false
+        },
+        {
+          "name": "Zucker",
+          "grams": 10,
+          "foodKey": "169655",
+          "excluded": false
+        },
+        {
+          "name": "Vollmilch",
+          "grams": 51.5,
+          "foodKey": "171265",
+          "excluded": false
+        },
+        {
+          "name": "Vanillezucker",
+          "grams": 0.8,
+          "foodKey": "vanilla-sugar",
+          "excluded": false
+        },
+        {
+          "name": "Salz",
+          "grams": 0.05,
+          "foodKey": "salt",
+          "excluded": false
+        }
+      ]
+    },
+    "nutrition": {
+      "kcal": 407.13,
+      "protein": 10.68,
+      "carbs": 50.6,
+      "fat": 17.19,
+      "fiber": 1.38
+    }
+  }
+]
