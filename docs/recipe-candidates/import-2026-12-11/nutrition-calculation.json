@@ -1,0 +1,100 @@
+{
+  "basis": "Ein Zehntel des Originalansatzes (eine grosse oder zwei kleine Waffeln); Schweizer Etikettwerte liefern verfügbare Kohlenhydrate. USDA: Gesamtkohlenhydrate minus Ballaststoffe.",
+  "ingredients": [
+    {
+      "ingredient": "Weizenmehl",
+      "grams": 50,
+      "nutrition": {
+        "kcal": 182.0,
+        "protein": 5.165,
+        "carbs": 36.805,
+        "fat": 0.49,
+        "fiber": 1.35
+      }
+    },
+    {
+      "ingredient": "Backpulver",
+      "grams": 1.6,
+      "nutrition": {
+        "kcal": 1.456,
+        "protein": 0.0016000000000000003,
+        "carbs": 0.35200000000000004,
+        "fat": 0.0016000000000000003,
+        "fiber": 0.0
+      }
+    },
+    {
+      "ingredient": "Butter ungesalzen",
+      "grams": 15,
+      "nutrition": {
+        "kcal": 107.55,
+        "protein": 0.1275,
+        "carbs": 0.009,
+        "fat": 12.165,
+        "fiber": 0.0
+      }
+    },
+    {
+      "ingredient": "Ei ohne Schale",
+      "grams": 30,
+      "nutrition": {
+        "kcal": 42.9,
+        "protein": 3.7680000000000002,
+        "carbs": 0.21599999999999997,
+        "fat": 2.853,
+        "fiber": 0.0
+      }
+    },
+    {
+      "ingredient": "Zucker",
+      "grams": 10,
+      "nutrition": {
+        "kcal": 38.7,
+        "protein": 0.0,
+        "carbs": 10.0,
+        "fat": 0.0,
+        "fiber": 0.0
+      }
+    },
+    {
+      "ingredient": "Vollmilch",
+      "grams": 51.5,
+      "nutrition": {
+        "kcal": 31.415,
+        "protein": 1.62225,
+        "carbs": 2.472,
+        "fat": 1.67375,
+        "fiber": 0.0
+      }
+    },
+    {
+      "ingredient": "Vanillezucker",
+      "grams": 0.8,
+      "nutrition": {
+        "kcal": 3.1120000000000005,
+        "protein": 0.0,
+        "carbs": 0.7440000000000001,
+        "fat": 0.0088,
+        "fiber": 0.027200000000000002
+      }
+    },
+    {
+      "ingredient": "Salz",
+      "grams": 0.05,
+      "nutrition": {
+        "kcal": 0.0,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 0.0,
+        "fiber": 0.0
+      }
+    }
+  ],
+  "perPortionEstimate": {
+    "kcal": 407.13,
+    "protein": 10.68,
+    "carbs": 50.6,
+    "fat": 17.19,
+    "fiber": 1.38
+  }
+}

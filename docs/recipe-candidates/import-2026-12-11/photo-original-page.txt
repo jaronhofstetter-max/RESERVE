@@ -1,0 +1,329 @@
+Source: https://commons.wikimedia.org/wiki/File:01_Waffel_2012.JPG
+Retrieved: 2026-12-11
+Extracted readable page text; HTML SHA-256: 6b6b4991c6fc0cd7f84753466eb18de21e4f639a78909610bbe6b65294dd3169
+
+File:01 Waffel 2012.JPG - Wikimedia Commons
+Jump to content
+Main menu
+Main menu
+move to sidebar
+hide
+Navigate
+Main page
+Welcome
+Community portal
+Village pump
+Help center
+Participate
+Upload file
+Recent changes
+Latest files
+Random file
+Contact us
+Special pages
+Search
+Search
+English
+Appearance
+Donate
+Create account
+Log in
+Personal tools
+Donate
+Create account
+Log in
+Contents
+move to sidebar
+hide
+Beginning
+1
+File
+2
+Summary
+3
+Licensing
+4
+File history
+5
+File usage on Commons
+6
+File usage on other wikis
+7
+Metadata
+Toggle the table of contents
+File
+:
+01 Waffel 2012.JPG
+File
+Discussion
+English
+Read
+Edit
+View history
+Tools
+Tools
+move to sidebar
+hide
+Actions
+Read
+Edit
+View history
+General
+What links here
+Related changes
+Permanent link
+Page information
+Cite this page
+Get shortened URL
+Concept URI
+Print/export
+Download as PDF
+Printable version
+In other projects
+Appearance
+move to sidebar
+hide
+From Wikimedia Commons, the free media repository
+Size of this preview:
+712 × 475 pixels
+.
+Other resolution:
+330 × 220 pixels
+.
+Original file
+(712 × 475 pixels, file size: 271 KB, MIME type:
+image/jpeg
+)
+File information
+Structured data
+Captions
+Captions
+English
+Add a one-line explanation of what this file represents
+Summary
+[
+edit
+]
+Description
+01 Waffel 2012.JPG
+English:
+Cuisine of Subcarpathia
+Date
+25 August 2012, 11:43:59
+Source
+Own work
+Author
+Silar
+Licensing
+[
+edit
+]
+I, the copyright holder of this work, hereby publish it under the following license:
+This file is licensed under the
+Creative Commons
+Attribution-Share Alike 3.0 Unported
+license.
+You are free:
+to share
+– to copy, distribute and transmit the work
+to remix
+– to adapt the work
+Under the following conditions:
+attribution
+– You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+share alike
+– If you remix, transform, or build upon the material, you must distribute your contributions under the
+same or compatible license
+as the original.
+https://creativecommons.org/licenses/by-sa/3.0
+CC BY-SA 3.0
+Creative Commons Attribution-Share Alike 3.0
+true
+true
+File history
+Click on a date/time to view the file as it appeared at that time.
+Date/Time
+Thumbnail
+Dimensions
+User
+Comment
+current
+12:28, 11 February 2013
+712 × 475
+(271 KB)
+Silar
+(
+talk
+|
+contribs
+)
+User created page with UploadWizard
+You cannot overwrite this file.
+File usage on Commons
+There are no pages that use this file.
+File usage on other wikis
+The following other wikis use this file:
+Usage on en.wikipedia.org
+User talk:Sminthopsis84/Archive 5
+User talk:Bishonen/Archive 18
+Usage on hy.wikipedia.org
+Վաֆլի
+Metadata
+This file contains additional information such as Exif metadata which may have been added by the digital camera, scanner, or software program used to create or digitize it. If the file has been modified from its original state, some details such as the timestamp may not fully reflect those of the original file. The timestamp is only as accurate as the clock in the camera, and it may be completely wrong.
+Camera manufacturer
+SONY
+Camera model
+DSC-H50
+Author
+Picasa
+Exposure time
+1/640 sec (0.0015625)
+F-number
+f/5.6
+ISO speed rating
+400
+Date and time of data generation
+11:43, 25 August 2012
+Lens focal length
+5.2 mm
+Horizontal resolution
+96 dpi
+Vertical resolution
+96 dpi
+Software used
+Picasa
+File change date and time
+11:37, 11 February 2013
+Y and C positioning
+Co-sited
+Exposure Program
+Normal program
+Exif version
+2.21
+Date and time of digitizing
+11:43, 25 August 2012
+Meaning of each component
+Y
+Cb
+Cr
+does not exist
+Image compression mode
+3
+APEX exposure bias
+0
+Maximum land aperture
+2.875 APEX (f/2.71)
+Metering mode
+Pattern
+Light source
+Unknown
+Flash
+Flash fired, strobe return light detected, compulsory flash firing
+Supported Flashpix version
+1
+Color space
+sRGB
+File source
+Digital still camera
+Scene type
+A directly photographed image
+Unique image ID
+648799e2d3aaa4227bfd16d83369cb5c
+IIM
+version
+4
+Structured data
+Items portrayed in this file
+depicts
+creator
+some value
+object of statement has role
+:
+photographer
+author name string
+:
+Silar
+Wikimedia username
+:
+Silar
+URL
+:
+http://commons.wikimedia.org/wiki/User:Silar
+copyright status
+copyrighted
+copyright license
+Creative Commons Attribution-ShareAlike 3.0 Unported
+inception
+25 August 2012
+captured with
+Sony Cyber-shot DSC-H50
+source of file
+original creation by uploader
+media type
+image/jpeg
+checksum
+1842b657baf20010e7b0e553a6cbd7ea08b3666c
+determination method or standard
+:
+SHA-1
+data size
+277,608
+byte
+height
+475
+pixel
+width
+712
+pixel
+exposure time
+0.0015625
+second
+f-number
+5.6
+ISO speed
+400
+instance of
+photograph
+focal length
+5.2
+millimetre
+Retrieved from "
+https://commons.wikimedia.org/w/index.php?title=File:01_Waffel_2012.JPG&oldid=1156244484
+"
+Categories
+:
+Heart-shaped waffles
+Raspberry as cake garnish
+Flour-based food of Subcarpathia
+Hidden categories:
+CC-BY-SA-3.0
+Self-published work
+Taken with Sony DSC-H50
+This page was last edited on 30 January 2026, at 04:55.
+Files are available under licenses specified on their description page. All structured data from the file namespace is available under the
+Creative Commons CC0 License
+; all unstructured text is available under the
+Creative Commons Attribution-ShareAlike License
+;
+additional terms may apply.
+By using this site, you agree to the
+Terms of Use
+and the
+Privacy Policy
+.
+Privacy policy
+About Wikimedia Commons
+Disclaimers
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+Search
+Search
+Toggle the table of contents
+File
+:
+01 Waffel 2012.JPG
+Add topic
