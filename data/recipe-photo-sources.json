@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-11",
+  "reviewedAt": "2026-12-12",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1247,6 +1247,23 @@
       "reviewedAt": "2026-12-11",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/01_Waffel_2012.JPG",
       "originalPhotoSha256": "fcfee95501a792226c9bb84456b7a96726e4211313734427aaa0edccce6e4c8f"
+    },
+    {
+      "recipeId": "tomaten-kaese-brot",
+      "path": "assets/recipe-photos/tomaten-kaese-brot.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Melbatoast.jpg",
+      "author": "Marbles35",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Melbatoast",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Proportional auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 4.0.",
+      "review": "Serviervorschlag: Melbatoast mit Käse und Tomate. Das RESERVE-Rezept verwendet Vollkornbrot; die Aufnahme zeigt dünnen Melbatoast und eine zusätzliche Kräutergarnitur. Brotzusammensetzung, Käsesorte, weitere Zutaten und Portionsgrösse des Fotos sind nicht belegt. Keine behauptete Vollkorn- oder allergenfreie Foto-Variante. Zutaten, Allergene und Nährwerte gelten ausschliesslich für die RESERVE-Fassung; die Kräutergarnitur gehört nicht dazu.",
+      "reviewedAt": "2026-12-12",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Melbatoast.jpg",
+      "originalPhotoSha256": "005a10e0b00deddff8b6bdf6fb8e040a8c2c1549dbc8659e8e2021e2c2ebb131"
     }
   ]
 }

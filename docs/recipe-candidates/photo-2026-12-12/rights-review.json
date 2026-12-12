@@ -1,0 +1,34 @@
+{
+  "reviewedAt": "2026-12-12",
+  "baseCommit": "c58da1b0034fc6787ce49fb5fc6f5a19d66d00c6",
+  "text": {
+    "action": "Existing RESERVE recipe retained, no external recipe text or instructions imported. Photo license does not license or modify the recipe text.",
+    "repositorySource": "https://github.com/jaronhofstetter-max/RESERVE/blob/c58da1b0034fc6787ce49fb5fc6f5a19d66d00c6/data/recipes.json",
+    "recipeId": "tomaten-kaese-brot"
+  },
+  "photo": {
+    "recipeId": "tomaten-kaese-brot",
+    "path": "assets/recipe-photos/tomaten-kaese-brot.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Melbatoast.jpg",
+    "author": "Marbles35",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Melbatoast",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 4.0.",
+    "review": "Serviervorschlag: Melbatoast mit Käse und Tomate. Das RESERVE-Rezept verwendet Vollkornbrot; die Aufnahme zeigt dünnen Melbatoast und eine zusätzliche Kräutergarnitur. Brotzusammensetzung, Käsesorte, weitere Zutaten und Portionsgrösse des Fotos sind nicht belegt. Keine behauptete Vollkorn- oder allergenfreie Foto-Variante. Zutaten, Allergene und Nährwerte gelten ausschliesslich für die RESERVE-Fassung; die Kräutergarnitur gehört nicht dazu.",
+    "reviewedAt": "2026-12-12",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Melbatoast.jpg",
+    "originalPhotoSha256": "005a10e0b00deddff8b6bdf6fb8e040a8c2c1549dbc8659e8e2021e2c2ebb131"
+  },
+  "originalPhotoSha1": "e0c7c578cbffbfc965ff194d3aef3e37a76b6673",
+  "originalBytes": 778110,
+  "localPhotoSha256": "da8d627e57420a099deab599c2d23fe49feef8e09ed9c37e9a30899a45c5777a",
+  "commercialUse": true,
+  "adaptationAllowed": true,
+  "attributionRequired": true,
+  "shareAlike": "CC BY-SA 4.0",
+  "visualReview": "Real photo of cheese and tomato on melba toast with green herb garnish; no people or logos. Own work by uploader, 2019 upload. No AI-generated material used. Exact recipe not established."
+}
