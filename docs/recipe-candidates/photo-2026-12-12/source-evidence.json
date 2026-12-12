@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Melbatoast.jpg",
+    "retrievedAt": "2026-12-12",
+    "htmlSha256": "a61ca41274b97ae2e159ca63912664b78ba4f2d487e68785a7bb6497545939c4",
+    "snapshot": "photo-original-page.txt"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "retrievedAt": "2026-12-12",
+    "htmlSha256": "d7cd41bd895a6b1f45b9af0f3f4b8dc71bf1e4ba0527ace68944288a99abf228",
+    "snapshot": "photo-license.txt"
+  },
+  {
+    "url": "https://www.pexels.com/license/",
+    "retrievedAt": "2026-12-12",
+    "htmlSha256": "76d1dd1a32342b478a0405e6a6d7bfeb183aeb51c49917c52787b47dc8e6351c",
+    "snapshot": "pexels-license.txt"
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "id": "tomaten-kaese-brot",
+  "name": "Tomaten-Käse-Brot",
+  "type": "Frühstück",
+  "diet": "Vegetarisch",
+  "dish": "🥪",
+  "cuisine": "Europäisch",
+  "mealTimes": [
+    "Frühstück",
+    "Zwischenmahlzeit"
+  ],
+  "prepMinutes": 5,
+  "cookMinutes": 0,
+  "difficulty": "Sehr einfach",
+  "allergens": [
+    "Milch",
+    "Gluten"
+  ],
+  "tags": [
+    "vegetarisch",
+    "schnell",
+    "Brot"
+  ],
+  "ingredients": [
+    {
+      "name": "Vollkornbrot",
+      "amount": 2,
+      "unit": "Stück"
+    },
+    {
+      "name": "Tomaten",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "name": "Käse",
+      "amount": 60,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Tomaten in dünne, gleichmässige Scheiben schneiden und überschüssigen Saft kurz abtropfen lassen.",
+    "Vollkornbrot unmittelbar vor dem Servieren gleichmässig mit Käse belegen.",
+    "Tomatenscheiben darauf verteilen und direkt servieren, damit das Brot nicht durchweicht."
+  ],
+  "nutrition": {
+    "kcal": 440,
+    "protein": 24,
+    "carbs": 42,
+    "fat": 20,
+    "fiber": 7
+  },
+  "status": "approved",
+  "description": "Ein schnelles Vollkornbrot mit mildem Käse und saftigen frischen Tomaten.",
+  "equipment": [
+    "Schneidebrett",
+    "Küchenmesser",
+    "Teller"
+  ],
+  "prepNotes": [
+    "Tomaten gründlich waschen und Käse bis zur Verwendung gekühlt halten."
+  ],
+  "doneness": "Keine Garstufe erforderlich; Tomaten frisch und Brot noch formstabil.",
+  "substitutions": [
+    "Tomaten können durch Gurke ersetzt werden.",
+    "Käse kann durch eine passende milde Käsealternative ersetzt werden."
+  ],
+  "leftovers": "Belegtes Brot am besten sofort essen; einzelne Zutaten separat gekühlt lagern.",
+  "safety": "Käse bis zur Verwendung gekühlt halten und geschnittene Tomaten nicht unnötig lange bei Raumtemperatur lagern."
+}
