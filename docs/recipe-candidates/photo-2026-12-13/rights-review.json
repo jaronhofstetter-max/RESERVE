@@ -1,0 +1,39 @@
+{
+  "reviewedAt": "2026-12-13",
+  "baseCommit": "f5b8ed86acd96f51944c81f5f9a73f0d09b9ff97",
+  "text": {
+    "action": "Existing RESERVE recipe retained; no external recipe text or instructions imported. Photo license is separate and does not license recipe text.",
+    "repositorySource": "https://github.com/jaronhofstetter-max/RESERVE/blob/f5b8ed86acd96f51944c81f5f9a73f0d09b9ff97/data/recipes.json",
+    "recipeId": "joghurt-fruechte-bowl"
+  },
+  "photo": {
+    "recipeId": "joghurt-fruechte-bowl",
+    "path": "assets/recipe-photos/joghurt-fruechte-bowl.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Yogurt_fruit_bowl.jpg",
+    "author": "Jumbocombo0811",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Yogurt fruit bowl",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Tuchränder oben und unten beschnitten (1125 × 1125 Pixel ab x=0, y=450), auf 700 × 700 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Speise unverändert; bearbeitetes Foto unter CC BY-SA 4.0.",
+    "review": "Serviervorschlag: Joghurt mit Banane, Erdbeeren, dunklen Beeren und Haferflocken laut Originalbeschreibung. Genaue Joghurtsorte, Beerenzubereitung, weitere Zutaten und Portionsgrösse sind nicht belegt. Das sichtbare braune Streugewürz ist nicht identifiziert und gehört nicht zur berechneten RESERVE-Fassung. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das RESERVE-Rezept, nicht für die Foto-Variante.",
+    "reviewedAt": "2026-12-13",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Yogurt_fruit_bowl.jpg",
+    "originalPhotoSha256": "aad7a0de2988ef209a64c7146c418fdb786c67b2ae052e9505938d913e3d7b72"
+  },
+  "permanentPhotoPage": "https://commons.wikimedia.org/w/index.php?title=File:Yogurt_fruit_bowl.jpg&oldid=1165280208",
+  "originalPhotoSha1": "1024ef140605d60270471382f5629b6a15439af8",
+  "originalBytes": 714490,
+  "originalDimensions": [
+    1125,
+    2000
+  ],
+  "localPhotoSha256": "483af3051e4813c3f2daa03b39862a87be917fab71a7fcadacd160c159238f9d",
+  "commercialUse": true,
+  "adaptationAllowed": true,
+  "attributionRequired": true,
+  "shareAlike": "CC BY-SA 4.0",
+  "visualReview": "Own-work fruit yogurt photograph, taken 2020-02-20, uploaded 2021-04-19; iPhone 11 Pro camera EXIF and Instagram processing. Visible banana, strawberries, dark berries, oats and brown powder. No people, logos or generated material used. Exact quantities, yogurt type and berry preparation unknown."
+}

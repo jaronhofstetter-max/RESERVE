@@ -1,0 +1,76 @@
+{
+  "id": "joghurt-fruechte-bowl",
+  "name": "Joghurt-Früchte-Bowl",
+  "type": "Frühstück",
+  "diet": "Vegetarisch",
+  "dish": "🥣",
+  "cuisine": "International",
+  "mealTimes": [
+    "Frühstück",
+    "Zwischenmahlzeit"
+  ],
+  "prepMinutes": 5,
+  "cookMinutes": 0,
+  "difficulty": "Sehr einfach",
+  "allergens": [
+    "Milch"
+  ],
+  "tags": [
+    "Frühstück",
+    "schnell",
+    "fruchtig"
+  ],
+  "ingredients": [
+    {
+      "name": "Naturjoghurt",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Haferflocken",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "Banane",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "name": "Beeren",
+      "amount": 100,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Naturjoghurt in eine saubere Schüssel geben und glatt rühren.",
+    "Haferflocken gleichmässig über den Joghurt verteilen. Für eine weichere Konsistenz 3–5 Minuten im Joghurt quellen lassen.",
+    "Banane schälen und in gleichmässige Scheiben schneiden. Beeren nach dem Waschen gut abtropfen lassen.",
+    "Banane und Beeren auf der Bowl verteilen und sofort servieren, solange die Früchte frisch und die Haferflocken nach Wunsch bissfest sind."
+  ],
+  "nutrition": {
+    "kcal": 470,
+    "protein": 21,
+    "carbs": 67,
+    "fat": 12,
+    "fiber": 10
+  },
+  "status": "approved",
+  "description": "Eine kühle Frühstücksbowl aus cremigem Naturjoghurt, Haferflocken, Banane und Beeren. Die Haferflocken geben Biss, während Banane und Beeren natürliche Süsse und Frische liefern.",
+  "equipment": [
+    "Frühstücksschüssel",
+    "Schneidebrett",
+    "Küchenmesser",
+    "Löffel"
+  ],
+  "prepNotes": [
+    "Beeren kontrollieren und vorsichtig waschen; Banane erst kurz vor dem Servieren schälen und schneiden."
+  ],
+  "doneness": "Keine Garstufe erforderlich: Die Bowl ist fertig, wenn die Früchte sauber vorbereitet sind und die gewünschte Quellzeit der Haferflocken erreicht ist.",
+  "substitutions": [
+    "Naturjoghurt kann durch eine ungesüsste pflanzliche Joghurtalternative ersetzt werden; Protein- und Fettgehalt können sich verändern.",
+    "Beeren können durch anderes frisches Obst ersetzt werden, wobei Süsse und Flüssigkeitsgehalt variieren."
+  ],
+  "leftovers": "Am besten frisch essen. Abgedeckte Reste sofort kühlen und innerhalb von 24 Stunden verbrauchen; geschnittene Banane kann sich dabei verfärben.",
+  "safety": "Milchprodukte und vorbereitete Früchte bis zum Verzehr gekühlt halten und nicht unnötig lange bei Raumtemperatur stehen lassen."
+}
