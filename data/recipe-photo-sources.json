@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-12",
+  "reviewedAt": "2026-12-13",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1264,6 +1264,23 @@
       "reviewedAt": "2026-12-12",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Melbatoast.jpg",
       "originalPhotoSha256": "005a10e0b00deddff8b6bdf6fb8e040a8c2c1549dbc8659e8e2021e2c2ebb131"
+    },
+    {
+      "recipeId": "joghurt-fruechte-bowl",
+      "path": "assets/recipe-photos/joghurt-fruechte-bowl.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Yogurt_fruit_bowl.jpg",
+      "author": "Jumbocombo0811",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Yogurt fruit bowl",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Tuchränder oben und unten beschnitten (1125 × 1125 Pixel ab x=0, y=450), auf 700 × 700 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Speise unverändert; bearbeitetes Foto unter CC BY-SA 4.0.",
+      "review": "Serviervorschlag: Joghurt mit Banane, Erdbeeren, dunklen Beeren und Haferflocken laut Originalbeschreibung. Genaue Joghurtsorte, Beerenzubereitung, weitere Zutaten und Portionsgrösse sind nicht belegt. Das sichtbare braune Streugewürz ist nicht identifiziert und gehört nicht zur berechneten RESERVE-Fassung. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das RESERVE-Rezept, nicht für die Foto-Variante.",
+      "reviewedAt": "2026-12-13",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Yogurt_fruit_bowl.jpg",
+      "originalPhotoSha256": "aad7a0de2988ef209a64c7146c418fdb786c67b2ae052e9505938d913e3d7b72"
     }
   ]
 }
