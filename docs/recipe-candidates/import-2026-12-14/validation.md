@@ -12,3 +12,5 @@
 - waitMinutes=240 berücksichtigt die vier Stunden Kühlzeit im bestehenden Zeitfilter. Einzige UI-Änderung ist «Std. Einweichen» zu «Std. Wartezeit».
 
 Upload ausschliesslich neuer Batch, Fotomanifest, Fotodatei, reserve-core-v3.js, Nährwertrechner und Belege dieses Ordners. Generierte Rezeptkataloge, Details und Anreicherungen älterer Batches ausgeschlossen.
+
+Die Browser-Prüfung der bestehenden Wartezeit erwartete noch die bewusst geänderte Anzeige «Einweichen». Erwartung auf «Wartezeit» aktualisiert und derselbe Browsertest prüft nun zusätzlich den neu geladenen Pudding mit vier Stunden Wartezeit/Kühlhinweis und unverändertem waitMinutes=240. Veröffentlichung erst nach bestandenem neuem CI-Lauf.
