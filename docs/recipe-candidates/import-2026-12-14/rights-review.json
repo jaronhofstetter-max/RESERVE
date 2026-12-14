@@ -1,0 +1,44 @@
+{
+  "reviewedAt": "2026-12-14",
+  "baseCommit": "1798a308350aba6f3806d443bda79f54774a810e",
+  "text": {
+    "author": "Rainer Zenz und weitere Wikibooks-Mitwirkende",
+    "provider": "Wikibooks",
+    "source": "https://de.wikibooks.org/w/index.php?title=Kochbuch/_Pudding_(Grundrezept_einfach)&oldid=1093476",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "originalServings": 3,
+    "adaptation": "Schokoladenvariante des Grundrezepts neu formuliert, auf eine von drei Portionen umgerechnet (Quelle 3–4). Aus den Bereichen 40–45 g Stärke und 20–30 g Kakao ausdrücklich 40 g Maisstärke und 20 g Kakao gewählt. Salz als 0.5 g/Ansatz, EL als 15 ml und Milchdichte als 1.03 g/ml angenommen. Optionale Zutaten und Ei-Cremevariante nicht enthalten. Kühlzeit, Garmerkmale und Handhabung erläutert; Nährwerte unabhängig geschätzt. Bearbeiteter Text unter CC BY-SA 4.0. Autorenhistorie: https://de.wikibooks.org/w/index.php?action=history&title=Kochbuch/_Pudding_(Grundrezept_einfach)"
+  },
+  "photo": {
+    "recipeId": "wikibooks-schokoladenpudding",
+    "path": "assets/recipe-photos/wikibooks-schokoladenpudding.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Small_chocolate_pudding.jpg",
+    "author": "Charles Haynes",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Small chocolate pudding / Chocolate pudding",
+    "provider": "Wikimedia Commons / Flickr",
+    "adaptation": "Proportional auf 700 × 481 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 2.0.",
+    "review": "Serviervorschlag: kleiner gestürzter Schokoladenpudding. Die genaue Foto-Rezeptur, Portionsgrösse und Zusammensetzung der Dekoration sind unbekannt. Helle Dekoration mit dunklen Punkten und Tellerverzierung gehören nicht zur berechneten RESERVE-Fassung. Keine behauptete Zubereitung nach dem Wikibooks-Rezept oder Allergenfreiheit der Foto-Variante; Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept.",
+    "reviewedAt": "2026-12-14",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Small_chocolate_pudding.jpg",
+    "originalPhotoSha256": "59f68377751105a72b728cd0a9f42e2940f02828770c13d7ee91ad6566a14579"
+  },
+  "flickrOriginal": "https://www.flickr.com/photos/87232391@N00/843546032/",
+  "photoOriginalSha1": "ae6d7b5e1210867b143f59db11a9249546144ac6",
+  "photoOriginalBytes": 1779835,
+  "localPhotoSha256": "933ef0da340d5cca4c2e4ab44b368aed3e0f81829b700713998325f4816412c9",
+  "commercialUse": {
+    "text": true,
+    "photo": true
+  },
+  "adaptation": {
+    "text": true,
+    "photo": true
+  },
+  "required": "Separate authors, source/license links and changes; adapted text CC BY-SA 4.0, photo CC BY-SA 2.0. No additional restrictions or implied endorsement.",
+  "photoReview": "Camera photograph, Canon PowerShot SD800 IS, taken 2007-07-16; Flickr original currently links to CC BY-SA 2.0, Commons reviewed 2007-10-23. Small moulded chocolate pudding with pale decorative piece and plate decoration; exact recipe unknown. No generated image used."
+}

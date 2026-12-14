@@ -1,0 +1,44 @@
+[
+  {
+    "snapshot": "photo-flickr-original.txt",
+    "source": "https://www.flickr.com/photos/87232391@N00/843546032/",
+    "retrievedAt": "2026-12-14",
+    "htmlSha256": "1ad6d7b870bef6e7b6e66cb3184b6bb798999f4df143ac0066c855f839f2a6c4"
+  },
+  {
+    "snapshot": "photo-license.txt",
+    "source": "https://creativecommons.org/licenses/by-sa/2.0/deed.de",
+    "retrievedAt": "2026-12-14",
+    "htmlSha256": "e1bb0432a3a15cc2170bd3d123c9105500820c01068a2b4040a8ba009b165b51"
+  },
+  {
+    "snapshot": "photo-original-page.txt",
+    "source": "https://commons.wikimedia.org/wiki/File:Small_chocolate_pudding.jpg",
+    "retrievedAt": "2026-12-14",
+    "htmlSha256": "2f360ae23800fd121de074aedc84f3d07dca96f65e2ba7f9a7bb5031291d379b"
+  },
+  {
+    "snapshot": "recipe-history.txt",
+    "source": "https://de.wikibooks.org/w/index.php?action=history&title=Kochbuch/_Pudding_(Grundrezept_einfach)",
+    "retrievedAt": "2026-12-14",
+    "htmlSha256": "b45b6e34d6396cebf5ad95c3cd9f2b77df14935742c6515f603cc182a1ca278a"
+  },
+  {
+    "snapshot": "recipe-original.txt",
+    "source": "https://de.wikibooks.org/w/index.php?title=Kochbuch/_Pudding_(Grundrezept_einfach)&oldid=1093476",
+    "retrievedAt": "2026-12-14",
+    "htmlSha256": "4bd63183bfa45d1ee41bcea8692e3444efd5ade9078938a4f4ddb956bde797d9"
+  },
+  {
+    "snapshot": "text-license.txt",
+    "source": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "retrievedAt": "2026-12-14",
+    "htmlSha256": "d7cd41bd895a6b1f45b9af0f3f4b8dc71bf1e4ba0527ace68944288a99abf228"
+  },
+  {
+    "source": "https://www.pexels.com/license/",
+    "retrievedAt": "2026-12-14",
+    "readVia": "Original page retrieved by web tool; raw archival request returned HTTP 403",
+    "licenseFacts": "Commercial app use and adaptation allowed; no attribution required. No unaltered standalone sale, stock redistribution, trademark use or implied endorsement. No recipe text rights inferred."
+  }
+]
