@@ -1,0 +1,148 @@
+[
+  {
+    "id": "wikibooks-schokoladenpudding",
+    "name": "Schokoladenpudding mit Kakao",
+    "type": "Dessert",
+    "diet": "Vegetarisch",
+    "dish": "🍮",
+    "cuisine": "Deutschsprachig",
+    "mealTimes": [
+      "Zwischenmahlzeit"
+    ],
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "waitMinutes": 240,
+    "difficulty": "Einfach",
+    "allergens": [
+      "Milch"
+    ],
+    "tags": [
+      "Wikibooks",
+      "Pudding",
+      "Kakao",
+      "Gekühlt"
+    ],
+    "ingredients": [
+      {
+        "name": "Vollmilch",
+        "amount": 166.66666666666666,
+        "unit": "ml"
+      },
+      {
+        "name": "Maisstärke",
+        "amount": 13.333333333333334,
+        "unit": "g"
+      },
+      {
+        "name": "Zucker",
+        "amount": 16.666666666666668,
+        "unit": "g"
+      },
+      {
+        "name": "Kakaopulver ungesüsst",
+        "amount": 6.666666666666667,
+        "unit": "g"
+      },
+      {
+        "name": "Salz",
+        "amount": 0.16666666666666666,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Die Milch abmessen und davon pro Portion etwa 30 ml kalt zum Anrühren zurückbehalten. Maisstärke, Kakaopulver, Zucker und Salz in einer Tasse mischen. Mit der zurückbehaltenen Milch zu einer glatten Mischung ohne trockene Klümpchen verrühren.",
+      "Die restliche Milch in einem ausreichend grossen Topf unter gelegentlichem Rühren aufkochen. Den Topf kurz vom Herd ziehen und die angerührte Stärkemischung mit einem Schneebesen gründlich einarbeiten.",
+      "Den Topf wieder auf den Herd stellen und den Pudding unter ständigem Rühren nochmals aufkochen. Gut eine Minute kochen lassen, dabei auch am Topfboden entlangrühren. Die Masse soll gleichmässig eindicken und glatt bleiben.",
+      "Schälchen oder Puddingförmchen mit kaltem Trinkwasser ausspülen und abtropfen lassen. Den heissen Pudding vorsichtig einfüllen. Kurz abdampfen lassen, dann zeitnah in den Kühlschrank stellen und mindestens vier Stunden vollständig fest werden lassen.",
+      "Den kalten Pudding direkt aus den Schälchen servieren oder nach vollständigem Festwerden vorsichtig auf Teller stürzen. Löst er sich nicht sauber, im Schälchen lassen; die Festigkeit hängt von Stärke, Kakao und Kühlung ab."
+    ],
+    "status": "approved",
+    "description": "Gekühlter Schokoladenpudding aus Milch, Maisstärke, Zucker und ungesüsstem Kakao. Nach 20 Minuten Zubereitung benötigt er mindestens vier Stunden Kühlzeit.",
+    "equipment": [
+      "Küchenwaage",
+      "Messbecher",
+      "Tasse",
+      "Schneebesen",
+      "Kochtopf",
+      "Drei Dessertschälchen oder Puddingförmchen",
+      "Kühlschrank"
+    ],
+    "prepNotes": [
+      "Die Quelle nennt 3–4 Portionen. Gemäss Nutzerregel werden drei als Basis verwendet. Alle Zutaten und Nährwerte gelten für eine dieser drei Portionen; für den vollständigen Ansatz auf drei Personen stellen.",
+      "Originalbereiche: 40–45 g Speisestärke und zusätzlich 20–30 g echtes Kakaopulver je 500 ml Milch. Diese Fassung wählt ausdrücklich 40 g Maisstärke und 20 g ungesüssten Kakao. Dies sind gewählte Mengen innerhalb der Bereiche, keine exakten Originalangaben.",
+      "Originalansatz für drei: 500 ml Milch, 40 g Maisstärke, 50 g Zucker, 20 g Kakao und eine Prise Salz. Die unbezifferte Prise wird als Arbeitsannahme mit 0.5 g angesetzt. Die gewählte Maisstärke konkretisiert die allgemein genannte Speisestärke.",
+      "Etwa 6 EL kalte Milch zum Anrühren entsprechen als Arbeitsannahme insgesamt 90 ml bei 15 ml/EL; diese werden von den 500 ml abgenommen, nicht zusätzlich zugegeben. Vollmilch 3.25 % und eine Dichte von 1.03 g/ml sind die Nährwertannahmen.",
+      "Die optionale Vanille-/Vanillinzuckerzugabe, Schokoladenraspel und die gesonderte Cremepudding-Variante mit Ei werden nicht verwendet. Kein Belag, keine Sauce und keine Fotodekoration eingerechnet.",
+      "20 Minuten Zubereitung laut Quelle werden für die App in 5 Minuten Vorbereitung und 15 Minuten Kochen aufgeteilt. Zusätzlich mindestens 240 Minuten Kühlzeit zum Festwerden; diese ist in der Wartezeit enthalten.",
+      "Serviervorschlag: kleiner gestürzter Schokoladenpudding. Die genaue Foto-Rezeptur, Portionsgrösse und Zusammensetzung der Dekoration sind unbekannt. Helle Dekoration mit dunklen Punkten und Tellerverzierung gehören nicht zur berechneten RESERVE-Fassung. Keine behauptete Zubereitung nach dem Wikibooks-Rezept oder Allergenfreiheit der Foto-Variante; Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept."
+    ],
+    "doneness": "Die Masse ist nach gut einer Minute erneutem Kochen glatt und deutlich gebunden. Nach mindestens vier Stunden im Kühlschrank ist der Pudding vollständig kalt und fest; nur ausreichend festen Pudding stürzen.",
+    "substitutions": [
+      "Andere Milchprodukte oder Pflanzendrinks verändern Geschmack, Festigkeit, Allergene und Nährwerte. Die Stärke gegebenenfalls nach deren Packungsanleitung anpassen; das ist eine Abwandlung."
+    ],
+    "leftovers": "Abgedeckt im Kühlschrank lagern und innerhalb von zwei Tagen verbrauchen. Saubere Löffel verwenden; nicht unnötig lange bei Raumtemperatur stehen lassen.",
+    "safety": "Heisse Milch und Pudding können spritzen und Verbrühungen verursachen. Unter Rühren erhitzen, genügend Platz im Topf lassen und kleine Förmchen vorsichtig befüllen. Zeitnah kühlen; Produktetiketten auf Allergene prüfen.",
+    "recipeCredit": {
+      "author": "Rainer Zenz und weitere Wikibooks-Mitwirkende",
+      "provider": "Wikibooks",
+      "source": "https://de.wikibooks.org/w/index.php?title=Kochbuch/_Pudding_(Grundrezept_einfach)&oldid=1093476",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+      "originalServings": 3,
+      "adaptation": "Schokoladenvariante des Grundrezepts neu formuliert, auf eine von drei Portionen umgerechnet (Quelle 3–4). Aus den Bereichen 40–45 g Stärke und 20–30 g Kakao ausdrücklich 40 g Maisstärke und 20 g Kakao gewählt. Salz als 0.5 g/Ansatz, EL als 15 ml und Milchdichte als 1.03 g/ml angenommen. Optionale Zutaten und Ei-Cremevariante nicht enthalten. Kühlzeit, Garmerkmale und Handhabung erläutert; Nährwerte unabhängig geschätzt. Bearbeiteter Text unter CC BY-SA 4.0. Autorenhistorie: https://de.wikibooks.org/w/index.php?action=history&title=Kochbuch/_Pudding_(Grundrezept_einfach)"
+    },
+    "resilience": {
+      "power": "low",
+      "refrigeration": "required",
+      "shelfStableShare": 0.2,
+      "waterMl": 50,
+      "noCook": false,
+      "onePot": true
+    },
+    "image": "assets/recipe-photos/wikibooks-schokoladenpudding.webp",
+    "nutritionEstimate": {
+      "method": "Zutatenbasierte Schätzung aus USDA SR Legacy und Schweizer Produktetiketten; keine Messung des fertigen Gerichts.",
+      "basis": "Eine von drei Portionen (Quelle 3–4). Gewählte Originalmengen: 40 g Maisstärke innerhalb 40–45 g, 20 g Kakao innerhalb 20–30 g. Milch 3.25 %, Dichte 1.03 g/ml; Prise Salz 0.5 g je Ansatz. Stärke-Etikettwerte unter 0.5 g für Fett/Protein mit jeweils 0.25 g/100 g angenähert. Verfügbare Kohlenhydrate ohne Ballaststoffe; Dekoration nicht enthalten.",
+      "sources": "docs/recipe-candidates/import-2026-12-14/nutrition-values.json",
+      "ingredients": [
+        {
+          "name": "Vollmilch",
+          "grams": 171.66666666666666,
+          "foodKey": "171265",
+          "excluded": false
+        },
+        {
+          "name": "Maisstärke",
+          "grams": 13.333333333333334,
+          "foodKey": "cornstarch",
+          "excluded": false
+        },
+        {
+          "name": "Zucker",
+          "grams": 16.666666666666668,
+          "foodKey": "169655",
+          "excluded": false
+        },
+        {
+          "name": "Kakaopulver ungesüsst",
+          "grams": 6.666666666666667,
+          "foodKey": "cocoa",
+          "excluded": false
+        },
+        {
+          "name": "Salz",
+          "grams": 0.16666666666666666,
+          "foodKey": "salt",
+          "excluded": false
+        }
+      ]
+    },
+    "nutrition": {
+      "kcal": 240.62,
+      "protein": 6.71,
+      "carbs": 36.97,
+      "fat": 7.01,
+      "fiber": 2.13
+    }
+  }
+]

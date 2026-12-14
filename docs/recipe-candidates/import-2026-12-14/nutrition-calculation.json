@@ -1,0 +1,67 @@
+{
+  "basis": "Eine von drei Portionen des Schokoladenpuddings; Schweizer Etikettwerte liefern verfügbare Kohlenhydrate. USDA: Gesamtkohlenhydrate minus Ballaststoffe.",
+  "ingredients": [
+    {
+      "ingredient": "Vollmilch",
+      "grams": 171.66666666666666,
+      "nutrition": {
+        "kcal": 104.71666666666665,
+        "protein": 5.4075,
+        "carbs": 8.239999999999998,
+        "fat": 5.579166666666667,
+        "fiber": 0.0
+      }
+    },
+    {
+      "ingredient": "Maisstärke",
+      "grams": 13.333333333333334,
+      "nutrition": {
+        "kcal": 47.33333333333334,
+        "protein": 0.03333333333333333,
+        "carbs": 11.466666666666667,
+        "fat": 0.03333333333333333,
+        "fiber": 0.13333333333333333
+      }
+    },
+    {
+      "ingredient": "Zucker",
+      "grams": 16.666666666666668,
+      "nutrition": {
+        "kcal": 64.50000000000001,
+        "protein": 0.0,
+        "carbs": 16.666666666666668,
+        "fat": 0.0,
+        "fiber": 0.0
+      }
+    },
+    {
+      "ingredient": "Kakaopulver ungesüsst",
+      "grams": 6.666666666666667,
+      "nutrition": {
+        "kcal": 24.06666666666667,
+        "protein": 1.2666666666666666,
+        "carbs": 0.5933333333333334,
+        "fat": 1.4,
+        "fiber": 2.0
+      }
+    },
+    {
+      "ingredient": "Salz",
+      "grams": 0.16666666666666666,
+      "nutrition": {
+        "kcal": 0.0,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 0.0,
+        "fiber": 0.0
+      }
+    }
+  ],
+  "perPortionEstimate": {
+    "kcal": 240.62,
+    "protein": 6.71,
+    "carbs": 36.97,
+    "fat": 7.01,
+    "fiber": 2.13
+  }
+}

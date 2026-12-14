@@ -36,7 +36,14 @@ try{
   }
   await page.evaluate(()=>startCook('chuchitisch-minestrone'));
   await page.waitForSelector('#cookView .recipe-source');
-  assert.ok((await page.locator('#cookView').innerText()).includes('+ 12 Std. Einweichen'));
+  assert.ok((await page.locator('#cookView').innerText()).includes('+ 12 Std. Wartezeit'));
+  await page.evaluate(()=>startCook('wikibooks-schokoladenpudding'));
+  await page.waitForFunction(()=>document.querySelector('#cookView h2')?.textContent==='Schokoladenpudding mit Kakao');
+  const puddingText=await page.locator('#cookView').innerText();
+  assert.ok(puddingText.includes('+ 4 Std. Wartezeit'));
+  assert.ok(puddingText.includes('mindestens vier Stunden Kühlzeit'));
+  assert.ok(!puddingText.includes('Einweichen'));
+  assert.equal(await page.evaluate(()=>recipes.find(r=>r.id==='wikibooks-schokoladenpudding').waitMinutes),240);
   await page.evaluate(()=>{localStorage.setItem('reserveProfile',JSON.stringify({people:2,diet:'Alles',avoid:'',dislikes:'',goal:'Schnell',maxMinutes:180}));});
   await page.evaluate(()=>startCook('chuchitisch-broccoli-linsen-salat'));
   const lentils=page.locator('#cookView .ingredient').filter({hasText:'Beluga-Linsen'});
