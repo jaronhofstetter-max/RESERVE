@@ -1,0 +1,39 @@
+{
+  "reviewedAt": "2026-12-15",
+  "baseCommit": "c11f0372f914ea90df47b3e385beee9fb1b69856",
+  "text": {
+    "action": "Existing RESERVE recipe retained; no external recipe text imported. No new text-license claim; photo license does not license recipe text.",
+    "repositorySource": "https://github.com/jaronhofstetter-max/RESERVE/blob/c11f0372f914ea90df47b3e385beee9fb1b69856/data/recipes.json",
+    "recipeId": "couscous-gemuese-bowl"
+  },
+  "photo": {
+    "recipeId": "couscous-gemuese-bowl",
+    "path": "assets/recipe-photos/couscous-gemuese-bowl.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Couscous-1.jpg",
+    "author": "Rainer Zenz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Couscous-1.jpg",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional auf 700 × 483 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 3.0.",
+    "review": "Serviervorschlag: Couscous mit Gemüse und Kichererbsen. Das Foto zeigt eine Variante mit gegartem Gemüse, unter anderem Karottenscheiben; das App-Rezept verwendet frische Paprika, Gurke und Tomaten. Genaue Foto-Rezeptur, Brühe, weitere Zutaten und Portionsgrösse sind unbekannt. Keine behauptete vegane Zubereitung oder Allergenfreiheit der Foto-Variante. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das RESERVE-Rezept.",
+    "reviewedAt": "2026-12-15",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Couscous-1.jpg",
+    "originalPhotoSha256": "fd3585d2156d4e500f76ea7e4e92679bd9eb1b9c623cbba9f5c15c1160118b75"
+  },
+  "permanentPhotoPage": "https://commons.wikimedia.org/w/index.php?title=File:Couscous-1.jpg&oldid=1279308894",
+  "originalPhotoSha1": "106f9771cbcc88c288c06e4637543b729772e0aa",
+  "originalBytes": 1196295,
+  "originalDimensions": [
+    2772,
+    1914
+  ],
+  "localPhotoSha256": "00ea01e3937d1cb7a99850b0217043d385ab8e45ed0a3d8845ca5fc9993bc6c9",
+  "commercialUse": true,
+  "adaptationAllowed": true,
+  "attributionRequired": true,
+  "shareAlike": "CC BY-SA 3.0",
+  "visualReview": "Photograph personally inspected. Couscous mound, chickpeas, cooked vegetables including carrot slices; not the exact cold fresh-vegetable recipe. Nikon E7900 EXIF and original upload dated 2006-04-07 support authentic photographic origin; own work by Rainer Zenz. No people or logos. Serving suggestion only."
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Couscous-1.jpg",
+    "file": "photo-original-page.html",
+    "sha256": "0a6ac3f7cdee1293915d28e20da3209929db6ad5ca041bee21bb25a72bf2622d",
+    "reviewedAt": "2026-12-15"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+    "file": "photo-license.html",
+    "sha256": "cb3f0fbf0e2f7ba852a8d4ed745ab6da5f7f3c6201acdb3e79a3a47f3aac0fcc",
+    "reviewedAt": "2026-12-15"
+  },
+  {
+    "url": "https://www.pexels.com/license/",
+    "directArchiveError": "HTTP Error 403: Forbidden",
+    "reviewedAt": "2026-12-15",
+    "reviewMethod": "Original page read using web search open; see corresponding text review."
+  }
+]
