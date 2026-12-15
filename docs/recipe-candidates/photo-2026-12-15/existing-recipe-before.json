@@ -1,0 +1,88 @@
+{
+  "id": "couscous-gemuese-bowl",
+  "name": "Couscous-Gemüse-Bowl",
+  "type": "Hauptmahlzeit",
+  "diet": "Vegan",
+  "dish": "🥗",
+  "cuisine": "Mediterran",
+  "mealTimes": [
+    "Mittagessen",
+    "Abendessen"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 10,
+  "difficulty": "Sehr einfach",
+  "allergens": [
+    "Gluten"
+  ],
+  "tags": [
+    "vegan",
+    "Couscous",
+    "Gemüse",
+    "schnell"
+  ],
+  "ingredients": [
+    {
+      "name": "Couscous",
+      "amount": 90,
+      "unit": "g"
+    },
+    {
+      "name": "Kichererbsen",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "name": "Paprika",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "name": "Gurke",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Tomaten",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 10,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    "Couscous nach Packungsangabe mit der vorgesehenen Menge heissem Wasser übergiessen und zugedeckt quellen lassen.",
+    "Paprika, Gurke und Tomaten in kleine, ähnlich grosse Stücke schneiden.",
+    "Vollständig gegarte Kichererbsen abspülen und gut abtropfen lassen.",
+    "Gequollenen Couscous mit einer Gabel auflockern und mit Gemüse sowie Kichererbsen vermengen.",
+    "Olivenöl gleichmässig unterheben und direkt servieren."
+  ],
+  "nutrition": {
+    "kcal": 590,
+    "protein": 22,
+    "carbs": 91,
+    "fat": 15,
+    "fiber": 15
+  },
+  "status": "approved",
+  "description": "Frische vegane Couscous-Bowl mit Kichererbsen, Paprika, Gurke und Tomaten.",
+  "equipment": [
+    "Schüssel mit Deckel oder Teller",
+    "Sieb",
+    "Schneidebrett",
+    "Küchenmesser",
+    "Gabel"
+  ],
+  "prepNotes": [
+    "Gemüse waschen; nur vollständig gegarte Kichererbsen verwenden und Konservenware abspülen."
+  ],
+  "doneness": "Couscous locker und ohne harte Körner; Gemüse frisch und Kichererbsen vollständig gegart.",
+  "substitutions": [
+    "Paprika, Gurke oder Tomaten können durch anderes geeignetes frisches Gemüse ersetzt werden."
+  ],
+  "leftovers": "Abgedeckt gekühlt 1–2 Tage lagern; frisches Gemüse kann dabei weicher werden.",
+  "safety": "Nur vollständig gegarte Kichererbsen verwenden und fertige Bowl gekühlt halten."
+}

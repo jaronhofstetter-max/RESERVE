@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-14",
+  "reviewedAt": "2026-12-15",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1298,6 +1298,23 @@
       "reviewedAt": "2026-12-14",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Small_chocolate_pudding.jpg",
       "originalPhotoSha256": "59f68377751105a72b728cd0a9f42e2940f02828770c13d7ee91ad6566a14579"
+    },
+    {
+      "recipeId": "couscous-gemuese-bowl",
+      "path": "assets/recipe-photos/couscous-gemuese-bowl.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Couscous-1.jpg",
+      "author": "Rainer Zenz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Couscous-1.jpg",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Proportional auf 700 × 483 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 3.0.",
+      "review": "Serviervorschlag: Couscous mit Gemüse und Kichererbsen. Das Foto zeigt eine Variante mit gegartem Gemüse, unter anderem Karottenscheiben; das App-Rezept verwendet frische Paprika, Gurke und Tomaten. Genaue Foto-Rezeptur, Brühe, weitere Zutaten und Portionsgrösse sind unbekannt. Keine behauptete vegane Zubereitung oder Allergenfreiheit der Foto-Variante. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das RESERVE-Rezept.",
+      "reviewedAt": "2026-12-15",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Couscous-1.jpg",
+      "originalPhotoSha256": "fd3585d2156d4e500f76ea7e4e92679bd9eb1b9c623cbba9f5c15c1160118b75"
     }
   ]
 }
