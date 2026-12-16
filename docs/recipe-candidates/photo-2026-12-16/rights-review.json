@@ -1,0 +1,42 @@
+{
+  "reviewedAt": "2026-12-16",
+  "baseCommit": "c0f4f750591af80775dfc7cdf92bf59e6ebcbdf0",
+  "text": {
+    "action": "Existing RESERVE recipe retained; no external recipe text imported; no new text license asserted. The photograph license does not license any recipe text.",
+    "repositorySource": "https://github.com/jaronhofstetter-max/RESERVE/blob/c0f4f750591af80775dfc7cdf92bf59e6ebcbdf0/data/quality-batch-05.json",
+    "recipeId": "feta-kichererbsen-salat",
+    "portionBasis": "Existing one-person quantities unchanged; no source ranges introduced.",
+    "nutrition": "Existing values unchanged; photo-only addition, no new calculation or exact-photo nutrient claim."
+  },
+  "photo": {
+    "recipeId": "feta-kichererbsen-salat",
+    "path": "assets/recipe-photos/feta-kichererbsen-salat.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Colorful_healthy_Chickpea_Salad.jpg",
+    "author": "Jonas Zeschke / FitTasteTic",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.de",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Colorful healthy Chickpea Salad",
+    "provider": "Wikimedia Commons / Flickr",
+    "adaptation": "Proportional auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 2.0.",
+    "review": "Serviervorschlag: Kichererbsensalat mit Gurke, Tomaten und hellen Käsewürfeln. Das Foto zeigt zusätzlich Blattsalat, Kräuter und Gewürze; die genaue Käsesorte, das Dressing und die Portionsgrösse sind nicht belegt. Diese Zusätze gehören nicht zur berechneten RESERVE-Fassung. Keine behauptete Zubereitung nach dem App-Rezept oder Allergenfreiheit der Foto-Variante; Zutaten, Allergene und Nährwerte gelten ausschliesslich für das RESERVE-Rezept.",
+    "reviewedAt": "2026-12-16",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Colorful_healthy_Chickpea_Salad.jpg",
+    "originalPhotoSha256": "23b17f43faef95708d74e061ec4817ede874cb1737a5231ffc66077caff19302"
+  },
+  "originalAuthorPage": "https://www.flickr.com/photos/188303370@N04/49859621146/",
+  "permanentPhotoPage": "https://commons.wikimedia.org/w/index.php?title=File:Colorful_healthy_Chickpea_Salad.jpg&oldid=1095739935",
+  "originalPhotoSha1": "3098fd00795af7625558877b6d9808e4d751bec3",
+  "originalBytes": 3391584,
+  "originalDimensions": [
+    4032,
+    3024
+  ],
+  "localPhotoSha256": "bf5d44472ad1fdef411cdb3c9bd8692097358cccb6c81bb504f13e184199a365",
+  "commercialUse": true,
+  "adaptationAllowed": true,
+  "attributionRequired": true,
+  "shareAlike": "CC BY-SA 2.0",
+  "visualReview": "Inspected original photograph: chickpeas, cucumber pieces, cherry tomatoes, white cheese cubes, green leaves, curly parsley and seasonings. Do not identify exact cheese or dressing without evidence. iPhone 11 Pro EXIF, taken 2020-02-12, Flickr upload 2020-05-05 and Commons review 2020-11-25 support photographic provenance. No people/logos; no generated image used."
+}

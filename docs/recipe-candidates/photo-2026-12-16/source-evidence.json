@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Colorful_healthy_Chickpea_Salad.jpg",
+    "reviewedAt": "2026-12-16",
+    "file": "photo-original-page.html.gz",
+    "uncompressedHtmlSha256": "a93db7045e7f9df34a301448b30a600ab55dc1e5d15038493df8e68f70a6d4e3",
+    "sha256": "97108a70d4bdb353e254841c856df4e53ed537a3baf1c7493d339f3d75931fb9",
+    "compression": "gzip"
+  },
+  {
+    "url": "https://www.flickr.com/photos/188303370@N04/49859621146/",
+    "reviewedAt": "2026-12-16",
+    "file": "photo-flickr-original.html.gz",
+    "uncompressedHtmlSha256": "43d1d36342549a331e329fcd733ab755a33f1c3ca9052500975a98294c863a44",
+    "sha256": "0869cdeb160319a52e814edb8d1681d45b3af59b6a2668219ea298bd5803863c",
+    "compression": "gzip"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/2.0/deed.de",
+    "reviewedAt": "2026-12-16",
+    "file": "photo-license.html.gz",
+    "uncompressedHtmlSha256": "e1bb0432a3a15cc2170bd3d123c9105500820c01068a2b4040a8ba009b165b51",
+    "sha256": "f2909a5ebb2a904f3aa6b71dd0356314b26e0ae02909531203273fe4f092c6df",
+    "compression": "gzip"
+  }
+]
