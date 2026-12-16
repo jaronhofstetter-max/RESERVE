@@ -1,0 +1,81 @@
+{
+  "id": "feta-kichererbsen-salat",
+  "name": "Feta-Kichererbsen-Salat",
+  "type": "Hauptmahlzeit",
+  "diet": "Vegetarisch",
+  "dish": "🥗",
+  "cuisine": "Mediterran",
+  "mealTimes": [
+    "Mittagessen",
+    "Abendessen"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 0,
+  "difficulty": "Sehr einfach",
+  "allergens": [
+    "Milch"
+  ],
+  "tags": [
+    "vegetarisch",
+    "Feta",
+    "Kichererbsen",
+    "kalt"
+  ],
+  "ingredients": [
+    {
+      "name": "Kichererbsen",
+      "amount": 170,
+      "unit": "g"
+    },
+    {
+      "name": "Feta",
+      "amount": 70,
+      "unit": "g"
+    },
+    {
+      "name": "Tomaten",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Gurke",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 10,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    "Kichererbsen abspülen und vollständig abtropfen lassen.",
+    "Tomaten und Gurke waschen und in mundgerechte Stücke schneiden.",
+    "Gemüse mit Kichererbsen vermengen, Feta darüberbröseln und Olivenöl zugeben.",
+    "Den Salat abschmecken und frisch servieren."
+  ],
+  "nutrition": {
+    "kcal": 490,
+    "protein": 23,
+    "carbs": 48,
+    "fat": 24,
+    "fiber": 14
+  },
+  "status": "approved",
+  "description": "Feta-Kichererbsen-Salat ist ein unkompliziertes Hauptgericht mit Kichererbsen, Feta, Tomaten. Die Mengen sind für eine Portion ausgelegt; entscheidend sind die beschriebenen Gar- und Konsistenzmerkmale statt nur die Uhrzeit.",
+  "equipment": [
+    "Kochtopf",
+    "Schneidebrett",
+    "Küchenmesser"
+  ],
+  "prepNotes": [
+    "Frisches Gemüse oder Obst vor dem Schneiden waschen und beschädigte Stellen entfernen.",
+    "Bei vorgegarten Hülsenfrüchten Flüssigkeit abgiessen und kurz abspülen; bei trockener Ware die Packungsangaben zur Garzeit beachten."
+  ],
+  "doneness": "Alle Zutaten sind vollständig vorbereitet, gleichmässig verteilt und das Gericht hat die vorgesehene servierfertige Konsistenz.",
+  "substitutions": [
+    "Einzelne Zutaten nur durch funktional ähnliche Alternativen ersetzen und dabei Garzeit, Flüssigkeitsmenge sowie Allergene entsprechend anpassen."
+  ],
+  "leftovers": "Reste rasch abkühlen lassen, abgedeckt im Kühlschrank lagern und innerhalb von 1–2 Tagen vollständig durcherhitzt beziehungsweise passend zum Gericht gekühlt verbrauchen.",
+  "safety": "Verderbliche Zutaten bis zur Verwendung gekühlt halten und zubereitete Speisen nicht unnötig lange bei Raumtemperatur stehen lassen."
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-15",
+  "reviewedAt": "2026-12-16",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1315,6 +1315,23 @@
       "reviewedAt": "2026-12-15",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Couscous-1.jpg",
       "originalPhotoSha256": "fd3585d2156d4e500f76ea7e4e92679bd9eb1b9c623cbba9f5c15c1160118b75"
+    },
+    {
+      "recipeId": "feta-kichererbsen-salat",
+      "path": "assets/recipe-photos/feta-kichererbsen-salat.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Colorful_healthy_Chickpea_Salad.jpg",
+      "author": "Jonas Zeschke / FitTasteTic",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.de",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Colorful healthy Chickpea Salad",
+      "provider": "Wikimedia Commons / Flickr",
+      "adaptation": "Proportional auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 2.0.",
+      "review": "Serviervorschlag: Kichererbsensalat mit Gurke, Tomaten und hellen Käsewürfeln. Das Foto zeigt zusätzlich Blattsalat, Kräuter und Gewürze; die genaue Käsesorte, das Dressing und die Portionsgrösse sind nicht belegt. Diese Zusätze gehören nicht zur berechneten RESERVE-Fassung. Keine behauptete Zubereitung nach dem App-Rezept oder Allergenfreiheit der Foto-Variante; Zutaten, Allergene und Nährwerte gelten ausschliesslich für das RESERVE-Rezept.",
+      "reviewedAt": "2026-12-16",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Colorful_healthy_Chickpea_Salad.jpg",
+      "originalPhotoSha256": "23b17f43faef95708d74e061ec4817ede874cb1737a5231ffc66077caff19302"
     }
   ]
 }
