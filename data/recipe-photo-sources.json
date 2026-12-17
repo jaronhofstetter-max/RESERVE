@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-16",
+  "reviewedAt": "2026-12-17",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1332,6 +1332,23 @@
       "reviewedAt": "2026-12-16",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Colorful_healthy_Chickpea_Salad.jpg",
       "originalPhotoSha256": "23b17f43faef95708d74e061ec4817ede874cb1737a5231ffc66077caff19302"
+    },
+    {
+      "recipeId": "tofu-reis-brokkoli",
+      "path": "assets/recipe-photos/tofu-reis-brokkoli.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Baked_Tofu_with_Broccoli_and_Rice.jpg",
+      "author": "Miscellaneous contributor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Baked Tofu with Broccoli and Rice",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Proportional auf 700 × 709 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Bearbeitetes Foto unter CC BY-SA 4.0.",
+      "review": "Serviervorschlag: gebackener Tofu, gedämpfter Brokkoli und Vollkornreis laut Originalbeschreibung, auf einem Teller angerichtet. In RESERVE wird der Tofu gebraten und alles in einer Schüssel serviert; die Reissorte ist frei. Genaue Mengen und Würzung im Foto sind unbekannt. Zutaten, Allergene und Nährwerte beziehen sich auf das App-Rezept.",
+      "reviewedAt": "2026-12-17",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Baked_Tofu_with_Broccoli_and_Rice.jpg",
+      "originalPhotoSha256": "5cf1f14399957026bf69cf426f5b0f9255913aff1f3ec6e879d3d64de55eb0f4"
     }
   ]
 }

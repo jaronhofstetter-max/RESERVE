@@ -1,0 +1,9 @@
+# Tofu-Reis-Bowl mit Brokkoli – Foto als Serviervorschlag
+
+Geprüft am 17.12.2026. [Bestandsrezept](https://github.com/jaronhofstetter-max/RESERVE/blob/5524acd3587b931c5fcc3e6b7df72da4ecd85852/data/recipes.json) mit Tofu, Reis, Brokkoli und Olivenöl. Zutaten, Schritte, Portionsbasis, Soja-Allergen und Nährwerte bleiben erhalten. Kein fremder Rezepttext und keine neue Nährwertberechnung.
+
+[Originalfoto](https://commons.wikimedia.org/wiki/File:Baked_Tofu_with_Broccoli_and_Rice.jpg) von **Miscellaneous contributor**, eigenes Werk vom 10.08.2022. Original-JPEG anhand der Commons-SHA-1 bestätigt. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) erlaubt kommerzielle App-Nutzung und Bearbeitung. Namensnennung, Titel, Quelle, Lizenz und Bearbeitungshinweis erscheinen im Bildnachweis. Die WebP-Datei wird unter derselben Lizenz ohne zusätzliche Einschränkungen bereitgestellt.
+
+Serviervorschlag: gebackener Tofu, gedämpfter Brokkoli und Vollkornreis laut Originalbeschreibung, auf einem Teller angerichtet. In RESERVE wird der Tofu gebraten und alles in einer Schüssel serviert; die Reissorte ist frei. Genaue Mengen und Würzung im Foto sind unbekannt. Zutaten, Allergene und Nährwerte beziehen sich auf das App-Rezept.
+
+Dublettenprüfung: Foto-ID, Autor und Datei in Foto-Manifest und Kandidatenordner geprüft. Vorheriger Bestand: 166 Rezepte und 83 Fotos. Das zuerst betrachtete Commons-Foto Tofu and Broccoli 1.jpg wurde wegen fehlenden Reises nicht übernommen. Das echte Pexels-Foto 6120248 von Alesia Kozik und dessen Lizenz wurden geprüft; es zeigt zusätzlich Sauce. Kein zweites Foto für dieselbe Bowl importiert. Chuchitisch war beim Originalabruf nicht verfügbar. Wikibooks Kartoffelsalat ist ein Überblick ohne vollständige, bezifferte Rezeptur; daraus kein Rezept importiert.

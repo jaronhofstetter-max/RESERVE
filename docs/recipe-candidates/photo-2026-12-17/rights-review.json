@@ -1,0 +1,38 @@
+{
+  "reviewedAt": "2026-12-17",
+  "baseCommit": "5524acd3587b931c5fcc3e6b7df72da4ecd85852",
+  "text": {
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/5524acd3587b931c5fcc3e6b7df72da4ecd85852/data/recipes.json",
+    "action": "Vorhandener RESERVE-Text unverändert; kein externer Text übernommen. Fotolizenz gilt unabhängig vom Rezepttext.",
+    "portionBasis": "Bestehende Mengen pro Person; keine neuen Portions- oder Nährwertannahmen."
+  },
+  "photo": {
+    "recipeId": "tofu-reis-brokkoli",
+    "path": "assets/recipe-photos/tofu-reis-brokkoli.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Baked_Tofu_with_Broccoli_and_Rice.jpg",
+    "author": "Miscellaneous contributor",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Baked Tofu with Broccoli and Rice",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional auf 700 × 709 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Bearbeitetes Foto unter CC BY-SA 4.0.",
+    "review": "Serviervorschlag: gebackener Tofu, gedämpfter Brokkoli und Vollkornreis laut Originalbeschreibung, auf einem Teller angerichtet. In RESERVE wird der Tofu gebraten und alles in einer Schüssel serviert; die Reissorte ist frei. Genaue Mengen und Würzung im Foto sind unbekannt. Zutaten, Allergene und Nährwerte beziehen sich auf das App-Rezept.",
+    "reviewedAt": "2026-12-17",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Baked_Tofu_with_Broccoli_and_Rice.jpg",
+    "originalPhotoSha256": "5cf1f14399957026bf69cf426f5b0f9255913aff1f3ec6e879d3d64de55eb0f4"
+  },
+  "permanentPhotoPage": "https://commons.wikimedia.org/w/index.php?title=File:Baked_Tofu_with_Broccoli_and_Rice.jpg&oldid=1281428104",
+  "originalDimensions": [
+    3024,
+    3064
+  ],
+  "originalPhotoSha1": "388ccdc6b1920b41b797421a29c7df7a81076d9b",
+  "localPhotoSha256": "105d0c5d76d27e14696a169277b8072a307efc1eae2a3d425b24e5bb0034c48c",
+  "commercialUse": true,
+  "adaptationAllowed": true,
+  "attributionRequired": true,
+  "shareAlike": "CC BY-SA 4.0",
+  "visualReview": "Originalfoto von 2022, auf Commons als eigenes Werk eingetragen. Reis, Brokkoli und gebräunte Tofuwürfel visuell bestätigt. Hand am Tellerrand ohne erkennbares Gesicht oder Logo. Kein KI-Bild verwendet."
+}

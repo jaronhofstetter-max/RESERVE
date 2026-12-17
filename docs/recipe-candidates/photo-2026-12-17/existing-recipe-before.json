@@ -1,0 +1,78 @@
+{
+  "id": "tofu-reis-brokkoli",
+  "name": "Tofu-Reis-Bowl mit Brokkoli",
+  "type": "Hauptmahlzeit",
+  "diet": "Vegan",
+  "dish": "🍲",
+  "cuisine": "International",
+  "mealTimes": [
+    "Mittagessen",
+    "Abendessen"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "difficulty": "Einfach",
+  "allergens": [
+    "Soja"
+  ],
+  "tags": [
+    "vegan",
+    "proteinreich",
+    "Reis"
+  ],
+  "ingredients": [
+    {
+      "name": "Tofu",
+      "amount": 160,
+      "unit": "g"
+    },
+    {
+      "name": "Reis",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "name": "Brokkoli",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 10,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    "Reis nach Packungsangabe garen und danach etwa 5 Minuten zugedeckt ruhen lassen, bis die Körner weich und locker sind.",
+    "Brokkoli in ähnlich grosse Röschen teilen und in wenig Wasser oder Dampf garen, bis er kräftig grün und noch leicht bissfest ist.",
+    "Tofu trocken tupfen, in gleichmässige Würfel schneiden und im erhitzten Olivenöl bei mittlerer bis hoher Hitze rundum goldbraun braten.",
+    "Reis, Brokkoli und heissen Tofu in einer Schüssel anrichten und unmittelbar servieren."
+  ],
+  "nutrition": {
+    "kcal": 560,
+    "protein": 29,
+    "carbs": 72,
+    "fat": 19,
+    "fiber": 9
+  },
+  "status": "approved",
+  "description": "Eine vegane Bowl mit knusprig gebratenem Tofu, lockerem Reis und bissfestem Brokkoli. Sie nutzt wenige Grundzutaten und eignet sich gut für den Vorratsalltag.",
+  "equipment": [
+    "Kochtopf mit Deckel",
+    "Bratpfanne",
+    "Schneidebrett",
+    "Küchenmesser",
+    "Pfannenwender"
+  ],
+  "prepNotes": [
+    "Brokkoli waschen und in ähnlich grosse Röschen teilen.",
+    "Tofu vor dem Schneiden trocken tupfen, damit er in der Pfanne besser bräunt."
+  ],
+  "doneness": "Reis weich und locker, Brokkoli gar mit leichtem Biss und Tofu an mehreren Seiten deutlich goldbraun.",
+  "substitutions": [
+    "Brokkoli kann durch anderes Gemüse mit ähnlicher Garzeit ersetzt werden.",
+    "Reis kann durch eine andere Getreidebeilage ersetzt werden; Flüssigkeit und Garzeit entsprechend anpassen."
+  ],
+  "leftovers": "Reste rasch abkühlen, abgedeckt 1–2 Tage im Kühlschrank lagern und vor dem Essen vollständig durcherhitzen.",
+  "safety": "Tofu gekühlt lagern und zubereitete Speisen nach dem Kochen nicht längere Zeit lauwarm stehen lassen."
+}
