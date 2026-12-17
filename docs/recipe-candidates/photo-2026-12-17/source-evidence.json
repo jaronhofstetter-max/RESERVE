@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Baked_Tofu_with_Broccoli_and_Rice.jpg",
+    "file": "photo-original-page.html.gz",
+    "sha256": "4f286ed841d5dd15a58ab811e513aa9e83614163366f90d4fd30cb398a2be975",
+    "uncompressedHtmlSha256": "39d250e0705da46bf0289a50a514d276e8d009c713b1c1f6364c55f506a05646"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "photo-license.html.gz",
+    "sha256": "077386823e83b9b06f718f2046c8799ab2f8aa84c036bc936bb28f1e0150c41e",
+    "uncompressedHtmlSha256": "a32bf30706f6ece04c017bf99a233d2df06198c1c43a499d1c4d774d19834ef7"
+  }
+]
