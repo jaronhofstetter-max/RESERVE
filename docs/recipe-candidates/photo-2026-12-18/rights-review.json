@@ -1,0 +1,39 @@
+{
+  "reviewedAt": "2026-12-18",
+  "baseCommit": "ad1a5d4c4c48577ba308dff7045bac4a048a6817",
+  "text": {
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/ad1a5d4c4c48577ba308dff7045bac4a048a6817/data/quality-batch-02.json",
+    "action": "Vorhandener RESERVE-Text unverändert. Das Originalrezept auf Edible Garden wurde geprüft, aber ohne belegte offene Textlizenz nicht übernommen.",
+    "externalSource": "https://www.cookingandme.com/cinnamon-flavoured-tomato-ricethakkali/",
+    "portionBasis": "Bestehende App-Mengen pro Person unverändert; keine neuen Portions- oder Nährwertannahmen."
+  },
+  "photo": {
+    "recipeId": "tomaten-reis-pfanne",
+    "path": "assets/recipe-photos/tomaten-reis-pfanne.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomato_Rice_Recipe,_South_Indian_Style.jpg",
+    "author": "Nags Viswanathan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Tomato Rice Recipe, South Indian Style",
+    "provider": "Wikimedia Commons / Edible Garden",
+    "adaptation": "Originalformat 400 × 600 Pixel erhalten, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 4.0.",
+    "review": "Serviervorschlag: südindischer Tomatenreis mit grüner Chili und zusätzlichen Gewürzen. Die Beilagen im Hintergrund, Chili und weitere Gewürze gehören nicht zur RESERVE-Fassung. Zutaten, Allergene und Nährwerte beziehen sich auf das App-Rezept; keine Aussage zu Allergenen der Foto-Variante.",
+    "reviewedAt": "2026-12-18",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Tomato_Rice_Recipe,_South_Indian_Style.jpg",
+    "originalPhotoSha256": "8757a80a7d90b1f90c6ed41a4e6b6308279231a5715418c4bbd1cf327cd65efd"
+  },
+  "permanentPhotoPage": "https://commons.wikimedia.org/w/index.php?title=File:Tomato_Rice_Recipe,_South_Indian_Style.jpg&oldid=729721459",
+  "originalDimensions": [
+    400,
+    600
+  ],
+  "originalPhotoSha1": "5930f517277a3c1ff1f9d8122d1297de7d2e817b",
+  "localPhotoSha256": "ec967579f91b9855b45afcf3f1b1ed3626a08cec89dbc1d13362a23f475079ac",
+  "commercialUse": true,
+  "adaptationAllowed": true,
+  "attributionRequired": true,
+  "shareAlike": "CC BY-SA 4.0",
+  "visualReview": "Authentisches Originalfoto mit Aufnahmedatum 06.12.2014 in den Commons-Metadaten. Als eigenes Werk 2015 von der Fotografin hochgeladen. Tomatenreis, grüne Chili und Beilagen visuell bestätigt. Kein KI-Bild."
+}
