@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Tomato_Rice_Recipe,_South_Indian_Style.jpg",
+    "file": "photo-original-page.html.gz",
+    "sha256": "334f95de1341224fbe69101f80e8a2c194d32f6f589691e95da2f88b7b69df90",
+    "uncompressedHtmlSha256": "7d4d7cff07ae791ae55965aab81a418c0fe6596700a3e3ae7ab58d2febb3bcfb"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "photo-license.html.gz",
+    "sha256": "cc8c26e304db84fc7b74385be71d32a682023d0c4e20db2582f0a99c77cc4123",
+    "uncompressedHtmlSha256": "483f98673b48725e56ce647b44453116ff740838a1520a351abc6af358f2d2ff"
+  }
+]

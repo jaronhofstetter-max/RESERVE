@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-17",
+  "reviewedAt": "2026-12-18",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1349,6 +1349,23 @@
       "reviewedAt": "2026-12-17",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Baked_Tofu_with_Broccoli_and_Rice.jpg",
       "originalPhotoSha256": "5cf1f14399957026bf69cf426f5b0f9255913aff1f3ec6e879d3d64de55eb0f4"
+    },
+    {
+      "recipeId": "tomaten-reis-pfanne",
+      "path": "assets/recipe-photos/tomaten-reis-pfanne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tomato_Rice_Recipe,_South_Indian_Style.jpg",
+      "author": "Nags Viswanathan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Tomato Rice Recipe, South Indian Style",
+      "provider": "Wikimedia Commons / Edible Garden",
+      "adaptation": "Originalformat 400 × 600 Pixel erhalten, Metadaten entfernt und als WebP komprimiert; Bildinhalt unverändert. Bearbeitetes Foto unter CC BY-SA 4.0.",
+      "review": "Serviervorschlag: südindischer Tomatenreis mit grüner Chili und zusätzlichen Gewürzen. Die Beilagen im Hintergrund, Chili und weitere Gewürze gehören nicht zur RESERVE-Fassung. Zutaten, Allergene und Nährwerte beziehen sich auf das App-Rezept; keine Aussage zu Allergenen der Foto-Variante.",
+      "reviewedAt": "2026-12-18",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Tomato_Rice_Recipe,_South_Indian_Style.jpg",
+      "originalPhotoSha256": "8757a80a7d90b1f90c6ed41a4e6b6308279231a5715418c4bbd1cf327cd65efd"
     }
   ]
 }

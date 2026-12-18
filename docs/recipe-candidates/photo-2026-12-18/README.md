@@ -1,0 +1,9 @@
+# Tomaten-Reis-Pfanne: Foto als Serviervorschlag
+
+Geprüft am 18.12.2026. [Bestandsrezept](https://github.com/jaronhofstetter-max/RESERVE/blob/ad1a5d4c4c48577ba308dff7045bac4a048a6817/data/quality-batch-02.json) mit Reis, Tomaten, Zwiebel und Olivenöl. Zutaten, Schritte, Portionsbasis, Allergene und Nährwerte unverändert. [Originalrezept der Fotografin](https://www.cookingandme.com/cinnamon-flavoured-tomato-ricethakkali/) gelesen, aber mangels nachgewiesener offener Textlizenz nicht übernommen. Die Fotolizenz gilt unabhängig vom Blogtext.
+
+[Originalfoto](https://commons.wikimedia.org/wiki/File:Tomato_Rice_Recipe,_South_Indian_Style.jpg): **Nags Viswanathan**, eigenes Werk vom 06.12.2014. Dateispezifische [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) erlaubt kommerzielle App-Nutzung und Bearbeitung. Titel, Autorin, Quelle, Lizenz und Bearbeitungsvermerk werden mitgeführt. WebP unter derselben Lizenz ohne zusätzliche Einschränkungen.
+
+Serviervorschlag: südindischer Tomatenreis mit grüner Chili und zusätzlichen Gewürzen. Die Beilagen im Hintergrund, Chili und weitere Gewürze gehören nicht zur RESERVE-Fassung. Zutaten, Allergene und Nährwerte beziehen sich auf das App-Rezept; keine Aussage zu Allergenen der Foto-Variante.
+
+Manifest und Kandidatenordner auf Fotoquelle, Titel und Autor geprüft. Vorheriger Stand: 166 Rezepte, 84 Fotos. Andere Commons-Fotos der gesichteten Tomatenreis-Varianten wegen weniger geeigneter Anrichtung oder sichtbarer Beilagen nicht zusätzlich verwendet. Schweizer Chuchitisch-Originalabruf nicht verfügbar; keine Freigabe aus Suchvorschauen. Pexels-Originallizenz gelesen (kommerzielle App-Einbindung und Bearbeitung, kein isolierter Verkauf unveränderter Bilder; Namensnennung optional), kein passendes Bild daraus übernommen. Keine neuen vollständigen, offen lizenzierten Rezept-Foto-Paare verifiziert.
