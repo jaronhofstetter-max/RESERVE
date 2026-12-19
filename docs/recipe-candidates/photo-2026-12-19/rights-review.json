@@ -1,0 +1,38 @@
+{
+  "reviewedAt": "2026-12-19",
+  "baseCommit": "9a68e05cc6f8970f91491b3ab820348ec67dbe4b",
+  "text": {
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/9a68e05cc6f8970f91491b3ab820348ec67dbe4b/data/quality-batch-02.json",
+    "action": "Vorhandener RESERVE-Text unverändert; kein externer Rezepttext übernommen. Die Fotolizenz gilt separat.",
+    "portionBasis": "Bestehende App-Mengen pro Person und Nährwerte unverändert."
+  },
+  "photo": {
+    "recipeId": "paprika-reis-pfanne",
+    "path": "assets/recipe-photos/paprika-reis-pfanne.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Capsicum_Rice.jpg",
+    "author": "Celestial Pari",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Capsicum Rice",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional auf 700 × 637 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Bearbeitetes Foto unter CC BY-SA 4.0.",
+    "review": "Serviervorschlag: Reis mit grüner Paprika. Das Original enthält laut Fotobeschreibung auch Rosinen, Kurkuma und Asafoetida. Diese Zutaten gehören nicht zur mediterranen RESERVE-Fassung. Zutaten, Allergene und Nährwerte beziehen sich auf das App-Rezept; die genaue Zusammensetzung der Foto-Variante ist unbekannt.",
+    "reviewedAt": "2026-12-19",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Capsicum_Rice.jpg",
+    "originalPhotoSha256": "838fc73b3ebb5c3d8d8977bfa8d6122e045368c6960e19f6388381760718f673"
+  },
+  "permanentPhotoPage": "https://commons.wikimedia.org/w/index.php?title=File:Capsicum_Rice.jpg&oldid=1113662057",
+  "originalDimensions": [
+    3445,
+    3133
+  ],
+  "originalPhotoSha1": "83c7d46964a02f17ce31662497b89e9708262d28",
+  "localPhotoSha256": "6450486719fe5728743b0c96ba63bd1c25ccde269c9b21dd878fd3f6f54308a8",
+  "commercialUse": true,
+  "adaptationAllowed": true,
+  "attributionRequired": true,
+  "shareAlike": "CC BY-SA 4.0",
+  "visualReview": "Originalaufnahme vom 04.06.2015, vom Urheberkonto als eigenes Werk eingestellt. Reis, Paprikastücke und Rosinen im Bild visuell geprüft; Original-JPEG mit Commons-SHA-1 abgeglichen. Kein KI-Bild."
+}
