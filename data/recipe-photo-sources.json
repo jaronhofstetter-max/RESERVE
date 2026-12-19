@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-18",
+  "reviewedAt": "2026-12-19",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1366,6 +1366,23 @@
       "reviewedAt": "2026-12-18",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Tomato_Rice_Recipe,_South_Indian_Style.jpg",
       "originalPhotoSha256": "8757a80a7d90b1f90c6ed41a4e6b6308279231a5715418c4bbd1cf327cd65efd"
+    },
+    {
+      "recipeId": "paprika-reis-pfanne",
+      "path": "assets/recipe-photos/paprika-reis-pfanne.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Capsicum_Rice.jpg",
+      "author": "Celestial Pari",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Capsicum Rice",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Proportional auf 700 × 637 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Bearbeitetes Foto unter CC BY-SA 4.0.",
+      "review": "Serviervorschlag: Reis mit grüner Paprika. Das Original enthält laut Fotobeschreibung auch Rosinen, Kurkuma und Asafoetida. Diese Zutaten gehören nicht zur mediterranen RESERVE-Fassung. Zutaten, Allergene und Nährwerte beziehen sich auf das App-Rezept; die genaue Zusammensetzung der Foto-Variante ist unbekannt.",
+      "reviewedAt": "2026-12-19",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Capsicum_Rice.jpg",
+      "originalPhotoSha256": "838fc73b3ebb5c3d8d8977bfa8d6122e045368c6960e19f6388381760718f673"
     }
   ]
 }

@@ -1,0 +1,75 @@
+{
+  "id": "paprika-reis-pfanne",
+  "name": "Paprika-Reis-Pfanne",
+  "type": "Hauptmahlzeit",
+  "diet": "Vegan",
+  "dish": "🫑",
+  "cuisine": "Mediterran",
+  "mealTimes": [
+    "Mittagessen",
+    "Abendessen"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "difficulty": "Einfach",
+  "allergens": [],
+  "tags": [
+    "vegan",
+    "Reis",
+    "Paprika",
+    "schnell"
+  ],
+  "ingredients": [
+    {
+      "name": "Reis",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "name": "Paprika",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Zwiebel",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 10,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    "Reis nach Packungsangabe garen.",
+    "Paprika und Zwiebel klein schneiden.",
+    "Olivenöl erhitzen, Zwiebel und Paprika 7–9 Minuten anbraten.",
+    "Reis unterheben, abschmecken und servieren."
+  ],
+  "nutrition": {
+    "kcal": 455,
+    "protein": 9,
+    "carbs": 76,
+    "fat": 13,
+    "fiber": 7
+  },
+  "status": "approved",
+  "description": "Paprika-Reis-Pfanne ist ein unkompliziertes Hauptgericht mit Reis, Paprika, Zwiebel. Die Mengen sind für eine Portion ausgelegt; entscheidend sind die beschriebenen Gar- und Konsistenzmerkmale statt nur die Uhrzeit.",
+  "equipment": [
+    "Kochtopf",
+    "Bratpfanne",
+    "Schneidebrett",
+    "Küchenmesser",
+    "Schüssel oder Rührgefäss"
+  ],
+  "prepNotes": [
+    "Frisches Gemüse oder Obst vor dem Schneiden waschen und beschädigte Stellen entfernen."
+  ],
+  "doneness": "Der Reis ist weich, aber nicht breiig; die Körner sind gar und es steht keine freie Kochflüssigkeit mehr im Topf.",
+  "substitutions": [
+    "Reis kann durch eine ähnlich portionierte Getreidebeilage ersetzt werden; Garzeit und Flüssigkeitsmenge entsprechend anpassen."
+  ],
+  "leftovers": "Reste rasch abkühlen lassen, abgedeckt im Kühlschrank lagern und innerhalb von 1–2 Tagen vollständig durcherhitzt beziehungsweise passend zum Gericht gekühlt verbrauchen.",
+  "safety": "Für empfindliche Personen Eier vollständig stocken lassen und rohe Eimasse nicht mit verzehrfertigen Lebensmitteln in Kontakt bringen."
+}

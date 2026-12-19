@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Capsicum_Rice.jpg",
+    "file": "photo-original-page.html.gz",
+    "sha256": "e21a65fd971fc043dc457e1f535ae36c7088d880bd1164d00d4edcb1c7125994",
+    "uncompressedHtmlSha256": "5be0bb70b356742f12625cb411911a3ac2ccf13ce47b683713982a366c113a73"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "photo-license.html.gz",
+    "sha256": "cc8c26e304db84fc7b74385be71d32a682023d0c4e20db2582f0a99c77cc4123",
+    "uncompressedHtmlSha256": "483f98673b48725e56ce647b44453116ff740838a1520a351abc6af358f2d2ff"
+  }
+]
