@@ -1,0 +1,41 @@
+{
+  "reviewedAt": "2026-12-20",
+  "baseCommit": "ae249076466a6002521e2505e3bc28d741dc7b73",
+  "text": {
+    "original": "https://de.wikibooks.org/wiki/Kochbuch/_Brokkoli-Kartoffel-K%C3%A4se-Suppe",
+    "revision": "https://de.wikibooks.org/w/index.php?title=Kochbuch/_Brokkoli-Kartoffel-K%C3%A4se-Suppe&oldid=1022328",
+    "history": "https://de.wikibooks.org/w/index.php?action=history&title=Kochbuch/_Brokkoli-Kartoffel-K%C3%A4se-Suppe",
+    "attribution": "Burkhard Mücke (Pimpinellus), zubereitet von John A. Ferguson",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlike": true
+  },
+  "photo": {
+    "recipeId": "wikibooks-brokkoli-kartoffel-kaese-suppe",
+    "path": "assets/recipe-photos/wikibooks-brokkoli-kartoffel-kaese-suppe.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Brokkolisuppe_3.jpg",
+    "author": "Burkhard Mücke (Pimpinellus)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "kind": "photograph",
+    "servingSuggestion": false,
+    "title": "Brokkolisuppe 3.jpg",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert, Bildinhalt unverändert. CC BY 4.0.",
+    "review": "Originalaufnahme der fertigen Brokkoli-Kartoffel-Käse-Suppe aus der im Wikibooks-Rezept verlinkten Fotoreportage. Pfeffer gehört zur Rezeptur; genaue Fotomengen sind nicht belegt. Nährwerte beziehen sich auf die dokumentierte RESERVE-Fassung.",
+    "reviewedAt": "2026-12-20",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Brokkolisuppe_3.jpg",
+    "originalPhotoSha256": "6a01715e29ac9bbe11e0ee4240c6a045e8a84d3bfb54c8842046ccfdf594e538",
+    "permanentSource": "https://commons.wikimedia.org/w/index.php?title=File:Brokkolisuppe_3.jpg&oldid=871964981",
+    "originalPhotoSha1": "61cbd0a37345e1cd4b2ff67a18a9c3862462167a",
+    "localPhotoSha256": "52c913b1b36e296649247b49e54718f7a0b76f01ddd9d52a81f61167156c6a88",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlike": false,
+    "visualReview": "Fertige pürierte Suppe mit Pfeffer; Foto vom 25.11.2023, als eigenes Werk eingestellt. Commons-SHA-1 bestätigt. Andere Bilder der Serie zeigen Zutaten oder Beilagen; nur das Bild der fertigen Suppe verwendet. Kein KI-Bild."
+  }
+}

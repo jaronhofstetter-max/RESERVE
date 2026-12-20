@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-19",
+  "reviewedAt": "2026-12-20",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1383,6 +1383,23 @@
       "reviewedAt": "2026-12-19",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Capsicum_Rice.jpg",
       "originalPhotoSha256": "838fc73b3ebb5c3d8d8977bfa8d6122e045368c6960e19f6388381760718f673"
+    },
+    {
+      "recipeId": "wikibooks-brokkoli-kartoffel-kaese-suppe",
+      "path": "assets/recipe-photos/wikibooks-brokkoli-kartoffel-kaese-suppe.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Brokkolisuppe_3.jpg",
+      "author": "Burkhard Mücke (Pimpinellus)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "kind": "photograph",
+      "servingSuggestion": false,
+      "title": "Brokkolisuppe 3.jpg",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Proportional auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert, Bildinhalt unverändert. CC BY 4.0.",
+      "review": "Originalaufnahme der fertigen Brokkoli-Kartoffel-Käse-Suppe aus der im Wikibooks-Rezept verlinkten Fotoreportage. Pfeffer gehört zur Rezeptur; genaue Fotomengen sind nicht belegt. Nährwerte beziehen sich auf die dokumentierte RESERVE-Fassung.",
+      "reviewedAt": "2026-12-20",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Brokkolisuppe_3.jpg",
+      "originalPhotoSha256": "6a01715e29ac9bbe11e0ee4240c6a045e8a84d3bfb54c8842046ccfdf594e538"
     }
   ]
 }
