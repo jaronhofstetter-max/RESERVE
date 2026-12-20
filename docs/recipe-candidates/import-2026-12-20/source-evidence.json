@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://de.wikibooks.org/w/index.php?title=Kochbuch/_Brokkoli-Kartoffel-K%C3%A4se-Suppe&oldid=1022328",
+    "file": "recipe-original.html.gz",
+    "sha256": "6d454fbf6f09919d2b36ac39d625cee7cc14502935e110bdd8c6b83625d05a48",
+    "uncompressedHtmlSha256": "a08179cd07f6f45861065dde39bf48d87a343c4f18477ace13c2bda1f62345e5"
+  },
+  {
+    "url": "https://de.wikibooks.org/w/index.php?action=history&title=Kochbuch/_Brokkoli-Kartoffel-K%C3%A4se-Suppe",
+    "file": "recipe-history.html.gz",
+    "sha256": "a8877b1d548ae3895820aaa7beb7432c42a9f99dfa6e40cd9baeb64b223834b3",
+    "uncompressedHtmlSha256": "dc51e1d0e7a5c79fe30d7b559cb83d47901525fbafb07a5d0fc503c14cf034af"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "text-license.html.gz",
+    "sha256": "cc8c26e304db84fc7b74385be71d32a682023d0c4e20db2582f0a99c77cc4123",
+    "uncompressedHtmlSha256": "483f98673b48725e56ce647b44453116ff740838a1520a351abc6af358f2d2ff"
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Brokkolisuppe_3.jpg",
+    "file": "photo-original.html.gz",
+    "sha256": "c11749d0e2073f23c63d4e3f4fee031164cb97ce2f5df469b3370dcc31a6c323",
+    "uncompressedHtmlSha256": "e5c39c89c5f803e2d6b014a6715247eb06a5f09f94c49cfa214316c510c5e05f"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "file": "photo-license.html.gz",
+    "sha256": "2fe555ad11894a09b5b3d1862874a84e0481e148d89b1e54e39f4457a188b574",
+    "uncompressedHtmlSha256": "51184d12e66fee459bd7bab458a469200b1a6ebac1f4aba85c1e1a7e8bfb3da0"
+  }
+]

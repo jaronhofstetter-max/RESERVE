@@ -1,0 +1,186 @@
+{
+  "portions": 3,
+  "formula": "Nährwert je 100 g × Ansatzgewicht in g ÷ 100 ÷ 3; verfügbare Kohlenhydrate = total carbs minus fiber. Rundung erst nach Summierung.",
+  "wholeRecipe": [
+    {
+      "name": "Brokkoli",
+      "amount": 350,
+      "unit": "g",
+      "foodKey": "170379"
+    },
+    {
+      "name": "Kartoffeln",
+      "amount": 200,
+      "unit": "g",
+      "foodKey": "170026"
+    },
+    {
+      "name": "Cheddar",
+      "amount": 50,
+      "unit": "g",
+      "foodKey": "173414"
+    },
+    {
+      "name": "Schalotten",
+      "amount": 60,
+      "unit": "g",
+      "foodKey": "170499"
+    },
+    {
+      "name": "Gemüsebrühe",
+      "amount": 500,
+      "unit": "ml",
+      "foodKey": "171583"
+    },
+    {
+      "name": "Senf",
+      "amount": 5,
+      "unit": "g",
+      "foodKey": "172234"
+    },
+    {
+      "name": "Butter",
+      "amount": 10,
+      "unit": "g",
+      "foodKey": "173430"
+    },
+    {
+      "name": "Schwarzer Pfeffer",
+      "amount": 0.3,
+      "unit": "g",
+      "foodKey": "170931"
+    },
+    {
+      "name": "Salz",
+      "amount": 0.5,
+      "unit": "g",
+      "foodKey": "salt"
+    }
+  ],
+  "perPortionContributions": [
+    {
+      "name": "Brokkoli",
+      "grams": 116.66666666666667,
+      "foodKey": "170379",
+      "excluded": false,
+      "perPortion": {
+        "kcal": 39.666666666666664,
+        "protein": 3.29,
+        "carbs": 4.713333333333333,
+        "fat": 0.43166666666666664,
+        "fiber": 3.033333333333333
+      }
+    },
+    {
+      "name": "Kartoffeln",
+      "grams": 66.66666666666667,
+      "foodKey": "170026",
+      "excluded": false,
+      "perPortion": {
+        "kcal": 51.333333333333336,
+        "protein": 1.3666666666666665,
+        "carbs": 10.266666666666667,
+        "fat": 0.06,
+        "fiber": 1.4
+      }
+    },
+    {
+      "name": "Cheddar",
+      "grams": 16.666666666666668,
+      "foodKey": "173414",
+      "excluded": false,
+      "perPortion": {
+        "kcal": 67.16666666666667,
+        "protein": 3.8116666666666665,
+        "carbs": 0.5616666666666666,
+        "fat": 5.551666666666667,
+        "fiber": 0.0
+      }
+    },
+    {
+      "name": "Schalotten",
+      "grams": 20.0,
+      "foodKey": "170499",
+      "excluded": false,
+      "perPortion": {
+        "kcal": 14.4,
+        "protein": 0.5,
+        "carbs": 2.72,
+        "fat": 0.02,
+        "fiber": 0.64
+      }
+    },
+    {
+      "name": "Gemüsebrühe",
+      "grams": 166.66666666666666,
+      "foodKey": "171583",
+      "excluded": false,
+      "perPortion": {
+        "kcal": 8.333333333333334,
+        "protein": 0.4,
+        "carbs": 1.55,
+        "fat": 0.11666666666666667,
+        "fiber": 0.0
+      }
+    },
+    {
+      "name": "Senf",
+      "grams": 1.6666666666666667,
+      "foodKey": "172234",
+      "excluded": false,
+      "perPortion": {
+        "kcal": 1.0,
+        "protein": 0.062333333333333345,
+        "carbs": 0.030500000000000003,
+        "fat": 0.05566666666666666,
+        "fiber": 0.06666666666666667
+      }
+    },
+    {
+      "name": "Butter",
+      "grams": 3.3333333333333335,
+      "foodKey": "173430",
+      "excluded": false,
+      "perPortion": {
+        "kcal": 23.9,
+        "protein": 0.028333333333333332,
+        "carbs": 0.002,
+        "fat": 2.703333333333333,
+        "fiber": 0.0
+      }
+    },
+    {
+      "name": "Schwarzer Pfeffer",
+      "grams": 0.09999999999999999,
+      "foodKey": "170931",
+      "excluded": false,
+      "perPortion": {
+        "kcal": 0.251,
+        "protein": 0.01039,
+        "carbs": 0.038650000000000004,
+        "fat": 0.0032599999999999994,
+        "fiber": 0.0253
+      }
+    },
+    {
+      "name": "Salz",
+      "grams": 0.16666666666666666,
+      "foodKey": "salt",
+      "excluded": false,
+      "perPortion": {
+        "kcal": 0.0,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 0.0,
+        "fiber": 0.0
+      }
+    }
+  ],
+  "perPortion": {
+    "kcal": 206.05,
+    "protein": 9.47,
+    "carbs": 19.88,
+    "fat": 8.94,
+    "fiber": 5.17
+  }
+}

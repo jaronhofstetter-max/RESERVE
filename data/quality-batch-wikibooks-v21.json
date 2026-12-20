@@ -1,0 +1,193 @@
+[
+  {
+    "id": "wikibooks-brokkoli-kartoffel-kaese-suppe",
+    "name": "Brokkoli-Kartoffel-Käse-Suppe",
+    "type": "Hauptmahlzeit",
+    "diet": "Vegetarisch",
+    "dish": "🥣",
+    "cuisine": "Deutschsprachig",
+    "mealTimes": [
+      "Mittagessen",
+      "Abendessen"
+    ],
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "difficulty": "Einfach",
+    "allergens": [
+      "Milch",
+      "Senf",
+      "Sellerie"
+    ],
+    "tags": [
+      "Wikibooks",
+      "Suppe",
+      "Brokkoli",
+      "Kartoffeln",
+      "Cheddar"
+    ],
+    "ingredients": [
+      {
+        "name": "Brokkoli",
+        "amount": 116.66666666666667,
+        "unit": "g"
+      },
+      {
+        "name": "Kartoffeln",
+        "amount": 66.66666666666667,
+        "unit": "g"
+      },
+      {
+        "name": "Cheddar",
+        "amount": 16.666666666666668,
+        "unit": "g"
+      },
+      {
+        "name": "Schalotten",
+        "amount": 20,
+        "unit": "g"
+      },
+      {
+        "name": "Gemüsebrühe",
+        "amount": 166.66666666666666,
+        "unit": "ml"
+      },
+      {
+        "name": "Senf",
+        "amount": 1.6666666666666667,
+        "unit": "g"
+      },
+      {
+        "name": "Butter",
+        "amount": 3.3333333333333335,
+        "unit": "g"
+      },
+      {
+        "name": "Schwarzer Pfeffer",
+        "amount": 0.09999999999999999,
+        "unit": "g"
+      },
+      {
+        "name": "Salz",
+        "amount": 0.16666666666666666,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Brokkoli waschen und in kleine Röschen teilen. Den geschälten Strunk und die geschälten Kartoffeln klein würfeln. Schalotten schälen und in feine Ringe schneiden. Cheddar reiben.",
+      "Butter im Suppentopf bei mittlerer Hitze schmelzen. Schalotten darin unter gelegentlichem Rühren etwa 8–10 Minuten weich und glasig dünsten, ohne sie dunkel werden zu lassen.",
+      "Kartoffeln, Brokkoli und die fertig angerührte Gemüsebrühe zugeben. Aufkochen, dann mit aufgelegtem Deckel rund 20 Minuten sanft köcheln lassen, bis sich ein Kartoffelwürfel leicht mit der Gabel zerdrücken lässt.",
+      "Topf vom Herd ziehen. Cheddar einrühren und kurz schmelzen lassen. Den Stabmixer vollständig eintauchen und die Suppe fein pürieren, bis keine grösseren Stücke mehr sichtbar sind.",
+      "Senf unterrühren, mit Salz und Pfeffer abschmecken und heiss servieren. Bei bereits kräftig gesalzener Brühe das zusätzliche Salz weglassen."
+    ],
+    "status": "approved",
+    "description": "Cremig pürierte Suppe aus Brokkoli, Kartoffeln und Cheddar, mit Schalotten und einem Hauch scharfem Senf.",
+    "equipment": [
+      "Schneidebrett",
+      "Küchenmesser",
+      "Sparschäler",
+      "Käsereibe",
+      "Suppentopf mit Deckel",
+      "Stabmixer",
+      "Waage und Messbecher"
+    ],
+    "prepNotes": [
+      "Originalansatz für 3 Personen: 350 g Brokkoli, 200 g Kartoffeln, 50 g Cheddar oder anderer würziger Käse, zwei mittelgrosse Schalotten, 500 ml Gemüsebrühe und 1 TL scharfer Senf. App-Mengen gelten für eine Person; für den vollen Ansatz auf drei Personen stellen.",
+      "Arbeitsannahmen je Dreieransatz: 60 g geschälte Schalotten, 5 g scharfer Senf pro TL, 10 g Butter zum Dünsten (im Originaltext ohne Menge), 0.3 g schwarzer Pfeffer und bis 0.5 g Salz. Bei salziger Brühe weniger Salz verwenden oder weglassen. Keine dieser Grammmengen wird als exakte Originalangabe ausgegeben.",
+      "Cheddar aus der Originalauswahl verwenden; für vegetarische Zubereitung Käse mit mikrobiellem Lab wählen. Als Referenz wird eine Gemüsebrühe mit Sellerie angesetzt. Senf, Brühe und Käse auf weitere Zutaten und Spuren prüfen.",
+      "Brot und Wein aus den optionalen Servierhinweisen sind weder Teil der Zutatenliste noch der Nährwertschätzung.",
+      "Die Quelle nennt ca. 30 Minuten Zubereitung. Die App plant separat 10 Minuten Vorbereitung und rund 30 Minuten am Herd (Schalotten und Gemüse nacheinander)."
+    ],
+    "doneness": "Kartoffeln und Brokkolistrunk lassen sich weich zerdrücken. Der Käse ist geschmolzen und die Suppe nach dem Pürieren glatt.",
+    "substitutions": [
+      "Anderer würziger, gut schmelzender Käse wie in der Vorlage möglich; Salz und Nährwerte ändern sich. Für eine vegetarische Variante auf mikrobielles Lab achten."
+    ],
+    "leftovers": "Reste zügig abkühlen, abgedeckt gekühlt aufbewahren und innerhalb von zwei Tagen verbrauchen. Vor dem Servieren vollständig erhitzen.",
+    "safety": "Zum Pürieren den Topf vom Herd nehmen, den Mixkopf eingetaucht lassen und vorsichtig starten, damit die heisse Suppe nicht spritzt. Milch, Senf und Sellerie (in der angesetzten Brühe); Produktetiketten auf weitere Allergene und Spuren prüfen.",
+    "recipeCredit": {
+      "author": "Burkhard Mücke (Pimpinellus), zubereitet von John A. Ferguson",
+      "provider": "Wikibooks",
+      "source": "https://de.wikibooks.org/w/index.php?title=Kochbuch/_Brokkoli-Kartoffel-K%C3%A4se-Suppe&oldid=1022328",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalServings": 3,
+      "adaptation": "Zubereitung neu formuliert und auf eine von drei Portionen umgerechnet. Arbeitsmengen für Schalotten, Butter, Senf, Salz und Pfeffer dokumentiert. Cheddar aus der Originalauswahl gewählt. Konsistenz und sicheres Pürieren präzisiert. Nährwerte separat geschätzt. Bearbeiteter Rezepttext unter CC BY-SA 4.0. Versionsgeschichte: https://de.wikibooks.org/w/index.php?action=history&title=Kochbuch/_Brokkoli-Kartoffel-K%C3%A4se-Suppe"
+    },
+    "nutritionEstimate": {
+      "method": "Zutatenbasierte Schätzung aus USDA SR Legacy/Standard Reference; keine Messung der fertigen Suppe.",
+      "basis": "Eine von drei Originalportionen, 1 ml Brühe ≈ 1 g. Verfügbare Kohlenhydrate ohne Ballaststoffe. Produktabhängige Brühe, Käse und Senf nur angenähert; keine Beilagen.",
+      "sources": "docs/recipe-candidates/import-2026-12-20/nutrition-values.json",
+      "ingredients": [
+        {
+          "name": "Brokkoli",
+          "grams": 116.66666666666667,
+          "foodKey": "170379",
+          "excluded": false
+        },
+        {
+          "name": "Kartoffeln",
+          "grams": 66.66666666666667,
+          "foodKey": "170026",
+          "excluded": false
+        },
+        {
+          "name": "Cheddar",
+          "grams": 16.666666666666668,
+          "foodKey": "173414",
+          "excluded": false
+        },
+        {
+          "name": "Schalotten",
+          "grams": 20,
+          "foodKey": "170499",
+          "excluded": false
+        },
+        {
+          "name": "Gemüsebrühe",
+          "grams": 166.66666666666666,
+          "foodKey": "171583",
+          "excluded": false
+        },
+        {
+          "name": "Senf",
+          "grams": 1.6666666666666667,
+          "foodKey": "172234",
+          "excluded": false
+        },
+        {
+          "name": "Butter",
+          "grams": 3.3333333333333335,
+          "foodKey": "173430",
+          "excluded": false
+        },
+        {
+          "name": "Schwarzer Pfeffer",
+          "grams": 0.09999999999999999,
+          "foodKey": "170931",
+          "excluded": false
+        },
+        {
+          "name": "Salz",
+          "grams": 0.16666666666666666,
+          "foodKey": "salt",
+          "excluded": false
+        }
+      ]
+    },
+    "nutrition": {
+      "kcal": 206.05,
+      "protein": 9.47,
+      "carbs": 19.88,
+      "fat": 8.94,
+      "fiber": 5.17
+    },
+    "image": "assets/recipe-photos/wikibooks-brokkoli-kartoffel-kaese-suppe.webp",
+    "resilience": {
+      "power": "low",
+      "refrigeration": "required",
+      "shelfStableShare": 0.15,
+      "waterMl": 0,
+      "noCook": false,
+      "onePot": true
+    }
+  }
+]

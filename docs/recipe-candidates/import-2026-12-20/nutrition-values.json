@@ -1,0 +1,111 @@
+{
+  "170379": {
+    "description": "Broccoli, raw",
+    "per100g": {
+      "kcal": 34,
+      "protein": 2.82,
+      "carbs": 6.64,
+      "fat": 0.37,
+      "fiber": 2.6
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170379/nutrients",
+    "carbohydrateBasis": "USDA total carbohydrate including fibre"
+  },
+  "170026": {
+    "description": "Potato, raw; standard reference flesh and skin as approximation for peeled potato",
+    "per100g": {
+      "kcal": 77,
+      "protein": 2.05,
+      "carbs": 17.5,
+      "fat": 0.09,
+      "fiber": 2.1
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
+    "carbohydrateBasis": "USDA total carbohydrate including fibre"
+  },
+  "173414": {
+    "description": "Cheddar, generic; choose vegetarian rennet",
+    "per100g": {
+      "kcal": 403,
+      "protein": 22.87,
+      "carbs": 3.37,
+      "fat": 33.31,
+      "fiber": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173414/nutrients",
+    "carbohydrateBasis": "USDA total carbohydrate including fibre"
+  },
+  "170499": {
+    "description": "Shallots, raw; 2 × 30 g assumed",
+    "per100g": {
+      "kcal": 72,
+      "protein": 2.5,
+      "carbs": 16.8,
+      "fat": 0.1,
+      "fiber": 3.2
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170499/nutrients",
+    "carbohydrateBasis": "USDA total carbohydrate including fibre",
+    "additionalPrimarySource": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1766"
+  },
+  "171583": {
+    "description": "Prepared vegetable broth; 1 ml ≈ 1 g",
+    "per100g": {
+      "kcal": 5,
+      "protein": 0.24,
+      "carbs": 0.93,
+      "fat": 0.07,
+      "fiber": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171583/nutrients",
+    "carbohydrateBasis": "USDA total carbohydrate including fibre"
+  },
+  "172234": {
+    "description": "Prepared yellow mustard as proxy for hot mustard; 1 TL ≈ 5 g",
+    "per100g": {
+      "kcal": 60,
+      "protein": 3.74,
+      "carbs": 5.83,
+      "fat": 3.34,
+      "fiber": 4
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/172234/nutrients",
+    "carbohydrateBasis": "USDA total carbohydrate including fibre"
+  },
+  "173430": {
+    "description": "Unsalted butter; 10 g assumed, source mentions butter without amount",
+    "per100g": {
+      "kcal": 717,
+      "protein": 0.85,
+      "carbs": 0.06,
+      "fat": 81.1,
+      "fiber": 0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/173430/nutrients",
+    "carbohydrateBasis": "USDA total carbohydrate including fibre"
+  },
+  "170931": {
+    "description": "Ground black pepper; 0.3 g assumed",
+    "per100g": {
+      "kcal": 251,
+      "protein": 10.39,
+      "carbs": 63.95,
+      "fat": 3.26,
+      "fiber": 25.3
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170931/nutrients",
+    "carbohydrateBasis": "USDA total carbohydrate including fibre"
+  },
+  "salt": {
+    "description": "Table salt; 0.5 g planning allowance, adjust or omit for salty broth",
+    "per100g": {
+      "kcal": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "fiber": 0
+    },
+    "source": "Speisesalz: keine Makronährstoffe",
+    "carbohydrateBasis": "USDA total carbohydrate including fibre"
+  }
+}
