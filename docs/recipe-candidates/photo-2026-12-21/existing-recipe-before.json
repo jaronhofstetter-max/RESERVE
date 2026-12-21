@@ -1,0 +1,80 @@
+{
+  "id": "gemuese-omelette",
+  "name": "Gemüse-Omelette",
+  "type": "Hauptmahlzeit",
+  "diet": "Vegetarisch",
+  "dish": "🍳",
+  "cuisine": "Europäisch",
+  "mealTimes": [
+    "Mittagessen",
+    "Abendessen"
+  ],
+  "prepMinutes": 8,
+  "cookMinutes": 12,
+  "difficulty": "Einfach",
+  "allergens": [
+    "Ei"
+  ],
+  "tags": [
+    "vegetarisch",
+    "proteinreich",
+    "schnell"
+  ],
+  "ingredients": [
+    {
+      "name": "Eier",
+      "amount": 3,
+      "unit": "Stück"
+    },
+    {
+      "name": "Brokkoli",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Tomaten",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 5,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    "Brokkoli in kleine Röschen und Tomaten in mundgerechte Stücke schneiden, damit das Gemüse gleichmässig gart.",
+    "Eier in einer Schüssel mit einer Gabel oder einem Schneebesen verrühren, bis Eigelb und Eiweiss gleichmässig verbunden sind.",
+    "Olivenöl in einer beschichteten Pfanne auf mittlere Hitze bringen. Brokkoli zuerst anbraten, bis er kräftig grün und fast bissfest ist; Tomaten kurz zum Schluss dazugeben.",
+    "Eimasse gleichmässig über das Gemüse giessen. Hitze reduzieren und garen, bis die Oberfläche nicht mehr flüssig ist und beim leichten Neigen der Pfanne keine rohe Eimasse läuft.",
+    "Omelette mit dem Pfannenwender lösen, nach Wunsch zusammenklappen und unmittelbar servieren."
+  ],
+  "nutrition": {
+    "kcal": 430,
+    "protein": 27,
+    "carbs": 18,
+    "fat": 27,
+    "fiber": 7
+  },
+  "status": "approved",
+  "description": "Ein saftiges Gemüse-Omelette mit Brokkoli und Tomaten. Das Gemüse bleibt leicht bissfest, während die Eier vollständig stocken und das Omelette innen zart bleibt.",
+  "equipment": [
+    "Beschichtete Bratpfanne",
+    "Schüssel",
+    "Schneebesen oder Gabel",
+    "Schneidebrett",
+    "Küchenmesser",
+    "Pfannenwender"
+  ],
+  "prepNotes": [
+    "Brokkoli und Tomaten waschen. Brokkoli klein schneiden und Tomaten in mundgerechte Stücke teilen.",
+    "Eier erst unmittelbar vor dem Braten aufschlagen und verquirlen."
+  ],
+  "doneness": "Die Eimasse ist vollständig gestockt und zeigt keine flüssigen rohen Stellen; der Brokkoli ist gar, aber noch leicht bissfest.",
+  "substitutions": [
+    "Brokkoli kann durch anderes klein geschnittenes Gemüse mit ähnlicher Garzeit ersetzt werden.",
+    "Tomaten können durch Paprika ersetzt werden; Paprika etwas früher mit dem Brokkoli anbraten."
+  ],
+  "leftovers": "Omelette schmeckt frisch am besten. Reste rasch kühlen, abgedeckt im Kühlschrank aufbewahren und innerhalb von 24 Stunden vollständig durcherhitzt verbrauchen.",
+  "safety": "Rohe Eimasse nicht mit verzehrfertigen Lebensmitteln in Kontakt bringen. Für empfindliche Personen das Omelette vollständig stocken lassen."
+}

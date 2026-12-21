@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Lunch_20_Apr_07_(466884203).jpg",
+    "file": "photo-commons.html.gz",
+    "sha256": "b815ebb9c93ebb26731af3799e8d98522e73688dede7d888e7bfd111618c187e",
+    "uncompressedHtmlSha256": "2d27bf9868b8edac3cfa5e6b0ae0c76a920fd139d6e6dfe1ec19563c2565dc88"
+  },
+  {
+    "url": "https://www.flickr.com/photos/davies/466884203/",
+    "file": "photo-flickr.html.gz",
+    "sha256": "1d4e7ef3ab808b6111f5be23996265f57259963f74ad97664c753b8b2e5f58c3",
+    "uncompressedHtmlSha256": "2eaac878a1a132d83b0f5c943d467b649546b5821f04429f666c92929f301d6b"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "file": "photo-license.html.gz",
+    "sha256": "90d5a93ddf10c91e45bb91eaded38d3fb99ef913ab51d177df3ae2fde739cca7",
+    "uncompressedHtmlSha256": "1519190ce665ca2d80859a867294c4d498444209910dd2aa9b7601855804b21d"
+  }
+]
