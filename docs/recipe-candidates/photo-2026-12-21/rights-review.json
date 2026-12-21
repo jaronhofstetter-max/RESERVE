@@ -1,0 +1,39 @@
+{
+  "reviewedAt": "2026-12-21",
+  "baseCommit": "23f5df397b75cf6f2816390b97b01672c5074402",
+  "text": {
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/23f5df397b75cf6f2816390b97b01672c5074402/data/recipes.json",
+    "action": "Bestehender RESERVE-Text unverändert; kein externer Text importiert.",
+    "portionBasis": "Bestehende Mengen pro Person und Nährwerte unverändert."
+  },
+  "photo": {
+    "recipeId": "gemuese-omelette",
+    "path": "assets/recipe-photos/gemuese-omelette.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Lunch_20_Apr_07_(466884203).jpg",
+    "author": "David Davies",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Lunch 20 Apr 07",
+    "provider": "Wikimedia Commons / Flickr",
+    "adaptation": "Omelettefach ausgeschnitten: 854 × 1000 Pixel bei x=67, y=82; auf 700 × 820 Pixel verkleinert, Metadaten entfernt, WebP. Fotoausschnitt unter CC BY-SA 2.0.",
+    "review": "Serviervorschlag: Omelette mit Brokkoli. Auf dem Foto zusätzlich Paprika, Pilze und Gewürze. Kartoffeln, Cherrytomaten und Sojasauce aus den übrigen Fächern sind im Ausschnitt nicht sichtbar. Das RESERVE-Rezept verwendet Brokkoli und Tomaten im Omelette. Zutaten, Allergene und Nährwerte gelten für das App-Rezept; keine Allergenangabe für die Foto-Variante.",
+    "reviewedAt": "2026-12-21",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Lunch_20_Apr_07_(466884203).jpg",
+    "originalPhotoSha256": "d5d80bc459e23511c3d403d6c0f8f8bb0a816abea1c2689e0d4a1b4db0809be5",
+    "originalAuthorPage": "https://www.flickr.com/photos/davies/466884203/",
+    "permanentSource": "https://commons.wikimedia.org/w/index.php?title=File:Lunch_20_Apr_07_(466884203).jpg&oldid=1278177250",
+    "originalDimensions": [
+      1875,
+      1211
+    ],
+    "originalPhotoSha1": "afea37495bb918cce048cb4a85976e0ca3364d26",
+    "localPhotoSha256": "f8a9d9266927abce97e0093e8cbcc41d70f8f251a2f817a98e03b6066f756e49",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlike": true,
+    "visualReview": "Originalfoto vom 20.04.2007. Flickr-Quelle und Dateilizenz geprüft; Original-JPEG mit Commons-SHA-1 abgeglichen. Sichtbar im Ausschnitt: Omelette mit Brokkoli, Paprika, Pilzen und Gewürzen. Keine KI-generierten Bildteile."
+  }
+}

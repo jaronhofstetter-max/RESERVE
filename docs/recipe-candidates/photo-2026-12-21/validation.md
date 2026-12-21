@@ -1,0 +1,1 @@
+21.12.2026: 167 Rezepte aus 41 Chargen, 88 geprüfte Fotos. Rezeptvalidierung, Qualitätsaudit, Fototests, Bildreferenzen 12/12, Empfehlungen und git diff --check bestanden. 14 bestehende Warnungen. Bestandsrezept verglichen und unverändert. Originalfoto, Lizenz und Ausschnitt geprüft.
