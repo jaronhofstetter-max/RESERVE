@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Chinese_fried_rice_with_broccoli_and_eggs.jpg",
+    "file": "photo-original.html.gz",
+    "sha256": "94d0f0a28cc378ddfcf739ca5a09a4de273b7aeaeee9ca21c67322210e02cef7",
+    "uncompressedHtmlSha256": "6b9043e0e944a3e71ea85a9f533efaad4d19d72a96a89a344885e945883108e2"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "photo-license.html.gz",
+    "sha256": "cc8c26e304db84fc7b74385be71d32a682023d0c4e20db2582f0a99c77cc4123",
+    "uncompressedHtmlSha256": "483f98673b48725e56ce647b44453116ff740838a1520a351abc6af358f2d2ff"
+  }
+]
