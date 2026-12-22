@@ -1,0 +1,37 @@
+{
+  "reviewedAt": "2026-12-22",
+  "baseCommit": "ae7c4f17d9ff4388cb79c3b1f13dcb1d406177a3",
+  "text": {
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/ae7c4f17d9ff4388cb79c3b1f13dcb1d406177a3/data/recipes.json",
+    "action": "Kein externer Rezepttext importiert; alle Felder des Bestandsrezepts bleiben unverändert."
+  },
+  "photo": {
+    "recipeId": "reis-gemuese-ei",
+    "path": "assets/recipe-photos/reis-gemuese-ei.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Chinese_fried_rice_with_broccoli_and_eggs.jpg",
+    "author": "Daniela Eftimova",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Chinese fried rice with broccoli and eggs.jpg",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional auf 700 × 467 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Bearbeitete Datei unter CC BY-SA 4.0.",
+    "review": "Serviervorschlag: gebratener Reis mit Brokkoli und Ei. Karotten aus dem RESERVE-Rezept sind im Foto nicht eindeutig erkennbar; Rezeptur und Würzung der Foto-Variante sind nicht belegt. Zutaten, Allergene und Nährwerte beziehen sich auf das App-Rezept.",
+    "reviewedAt": "2026-12-22",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Chinese_fried_rice_with_broccoli_and_eggs.jpg",
+    "originalPhotoSha256": "7cb9afc7cc0171f17455cd0192cd1b6cf656e6f8224b7127031f098603f4dd76",
+    "permanentSource": "https://commons.wikimedia.org/w/index.php?title=File:Chinese_fried_rice_with_broccoli_and_eggs.jpg&oldid=1123552463",
+    "originalDimensions": [
+      5472,
+      3648
+    ],
+    "originalPhotoSha1": "e05754384d89d5eab2a6f4f6ec1646eaa7b3bef6",
+    "localPhotoSha256": "6ff6a8db8844c35adb10242c485d102c5ed0bd508578c8925468ab6e369ed859",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlike": true,
+    "visualReview": "Originalaufnahme vom 12.10.2017, als eigenes Werk veröffentlicht. Reis, Brokkoli und Ei visuell geprüft. Original-JPEG mit Commons-SHA-1 abgeglichen. Kein KI-Bild."
+  }
+}

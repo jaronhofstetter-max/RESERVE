@@ -1,0 +1,80 @@
+{
+  "id": "reis-gemuese-ei",
+  "name": "Reis-Gemüse-Pfanne mit Ei",
+  "type": "Hauptmahlzeit",
+  "diet": "Vegetarisch",
+  "dish": "🍛",
+  "cuisine": "International",
+  "mealTimes": [
+    "Mittagessen",
+    "Abendessen"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "difficulty": "Einfach",
+  "allergens": [
+    "Ei"
+  ],
+  "tags": [
+    "vegetarisch",
+    "Reis",
+    "Gemüse"
+  ],
+  "ingredients": [
+    {
+      "name": "Reis",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "name": "Eier",
+      "amount": 2,
+      "unit": "Stück"
+    },
+    {
+      "name": "Brokkoli",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Karotten",
+      "amount": 100,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Reis nach Packungsangabe garen und danach 5 Minuten zugedeckt ruhen lassen; die Körner sollen weich, aber nicht breiig sein.",
+    "Brokkoli und Karotten möglichst gleichmässig schneiden, damit sie gleichzeitig gar werden.",
+    "Gemüse in der Pfanne bei mittlerer Hitze mit wenig Wasser garen, bis die Karotten leicht einzustechen und der Brokkoli noch bissfest ist.",
+    "Gegarten Reis zum Gemüse geben und unter Wenden erhitzen, bis alles gleichmässig heiss ist.",
+    "Eier verquirlen, über Reis und Gemüse geben und unter Rühren vollständig stocken lassen; es darf keine flüssige rohe Eimasse zurückbleiben."
+  ],
+  "nutrition": {
+    "kcal": 560,
+    "protein": 24,
+    "carbs": 78,
+    "fat": 17,
+    "fiber": 9
+  },
+  "status": "approved",
+  "description": "Eine herzhafte Reis-Gemüse-Pfanne mit Brokkoli, Karotten und vollständig gestocktem Ei. Der Reis bleibt locker, das Gemüse bissfest und das Ei verbindet alles zu einer sättigenden Mahlzeit.",
+  "equipment": [
+    "Kochtopf mit Deckel",
+    "Bratpfanne",
+    "Schneidebrett",
+    "Küchenmesser",
+    "Schüssel",
+    "Pfannenwender"
+  ],
+  "prepNotes": [
+    "Brokkoli und Karotten waschen; Brokkoli in kleine Röschen und Karotten in dünne Scheiben schneiden.",
+    "Eier erst kurz vor der Verwendung aufschlagen."
+  ],
+  "doneness": "Reis locker und weich, Gemüse bissfest und die Eier vollständig gestockt ohne flüssige Stellen.",
+  "substitutions": [
+    "Brokkoli und Karotten können durch Gemüse mit ähnlicher Garzeit ersetzt werden.",
+    "Reis kann durch eine andere gekochte Getreidebeilage ersetzt werden; Garzeit und Flüssigkeit entsprechend anpassen."
+  ],
+  "leftovers": "Reste rasch abkühlen, abgedeckt kühlen und innerhalb von 1–2 Tagen verbrauchen. Reis beim Wiedererwärmen vollständig durcherhitzen und nur einmal erneut erhitzen.",
+  "safety": "Gekochten Reis nicht lange bei Raumtemperatur stehen lassen. Eier vollständig stocken lassen und Reste rasch kühlen."
+}

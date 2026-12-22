@@ -1,0 +1,1 @@
+22.12.2026: 167 Rezepte, 89 geprüfte Fotos. Rezeptvalidierung, Qualitätsaudit, Fototests, Bildreferenzen 12/12, Empfehlungen und git diff --check bestanden. Bestandsrezept unverändert; 14 bestehende Rezeptwarnungen. XMP-Warnung beim Lesen des JPEG; dekodierte WebP geprüft, Metadaten entfernt.
