@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%B8%D1%80_%D0%BC%D0%B0%D0%BD%D1%9F%D0%B0_%D1%81%D0%BE_%D0%BB%D0%B5%D1%9C%D0%B0.jpg",
+    "file": "photo-original.html.gz",
+    "sha256": "2d39e9c296bcc743bec719dbdf30d0ebfb01997a312b2265a1019233f5d1c075",
+    "uncompressedHtmlSha256": "dfbb5e4d078d3ca86c7421fdfa75b0f1ee26b634f0a5bd4561dd006a2b161aaa"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "file": "photo-license.html.gz",
+    "sha256": "cc8c26e304db84fc7b74385be71d32a682023d0c4e20db2582f0a99c77cc4123",
+    "uncompressedHtmlSha256": "483f98673b48725e56ce647b44453116ff740838a1520a351abc6af358f2d2ff"
+  }
+]

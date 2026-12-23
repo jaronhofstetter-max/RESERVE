@@ -1,0 +1,1 @@
+23.12.2026: 167 Rezepte aus 41 Chargen, 90 geprüfte Fotos. Rezeptvalidierung, vollständiges Qualitätsaudit, Fototests, Bildreferenzen 12/12, Empfehlungen und git diff --check bestanden. Alle vorherigen Felder des Bestandsrezepts unverändert. 14 bestehende Rezeptwarnungen. Original-SHA-1 bestätigt und beschnittenes WebP visuell geprüft.

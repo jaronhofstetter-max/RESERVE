@@ -1,0 +1,37 @@
+{
+  "reviewedAt": "2026-12-23",
+  "baseCommit": "c0eb9642028eead6ece0ac85e71b12f088dc38f5",
+  "text": {
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/c0eb9642028eead6ece0ac85e71b12f088dc38f5/data/quality-batch-02.json",
+    "action": "Kein externer Rezepttext importiert. Bestehendes Rezept, Portionsbasis, Allergene und Nährwerte bleiben unverändert."
+  },
+  "photo": {
+    "recipeId": "linsen-kartoffel-topf",
+    "path": "assets/recipe-photos/linsen-kartoffel-topf.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%B8%D1%80_%D0%BC%D0%B0%D0%BD%D1%9F%D0%B0_%D1%81%D0%BE_%D0%BB%D0%B5%D1%9C%D0%B0.jpg",
+    "author": "Deodora333",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Компир манџа со леќа — Lentil potato stew",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Oberen und unteren Hintergrund beschnitten (1537 × 1500 Pixel ab x=0, y=400); proportional auf 700 × 683 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Bearbeitete Datei unter CC BY-SA 4.0.",
+    "review": "Serviervorschlag: Linsen-Kartoffel-Eintopf mit Karotten. Die Aufnahme zeigt zusätzlich grüne Erbsen; die genaue Rezeptur und Würzung sind unbekannt. Erbsen gehören nicht zum RESERVE-Rezept. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept, nicht für die Foto-Variante.",
+    "reviewedAt": "2026-12-23",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B8%D1%80_%D0%BC%D0%B0%D0%BD%D1%9F%D0%B0_%D1%81%D0%BE_%D0%BB%D0%B5%D1%9C%D0%B0.jpg",
+    "originalPhotoSha256": "fd65601f8e7abe13138db0b5d56db9212904c53d8995f1d3b1a2e13e07f0bbab",
+    "permanentSource": "https://commons.wikimedia.org/w/index.php?title=File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%B8%D1%80_%D0%BC%D0%B0%D0%BD%D1%9F%D0%B0_%D1%81%D0%BE_%D0%BB%D0%B5%D1%9C%D0%B0.jpg&oldid=1227232035",
+    "originalDimensions": [
+      1537,
+      2049
+    ],
+    "originalPhotoSha1": "b604b606680f46812aa5ff9fb8e25fae67f3a534",
+    "localPhotoSha256": "5480a3905fe256e78c812d93455769f8bb7653e0d5bedacdd021a9dd0195a4b6",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlike": true,
+    "visualReview": "Eigene Aufnahme unter dem Urheberkonto Deodora333. Visuell Kartoffeln, Linsen, Karotten und zusätzliche grüne Erbsen bestätigt. Original-JPEG mit Commons-SHA-1 verglichen. Nur Hintergrundbeschnitt, keine Zutaten hinzugefügt oder entfernt. Kein KI-Bild."
+  }
+}
