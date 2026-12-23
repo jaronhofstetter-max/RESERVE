@@ -1,0 +1,74 @@
+{
+  "id": "linsen-kartoffel-topf",
+  "name": "Linsen-Kartoffel-Topf",
+  "type": "Hauptmahlzeit",
+  "diet": "Vegan",
+  "dish": "🍲",
+  "cuisine": "Europäisch",
+  "mealTimes": [
+    "Mittagessen",
+    "Abendessen"
+  ],
+  "prepMinutes": 12,
+  "cookMinutes": 28,
+  "difficulty": "Einfach",
+  "allergens": [],
+  "tags": [
+    "vegan",
+    "Linsen",
+    "Kartoffeln",
+    "Eintopf"
+  ],
+  "ingredients": [
+    {
+      "name": "Linsen",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Kartoffeln",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "Karotten",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "name": "Zwiebel",
+      "amount": 60,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Kartoffeln, Karotten und Zwiebel schälen beziehungsweise putzen und würfeln.",
+    "Zwiebel in einem Topf mit einem kleinen Schuss Wasser anschwitzen.",
+    "Linsen, Kartoffeln und Karotten zugeben, mit Wasser bedecken und aufkochen.",
+    "Etwa 20–25 Minuten köcheln lassen, bis alles gar ist, dann abschmecken."
+  ],
+  "nutrition": {
+    "kcal": 525,
+    "protein": 25,
+    "carbs": 99,
+    "fat": 3,
+    "fiber": 21
+  },
+  "status": "approved",
+  "description": "Linsen-Kartoffel-Topf ist ein unkompliziertes Hauptgericht mit Linsen, Kartoffeln, Karotten. Die Mengen sind für eine Portion ausgelegt; entscheidend sind die beschriebenen Gar- und Konsistenzmerkmale statt nur die Uhrzeit.",
+  "equipment": [
+    "Kochtopf",
+    "Schneidebrett",
+    "Küchenmesser"
+  ],
+  "prepNotes": [
+    "Frisches Gemüse oder Obst vor dem Schneiden waschen und beschädigte Stellen entfernen.",
+    "Bei vorgegarten Hülsenfrüchten Flüssigkeit abgiessen und kurz abspülen; bei trockener Ware die Packungsangaben zur Garzeit beachten."
+  ],
+  "doneness": "Die Kartoffeln lassen sich mit einer Messerspitze ohne harten Widerstand einstechen.",
+  "substitutions": [
+    "Einzelne Zutaten nur durch funktional ähnliche Alternativen ersetzen und dabei Garzeit, Flüssigkeitsmenge sowie Allergene entsprechend anpassen."
+  ],
+  "leftovers": "Reste rasch abkühlen lassen, abgedeckt im Kühlschrank lagern und innerhalb von 1–2 Tagen vollständig durcherhitzt beziehungsweise passend zum Gericht gekühlt verbrauchen.",
+  "safety": "Verderbliche Zutaten bis zur Verwendung gekühlt halten und zubereitete Speisen nicht unnötig lange bei Raumtemperatur stehen lassen."
+}
