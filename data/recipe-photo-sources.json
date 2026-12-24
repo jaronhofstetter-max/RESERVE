@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-23",
+  "reviewedAt": "2026-12-24",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1451,6 +1451,23 @@
       "reviewedAt": "2026-12-23",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B8%D1%80_%D0%BC%D0%B0%D0%BD%D1%9F%D0%B0_%D1%81%D0%BE_%D0%BB%D0%B5%D1%9C%D0%B0.jpg",
       "originalPhotoSha256": "fd65601f8e7abe13138db0b5d56db9212904c53d8995f1d3b1a2e13e07f0bbab"
+    },
+    {
+      "recipeId": "poulet-brokkoli-pasta",
+      "path": "assets/recipe-photos/poulet-brokkoli-pasta.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken_with_pasta_and_mushroom_ragout_and_Broccoli.jpg",
+      "author": "Jonas Zeschke / FitTasteTic",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Chicken with pasta and mushroom ragout and Broccoli",
+      "provider": "Wikimedia Commons / Flickr",
+      "adaptation": "Proportional von 4032 × 3024 auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Kein Beschnitt oder Austausch von Zutaten. Bearbeitete Bilddatei unter CC BY-SA 2.0.",
+      "review": "Serviervorschlag: Poulet mit Pasta, Brokkoli und Pilzragout. Pilze und die abgebildete helle Sauce gehören nicht zum RESERVE-Rezept; Tomaten sind auf dem Foto nicht sichtbar. Der Vollkornanteil der Fotopasta und die genaue Rezeptur der Sauce sind nicht belegt. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept, nicht für die Foto-Variante.",
+      "reviewedAt": "2026-12-24",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Chicken_with_pasta_and_mushroom_ragout_and_Broccoli.jpg",
+      "originalPhotoSha256": "a5f18f509fdef2a54f17a1afc0845e84f8d943622a11a9ed95a88a8e3344a9cb"
     }
   ]
 }

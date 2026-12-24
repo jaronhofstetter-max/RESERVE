@@ -1,0 +1,81 @@
+{
+  "id": "poulet-brokkoli-pasta",
+  "name": "Poulet-Brokkoli-Vollkornpasta",
+  "type": "Hauptmahlzeit",
+  "diet": "Alles",
+  "dish": "🍝",
+  "cuisine": "Europäisch",
+  "mealTimes": [
+    "Mittagessen",
+    "Abendessen"
+  ],
+  "prepMinutes": 12,
+  "cookMinutes": 22,
+  "difficulty": "Einfach",
+  "allergens": [
+    "Gluten"
+  ],
+  "tags": [
+    "Poulet",
+    "Brokkoli",
+    "Pasta",
+    "proteinreich"
+  ],
+  "ingredients": [
+    {
+      "name": "Poulet",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Vollkornpasta",
+      "amount": 85,
+      "unit": "g"
+    },
+    {
+      "name": "Brokkoli",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "name": "Tomaten",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 8,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    "Pasta nach Packungsangabe garen und Brokkoli in den letzten Minuten mitgaren.",
+    "Poulet separat würfeln und danach Hände, Messer und Arbeitsfläche gründlich reinigen.",
+    "Öl erhitzen und Poulet vollständig durchgaren, anschließend Tomaten zugeben.",
+    "Pasta und Brokkoli unterheben, vollständig erhitzen und servieren."
+  ],
+  "nutrition": {
+    "kcal": 625,
+    "protein": 53,
+    "carbs": 75,
+    "fat": 14,
+    "fiber": 13
+  },
+  "status": "approved",
+  "description": "Poulet-Brokkoli-Vollkornpasta ist ein unkompliziertes Hauptgericht mit Poulet, Vollkornpasta, Brokkoli. Die Mengen sind für eine Portion ausgelegt; entscheidend sind die beschriebenen Gar- und Konsistenzmerkmale statt nur die Uhrzeit.",
+  "equipment": [
+    "Kochtopf",
+    "Schneidebrett",
+    "Küchenmesser"
+  ],
+  "prepNotes": [
+    "Frisches Gemüse oder Obst vor dem Schneiden waschen und beschädigte Stellen entfernen.",
+    "Rohes Fleisch getrennt von verzehrfertigen Zutaten vorbereiten; Brett, Messer und Hände danach gründlich reinigen."
+  ],
+  "doneness": "Das Geflügel ist vollständig durchgegart, innen nicht mehr rosa und erreicht im dicksten Stück mindestens 75 °C.",
+  "substitutions": [
+    "Poulet kann durch festen Tofu ersetzt werden; Tofu benötigt keine Geflügel-Kerntemperatur, sollte aber kräftig angebraten werden."
+  ],
+  "leftovers": "Reste rasch abkühlen lassen, abgedeckt im Kühlschrank lagern und innerhalb von 1–2 Tagen vollständig durcherhitzt beziehungsweise passend zum Gericht gekühlt verbrauchen.",
+  "safety": "Rohes Geflügel nicht abwaschen, Kreuzkontamination vermeiden und vollständig auf mindestens 75 °C Kerntemperatur garen."
+}

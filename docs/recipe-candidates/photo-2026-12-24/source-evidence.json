@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Chicken_with_pasta_and_mushroom_ragout_and_Broccoli.jpg",
+    "file": "photo-original.html.gz",
+    "sha256": "f8455ef3095f0566470d8891d21e0216ee4e4ad1f1127016b9b2a731892485ed",
+    "uncompressedHtmlSha256": "e4ea69ecab2af611e5bc3b6677a1f9125a73bd85516a1829fc7d3dc86071749b"
+  },
+  {
+    "url": "https://www.flickr.com/photos/188303370@N04/49859916077/",
+    "file": "photographer-original.html.gz",
+    "sha256": "ea01c3fa8b8fc643603e8540244277d83dff4bb8224a2548d70b60f8530c0c06",
+    "uncompressedHtmlSha256": "1e66d8f102cc48eb31ca4ed50eb966199959a627fe2f395f1fff940f7a40b528"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/2.0/deed.de",
+    "file": "photo-license.html.gz",
+    "sha256": "3d4a06b79737d02412e393a12b76ef4bff466bc70cf8b54104453a0df032e2c9",
+    "uncompressedHtmlSha256": "a42999f68f28eae81b43241cbf4e38b538f15b06f2e8713d24b8229b6f10d737"
+  }
+]
