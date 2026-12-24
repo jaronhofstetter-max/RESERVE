@@ -1,0 +1,38 @@
+{
+  "reviewedAt": "2026-12-24",
+  "baseCommit": "c6d2ba4b84b8ba8d6939107aabba75da4a2d905b",
+  "text": {
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/c6d2ba4b84b8ba8d6939107aabba75da4a2d905b/data/quality-batch-04.json",
+    "action": "Kein externer Rezepttext importiert. Bestehendes Rezept für eine Person, Zutaten, Schritte, Allergene und Nährwerte bleiben unverändert."
+  },
+  "photo": {
+    "recipeId": "poulet-brokkoli-pasta",
+    "path": "assets/recipe-photos/poulet-brokkoli-pasta.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_with_pasta_and_mushroom_ragout_and_Broccoli.jpg",
+    "author": "Jonas Zeschke / FitTasteTic",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Chicken with pasta and mushroom ragout and Broccoli",
+    "provider": "Wikimedia Commons / Flickr",
+    "adaptation": "Proportional von 4032 × 3024 auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Kein Beschnitt oder Austausch von Zutaten. Bearbeitete Bilddatei unter CC BY-SA 2.0.",
+    "review": "Serviervorschlag: Poulet mit Pasta, Brokkoli und Pilzragout. Pilze und die abgebildete helle Sauce gehören nicht zum RESERVE-Rezept; Tomaten sind auf dem Foto nicht sichtbar. Der Vollkornanteil der Fotopasta und die genaue Rezeptur der Sauce sind nicht belegt. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept, nicht für die Foto-Variante.",
+    "reviewedAt": "2026-12-24",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Chicken_with_pasta_and_mushroom_ragout_and_Broccoli.jpg",
+    "originalPhotoSha256": "a5f18f509fdef2a54f17a1afc0845e84f8d943622a11a9ed95a88a8e3344a9cb",
+    "permanentSource": "https://commons.wikimedia.org/w/index.php?title=File:Chicken_with_pasta_and_mushroom_ragout_and_Broccoli.jpg&oldid=1137643900",
+    "photographerSource": "https://www.flickr.com/photos/188303370@N04/49859916077/",
+    "originalDimensions": [
+      4032,
+      3024
+    ],
+    "originalPhotoSha1": "259eabc3330bbc82e62a980802467101c34b2443",
+    "localPhotoSha256": "09dcaca8a896797915c60349ec2034657dc75f3cceb5421b03943ee79737f7e3",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlike": true,
+    "visualReview": "Originalaufnahme von Jonas Zeschke / FitTasteTic, Flickr und Commons mit übereinstimmender CC-BY-SA-2.0-Fotolizenz. Aufnahme vom 02.01.2020; iPhone 11 Pro EXIF. Pasta, Poulet, Brokkoli und zusätzliche Pilze mit heller Sauce visuell bestätigt. Original-SHA-1 mit Commons verglichen. Kein KI-Bild. Lokale WebP-Fassung visuell geprüft."
+  }
+}
