@@ -1,0 +1,37 @@
+{
+  "reviewedAt": "2026-12-25",
+  "baseCommit": "b9131220b117c6e6867c0ff3972dd9cde6a829f1",
+  "text": {
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/b9131220b117c6e6867c0ff3972dd9cde6a829f1/data/quality-batch-07.json",
+    "action": "Kein externer Rezepttext importiert. Bestehendes Rezept für eine Person, Zutaten, Schritte, Allergene und vorhandene Nährwertschätzungen bleiben unverändert."
+  },
+  "photo": {
+    "recipeId": "rind-brokkoli-reis",
+    "path": "assets/recipe-photos/rind-brokkoli-reis.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Rice_with_beef,_broccoli,_stock,_ginger_powder,_and_black_pepper_-_Massachusetts.jpg",
+    "author": "Daderot",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Rice with beef, broccoli, stock, ginger powder, and black pepper - Massachusetts",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional von 2164 × 2164 auf 700 × 700 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Kein Beschnitt oder Austausch von Zutaten. Die Bilddatei bleibt unter CC0 1.0 frei nutzbar.",
+    "review": "Serviervorschlag: Reis mit Rindfleisch und Brokkoli. Laut Originalautor zusätzlich mit Brühe, Ingwerpulver und schwarzem Pfeffer zubereitet; diese Zusätze gehören nicht zum RESERVE-Rezept. Die Karotten des App-Rezepts sind nicht erkennbar. Zusammensetzung der Brühe und genaue Mengen sind unbekannt. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept, nicht für die Foto-Variante.",
+    "reviewedAt": "2026-12-25",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Rice_with_beef%2C_broccoli%2C_stock%2C_ginger_powder%2C_and_black_pepper_-_Massachusetts.jpg",
+    "originalPhotoSha256": "412c17f29ef862d1fe9e85cd0bd7d31b6e6d43ea4744979b1827393bb4b42a9f",
+    "permanentSource": "https://commons.wikimedia.org/w/index.php?title=File:Rice_with_beef,_broccoli,_stock,_ginger_powder,_and_black_pepper_-_Massachusetts.jpg&oldid=892280669",
+    "originalDimensions": [
+      2164,
+      2164
+    ],
+    "originalPhotoSha1": "05a53fa89ccbc2a3eb91f5c86e08d2183db908f8",
+    "localPhotoSha256": "b38fe72f3cd06b0809781b19937bd3db147941ac06ecda382fff3855758af1e5",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": false,
+    "shareAlike": false,
+    "visualReview": "Eigene Aufnahme von Daderot vom 01.06.2022; datiertes Original und Kamera-EXIF auf Commons. Reis, Rindfleisch und Brokkoli visuell bestätigt; zusätzliche Brühe, Ingwer und Pfeffer nach Originalbeschreibung, Karotten nicht erkennbar. Kein KI-Bild. Lokale Bilddatei proportional verkleinert und visuell geprüft; kein Zutatenbeschnitt."
+  }
+}
