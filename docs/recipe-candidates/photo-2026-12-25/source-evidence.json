@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Rice_with_beef,_broccoli,_stock,_ginger_powder,_and_black_pepper_-_Massachusetts.jpg",
+    "file": "photo-original.html.gz",
+    "sha256": "2217395802ad36cb4289d71a7e4e10b542790ddc9208fa11ff2125bf6b118502",
+    "uncompressedHtmlSha256": "44374847d2da172422e475123c96c4cb3a86fca0446f4901565147d153b5d0ee"
+  },
+  {
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.de",
+    "file": "photo-license.html.gz",
+    "sha256": "f0b0192dd61d2f182c645829131d19c82cdd38a3c4125e3e805edee7561f6b4c",
+    "uncompressedHtmlSha256": "e0cddcf2de691a850a4c667166a0ecf2a94763384e758a999c017b90bebd75c0"
+  }
+]
