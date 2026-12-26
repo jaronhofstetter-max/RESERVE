@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-25",
+  "reviewedAt": "2026-12-26",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1485,6 +1485,23 @@
       "reviewedAt": "2026-12-25",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Rice_with_beef%2C_broccoli%2C_stock%2C_ginger_powder%2C_and_black_pepper_-_Massachusetts.jpg",
       "originalPhotoSha256": "412c17f29ef862d1fe9e85cd0bd7d31b6e6d43ea4744979b1827393bb4b42a9f"
+    },
+    {
+      "recipeId": "apfel-joghurt-bowl",
+      "path": "assets/recipe-photos/apfel-joghurt-bowl.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Apples,plums_and_yogurt.jpg",
+      "author": "Chandapiwa Malema",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Apples,plums and yogurt",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Gemäss EXIF-Ausrichtung gedreht, proportional auf 525 × 700 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Kein Beschnitt oder Austausch von Zutaten. Die Bilddatei bleibt unter CC0 1.0 frei nutzbar.",
+      "review": "Serviervorschlag: Joghurt mit Apfelstücken und zusätzlichen Pflaumen. Pflaumen gehören nicht zum RESERVE-Rezept; dessen Haferflocken sind auf dem Foto nicht erkennbar. Joghurtsorte, Mengen und genaue Zusammensetzung sind nicht belegt. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept, nicht für die Foto-Variante.",
+      "reviewedAt": "2026-12-26",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Apples%2Cplums_and_yogurt.jpg",
+      "originalPhotoSha256": "349adddf6ca2f8dbf6cc372df72f39e58e4a0584b38e57f58a613271365d5a9f"
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "reviewedAt": "2026-12-26",
+  "baseCommit": "34c2b77c8914aba955f653e81eae85c296431867",
+  "text": {
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/34c2b77c8914aba955f653e81eae85c296431867/data/quality-batch-01.json",
+    "action": "Kein externer Rezepttext importiert. Bestehendes Rezept für eine Person, Zutaten, Schritte, Allergene und vorhandene Nährwertschätzungen bleiben unverändert."
+  },
+  "photo": {
+    "recipeId": "apfel-joghurt-bowl",
+    "path": "assets/recipe-photos/apfel-joghurt-bowl.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Apples,plums_and_yogurt.jpg",
+    "author": "Chandapiwa Malema",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Apples,plums and yogurt",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Gemäss EXIF-Ausrichtung gedreht, proportional auf 525 × 700 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Kein Beschnitt oder Austausch von Zutaten. Die Bilddatei bleibt unter CC0 1.0 frei nutzbar.",
+    "review": "Serviervorschlag: Joghurt mit Apfelstücken und zusätzlichen Pflaumen. Pflaumen gehören nicht zum RESERVE-Rezept; dessen Haferflocken sind auf dem Foto nicht erkennbar. Joghurtsorte, Mengen und genaue Zusammensetzung sind nicht belegt. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept, nicht für die Foto-Variante.",
+    "reviewedAt": "2026-12-26",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Apples%2Cplums_and_yogurt.jpg",
+    "originalPhotoSha256": "349adddf6ca2f8dbf6cc372df72f39e58e4a0584b38e57f58a613271365d5a9f",
+    "permanentSource": "https://commons.wikimedia.org/w/index.php?title=File:Apples,plums_and_yogurt.jpg&oldid=1295655061",
+    "originalEncodedDimensions": [
+      4032,
+      3024
+    ],
+    "originalDisplayDimensions": [
+      3024,
+      4032
+    ],
+    "originalExifOrientation": 6,
+    "originalPhotoSha1": "496af7c76148b93ed3635873f92df5324cc80801",
+    "localPhotoSha256": "55b47e6eff97c4c93810f29b1520d0334a195a7b19f4f8bfc83daf6a7566bfc8",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": false,
+    "shareAlike": false,
+    "visualReview": "Eigene Aufnahme von Chandapiwa Malema vom 29.04.2025, veröffentlicht am 30.04.2025 bei Wiki Loves Africa. Kamera-EXIF iPhone 11. Originaldatei mit Commons-SHA-1 abgeglichen. Apfelstücke, Joghurt und zusätzliche Pflaumenspalten visuell bestätigt; Haferflocken nicht erkennbar. Kein KI-Bild. Lokale WebP-Fassung in korrekter EXIF-Ausrichtung visuell geprüft; kein Zutatenbeschnitt."
+  }
+}
