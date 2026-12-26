@@ -1,0 +1,71 @@
+{
+  "id": "apfel-joghurt-bowl",
+  "name": "Apfel-Joghurt-Bowl",
+  "type": "Frühstück",
+  "diet": "Vegetarisch",
+  "dish": "🥣",
+  "cuisine": "International",
+  "mealTimes": [
+    "Frühstück",
+    "Zwischenmahlzeit"
+  ],
+  "prepMinutes": 5,
+  "cookMinutes": 0,
+  "difficulty": "Sehr einfach",
+  "allergens": [
+    "Milch",
+    "Gluten"
+  ],
+  "tags": [
+    "Frühstück",
+    "Apfel",
+    "Joghurt",
+    "Hafer",
+    "schnell"
+  ],
+  "ingredients": [
+    {
+      "name": "Naturjoghurt",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Apfel",
+      "amount": 1,
+      "unit": "Stück"
+    },
+    {
+      "name": "Haferflocken",
+      "amount": 40,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Naturjoghurt in eine Schüssel geben.",
+    "Apfel waschen, entkernen, klein schneiden und zum Joghurt geben.",
+    "Haferflocken darüberstreuen, vermischen und servieren."
+  ],
+  "nutrition": {
+    "kcal": 350,
+    "protein": 15,
+    "carbs": 54,
+    "fat": 8,
+    "fiber": 7
+  },
+  "status": "approved",
+  "description": "Apfel-Joghurt-Bowl ist ein unkompliziertes Frühstück mit Naturjoghurt, Apfel, Haferflocken. Die Mengen sind für eine Portion ausgelegt; entscheidend sind die beschriebenen Gar- und Konsistenzmerkmale statt nur die Uhrzeit.",
+  "equipment": [
+    "Schneidebrett",
+    "Küchenmesser",
+    "Schüssel oder Rührgefäss"
+  ],
+  "prepNotes": [
+    "Frisches Gemüse oder Obst vor dem Schneiden waschen und beschädigte Stellen entfernen."
+  ],
+  "doneness": "Alle Zutaten sind vollständig vorbereitet, gleichmässig verteilt und das Gericht hat die vorgesehene servierfertige Konsistenz.",
+  "substitutions": [
+    "Milchprodukt kann durch eine ungesüsste pflanzliche Alternative ersetzt werden; Konsistenz und Nährwerte verändern sich."
+  ],
+  "leftovers": "Am besten frisch servieren. Reste abgedeckt im Kühlschrank lagern und möglichst innerhalb von 24 Stunden verbrauchen.",
+  "safety": "Verderbliche Zutaten bis zur Verwendung gekühlt halten und zubereitete Speisen nicht unnötig lange bei Raumtemperatur stehen lassen."
+}

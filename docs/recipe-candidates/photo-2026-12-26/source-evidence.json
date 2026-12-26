@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Apples,plums_and_yogurt.jpg",
+    "file": "photo-original.html.gz",
+    "sha256": "acaca6b999c91eb4341566e0b9f2e020c8785d5bfd5ead84e4c75c48621e63a2",
+    "uncompressedHtmlSha256": "1f6d2837ef80fac9c5402658c540bffa626b639c419929f90cf9541f281e0e3d"
+  },
+  {
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.de",
+    "file": "photo-license.html.gz",
+    "sha256": "f0b0192dd61d2f182c645829131d19c82cdd38a3c4125e3e805edee7561f6b4c",
+    "uncompressedHtmlSha256": "e0cddcf2de691a850a4c667166a0ecf2a94763384e758a999c017b90bebd75c0"
+  }
+]
