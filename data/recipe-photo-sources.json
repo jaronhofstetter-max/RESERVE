@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-26",
+  "reviewedAt": "2026-12-27",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1502,6 +1502,23 @@
       "reviewedAt": "2026-12-26",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Apples%2Cplums_and_yogurt.jpg",
       "originalPhotoSha256": "349adddf6ca2f8dbf6cc372df72f39e58e4a0584b38e57f58a613271365d5a9f"
+    },
+    {
+      "recipeId": "poulet-brokkoli-kartoffeln",
+      "path": "assets/recipe-photos/poulet-brokkoli-kartoffeln.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chicken_breast_with_paprika_and_other_spices,_sauteed_broccoli,_and_sauteed,_sliced_potato_-_Massachusetts.jpg",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Chicken breast with paprika and other spices, sauteed broccoli, and sauteed, sliced potato - Massachusetts",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Proportional von 1914 × 1914 auf 700 × 700 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Kein Beschnitt oder Austausch von Zutaten. Die Bilddatei bleibt unter CC0 1.0 frei nutzbar.",
+      "review": "Serviervorschlag: Pouletbrust mit Brokkoli und gebratenen Kartoffelstreifen. Das App-Rezept kocht die Kartoffeln; die Foto-Variante verwendet laut Originalautor zusätzlich Paprika und weitere Gewürze. Auf dem Poulet ist ein heller Belag unbekannter Zusammensetzung sichtbar. Genaue Rezeptur und Mengen sind nicht belegt. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept, nicht für die Foto-Variante.",
+      "reviewedAt": "2026-12-27",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Chicken_breast_with_paprika_and_other_spices%2C_sauteed_broccoli%2C_and_sauteed%2C_sliced_potato_-_Massachusetts.jpg",
+      "originalPhotoSha256": "1d5b9cf033175844bd51009c172a501f3e1d8bd69732714c5f5fe87f5c43ab8f"
     }
   ]
 }
