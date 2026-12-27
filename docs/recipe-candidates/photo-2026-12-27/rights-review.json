@@ -1,0 +1,37 @@
+{
+  "reviewedAt": "2026-12-27",
+  "baseCommit": "72b21d7307234308249653d34a4080390ab81da8",
+  "text": {
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/72b21d7307234308249653d34a4080390ab81da8/data/quality-batch-05.json",
+    "action": "Kein externer Rezepttext importiert. Bestehendes Rezept für eine Person, Zutaten, Schritte, Allergene und vorhandene Nährwertschätzungen bleiben unverändert."
+  },
+  "photo": {
+    "recipeId": "poulet-brokkoli-kartoffeln",
+    "path": "assets/recipe-photos/poulet-brokkoli-kartoffeln.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_breast_with_paprika_and_other_spices,_sauteed_broccoli,_and_sauteed,_sliced_potato_-_Massachusetts.jpg",
+    "author": "Daderot",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Chicken breast with paprika and other spices, sauteed broccoli, and sauteed, sliced potato - Massachusetts",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional von 1914 × 1914 auf 700 × 700 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Kein Beschnitt oder Austausch von Zutaten. Die Bilddatei bleibt unter CC0 1.0 frei nutzbar.",
+    "review": "Serviervorschlag: Pouletbrust mit Brokkoli und gebratenen Kartoffelstreifen. Das App-Rezept kocht die Kartoffeln; die Foto-Variante verwendet laut Originalautor zusätzlich Paprika und weitere Gewürze. Auf dem Poulet ist ein heller Belag unbekannter Zusammensetzung sichtbar. Genaue Rezeptur und Mengen sind nicht belegt. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept, nicht für die Foto-Variante.",
+    "reviewedAt": "2026-12-27",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Chicken_breast_with_paprika_and_other_spices%2C_sauteed_broccoli%2C_and_sauteed%2C_sliced_potato_-_Massachusetts.jpg",
+    "originalPhotoSha256": "1d5b9cf033175844bd51009c172a501f3e1d8bd69732714c5f5fe87f5c43ab8f",
+    "permanentSource": "https://commons.wikimedia.org/w/index.php?title=File:Chicken_breast_with_paprika_and_other_spices,_sauteed_broccoli,_and_sauteed,_sliced_potato_-_Massachusetts.jpg&oldid=1197690642",
+    "originalDimensions": [
+      1914,
+      1914
+    ],
+    "originalPhotoSha1": "850b670aba78082a4e99167ca88d8c11b69ae0fc",
+    "localPhotoSha256": "3b250eac3c01f651db3bb01ff6bcd2533ea7b260050e356a13b04ac516a31a68",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": false,
+    "shareAlike": false,
+    "visualReview": "Eigene datierte Aufnahme von Daderot, aufgenommen und hochgeladen am 01.04.2026. Kamera-EXIF vorhanden. Originaldatei mit Commons-SHA-1 abgeglichen. Poulet, Brokkoli und Kartoffelstreifen visuell bestätigt. Zusätzliche Paprika-/Gewürzwürzung laut Autor und heller Belag unbekannter Zusammensetzung sichtbar. Kein KI-Bild. Kein Zutatenbeschnitt. Lokale WebP-Fassung visuell geprüft."
+  }
+}

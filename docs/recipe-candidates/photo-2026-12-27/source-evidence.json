@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Chicken_breast_with_paprika_and_other_spices,_sauteed_broccoli,_and_sauteed,_sliced_potato_-_Massachusetts.jpg",
+    "file": "photo-original.html.gz",
+    "sha256": "f53caff4c4356127061dffa4f23f872651372ed024b6da9beaad92127ed5c6a2",
+    "uncompressedHtmlSha256": "3e7f8fd69da46292ef1986819d5535591e1e8abf780176f750c442e9fbf38d6f"
+  },
+  {
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.de",
+    "file": "photo-license.html.gz",
+    "sha256": "f0b0192dd61d2f182c645829131d19c82cdd38a3c4125e3e805edee7561f6b4c",
+    "uncompressedHtmlSha256": "e0cddcf2de691a850a4c667166a0ecf2a94763384e758a999c017b90bebd75c0"
+  }
+]
