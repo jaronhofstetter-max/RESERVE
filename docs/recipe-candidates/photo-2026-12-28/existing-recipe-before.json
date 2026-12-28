@@ -1,0 +1,80 @@
+{
+  "id": "weisse-bohnen-tomaten-pfanne",
+  "name": "Weiße-Bohnen-Tomaten-Pfanne",
+  "type": "Hauptmahlzeit",
+  "diet": "Vegan",
+  "dish": "🥘",
+  "cuisine": "Mediterran",
+  "mealTimes": [
+    "Mittagessen",
+    "Abendessen"
+  ],
+  "prepMinutes": 8,
+  "cookMinutes": 15,
+  "difficulty": "Sehr einfach",
+  "allergens": [],
+  "tags": [
+    "vegan",
+    "Bohnen",
+    "Tomaten",
+    "ballaststoffreich"
+  ],
+  "ingredients": [
+    {
+      "name": "Weiße Bohnen",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "Tomaten",
+      "amount": 220,
+      "unit": "g"
+    },
+    {
+      "name": "Spinat",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Zwiebel",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 8,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    "Zwiebel klein schneiden und Bohnen abspülen.",
+    "Olivenöl erhitzen, Zwiebel weich dünsten und Tomaten sowie Bohnen zugeben.",
+    "Alles gründlich erhitzen, Spinat unterheben und vollständig zusammenfallen lassen.",
+    "Pfanne abschmecken und servieren."
+  ],
+  "nutrition": {
+    "kcal": 430,
+    "protein": 23,
+    "carbs": 62,
+    "fat": 11,
+    "fiber": 19
+  },
+  "status": "approved",
+  "description": "Weiße-Bohnen-Tomaten-Pfanne ist ein unkompliziertes Hauptgericht mit Weiße Bohnen, Tomaten, Spinat. Die Mengen sind für eine Portion ausgelegt; entscheidend sind die beschriebenen Gar- und Konsistenzmerkmale statt nur die Uhrzeit.",
+  "equipment": [
+    "Bratpfanne",
+    "Schneidebrett",
+    "Küchenmesser",
+    "Schüssel oder Rührgefäss"
+  ],
+  "prepNotes": [
+    "Frisches Gemüse oder Obst vor dem Schneiden waschen und beschädigte Stellen entfernen.",
+    "Bei vorgegarten Hülsenfrüchten Flüssigkeit abgiessen und kurz abspülen; bei trockener Ware die Packungsangaben zur Garzeit beachten."
+  ],
+  "doneness": "Die festen Zutaten sind weich und die Flüssigkeit hat eine gleichmässige, zum Gericht passende Konsistenz.",
+  "substitutions": [
+    "Einzelne Zutaten nur durch funktional ähnliche Alternativen ersetzen und dabei Garzeit, Flüssigkeitsmenge sowie Allergene entsprechend anpassen."
+  ],
+  "leftovers": "Reste rasch abkühlen lassen, abgedeckt im Kühlschrank lagern und innerhalb von 1–2 Tagen vollständig durcherhitzt beziehungsweise passend zum Gericht gekühlt verbrauchen.",
+  "safety": "Für empfindliche Personen Eier vollständig stocken lassen und rohe Eimasse nicht mit verzehrfertigen Lebensmitteln in Kontakt bringen."
+}
