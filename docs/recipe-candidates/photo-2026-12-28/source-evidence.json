@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Tav%C3%AB_me_fasule_pllaqi.jpg",
+    "file": "photo-original.html.gz",
+    "sha256": "a9d596abce8750ab67dd320e160973b16289f1d6fc72b7cb900bcf0ff3361bdb",
+    "uncompressedHtmlSha256": "d7bc6ad0625f3a833385d8c52f08ca37acdeb1c43c61750ddd97c01768660949"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "file": "photo-license.html.gz",
+    "sha256": "0c20eb622e1f654c86d5c16b7ecf746d9f8562b4eee567eb86c2e655eaeb98d8",
+    "uncompressedHtmlSha256": "a59fc6c69470962d8e01587ff6792dfbcf4932e3d30d3819af677c3162e52fa0"
+  }
+]

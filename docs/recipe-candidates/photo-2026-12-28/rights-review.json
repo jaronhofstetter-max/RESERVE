@@ -1,0 +1,38 @@
+{
+  "reviewedAt": "2026-12-28",
+  "baseCommit": "f75523bb9956664ff0f1b7b21e10eb835d55c836",
+  "text": {
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/f75523bb9956664ff0f1b7b21e10eb835d55c836/data/quality-batch-06.json",
+    "action": "Kein externer Rezepttext importiert. Bestehendes Rezept für eine Person, Zutaten, Schritte, Allergene und vorhandene Nährwertschätzungen unverändert."
+  },
+  "photo": {
+    "recipeId": "weisse-bohnen-tomaten-pfanne",
+    "path": "assets/recipe-photos/weisse-bohnen-tomaten-pfanne.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tav%C3%AB_me_fasule_pllaqi.jpg",
+    "author": "© Mirela Andoni (MirelaAndoni)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Tavë me fasule pllaqi",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional von 2922 × 3827 auf 534 × 700 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Kein Beschnitt oder Austausch von Zutaten. Bearbeitete Bilddatei unter CC BY-SA 4.0.",
+    "review": "Serviervorschlag: gebackene weisse Bohnen mit Tomaten und Zwiebeln, abweichend von der Zubereitung in der Pfanne. Der Spinat des RESERVE-Rezepts ist nicht erkennbar; die sichtbaren kleinen Blätter sind Kräutergarnitur. Zusätzlicher Lorbeer, Kräuter und das Gebäck im Hintergrund gehören nicht zum App-Rezept. Genaue Rezeptur und Mengen sind unbekannt. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept, nicht für die Foto-Variante.",
+    "reviewedAt": "2026-12-28",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tav%C3%AB_me_fasule_pllaqi.jpg",
+    "originalPhotoSha256": "4ed3f5f4b3e6ed01042819cd9770682a2a74b8cbfcd980ac28a22c1a79039781",
+    "permanentSource": "https://commons.wikimedia.org/w/index.php?title=File:Tavë_me_fasule_pllaqi.jpg&oldid=1140197390",
+    "originalDimensions": [
+      2922,
+      3827
+    ],
+    "originalPhotoSha1": "d43143a4fe57d241ceafe87490b7326e2f986ff4",
+    "localPhotoSha256": "5d2732593069187e53331020892e7f3303899cfcc062e990e9d91ba36827e0a7",
+    "commercialUse": true,
+    "adaptationAllowed": true,
+    "attributionRequired": true,
+    "shareAlike": true,
+    "copyrightNotice": "© Mirela Andoni",
+    "visualReview": "Eigene Aufnahme vom 08.02.2021, hochgeladen von MirelaAndoni am 29.03.2024. iPhone XS Max EXIF und Rechtevermerk. Original-SHA-1 mit Commons abgeglichen. Weisse Bohnen, Tomaten, Zwiebelstücke, Lorbeer und Kräuter visuell bestätigt; kein erkennbarer Spinat. Gebäck im Hintergrund. Kein KI-Bild. Kein Zutatenbeschnitt; lokale Fassung visuell geprüft."
+  }
+}
