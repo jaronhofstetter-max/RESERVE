@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://de.wikibooks.org/w/index.php?title=Kochbuch/_Gnocchi_in_Tomaten-Sugo&oldid=900410",
+    "file": "recipe-original.html.gz",
+    "sha256": "4646f1b0fed3197b093cdaafa743d017e42bdbc49cf51c9bee65a277d7458c2e",
+    "uncompressedHtmlSha256": "91ad9ba3b6f8bffa10330e3307353248773f4d17c51bebcc1aa057006be59dc6"
+  },
+  {
+    "url": "https://de.wikibooks.org/w/index.php?action=history&title=Kochbuch/_Gnocchi_in_Tomaten-Sugo",
+    "file": "recipe-history.html.gz",
+    "sha256": "a478ff62f0f8f4035f8e5ca9064d94749dd0b0a4201ad24d66d7285ee829a591",
+    "uncompressedHtmlSha256": "1849978c000ee55e4172946cd257786f23d537c71dc616b41d4655c55adc93a4"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.de",
+    "file": "text-license.html.gz",
+    "sha256": "0c20eb622e1f654c86d5c16b7ecf746d9f8562b4eee567eb86c2e655eaeb98d8",
+    "uncompressedHtmlSha256": "a59fc6c69470962d8e01587ff6792dfbcf4932e3d30d3819af677c3162e52fa0"
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Gnocchi_al_pomodoro_2.jpg",
+    "file": "photo-original.html.gz",
+    "sha256": "33105588cb45775bca3f6622700484e3572615f23149d2089d709642137ba197",
+    "uncompressedHtmlSha256": "bb1ed3929aa12a6e0b8e06b79a7b7fe40181ead7360fb87ff978bfd6b6e624a1"
+  },
+  {
+    "url": "https://www.flickr.com/photos/29768027@N07/4345797409/",
+    "file": "photographer-original.html.gz",
+    "sha256": "34717d3bda89ef617281dded4130c235c36355f1325375c34ea51a6ff3111abe",
+    "uncompressedHtmlSha256": "97e9e4eaaf7225e9cbd1572943db36fe5643194429f6488a44bcbc6a7dd8247d"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by/2.0/deed.de",
+    "file": "photo-license.html.gz",
+    "sha256": "f351a91d4990b9eaf06fbb2404701d045782ee7c6df1a9c978e3b2d0a7e3e527",
+    "uncompressedHtmlSha256": "da7b0317445d1476a5c20118ddfffe31d0ee98cfd7300a03e5fd6eb3520c06f9"
+  }
+]

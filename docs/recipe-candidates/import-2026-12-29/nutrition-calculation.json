@@ -1,0 +1,181 @@
+{
+  "servings": 4,
+  "formula": "Gramm je Gesamtansatz / 4 / 100 × Referenz je 100 g; verfügbare Kohlenhydrate = Gesamtkohlenhydrate minus Ballaststoffe.",
+  "rows": [
+    {
+      "name": "Kartoffeln",
+      "batchAmount": 500,
+      "unit": "g",
+      "batchGrams": 500,
+      "portionGrams": 125.0,
+      "foodKey": "170026",
+      "excluded": false,
+      "contributionPerPortion": {
+        "kcal": 96.25,
+        "protein": 2.5625,
+        "carbs": 19.25,
+        "fat": 0.11249999999999999,
+        "fiber": 2.625
+      }
+    },
+    {
+      "name": "Weizenmehl",
+      "batchAmount": 160,
+      "unit": "g",
+      "batchGrams": 160,
+      "portionGrams": 40.0,
+      "foodKey": "169761",
+      "excluded": false,
+      "contributionPerPortion": {
+        "kcal": 145.6,
+        "protein": 4.132000000000001,
+        "carbs": 29.444000000000003,
+        "fat": 0.392,
+        "fiber": 1.08
+      }
+    },
+    {
+      "name": "Tomaten",
+      "batchAmount": 750,
+      "unit": "g",
+      "batchGrams": 750,
+      "portionGrams": 187.5,
+      "foodKey": "170457",
+      "excluded": false,
+      "contributionPerPortion": {
+        "kcal": 33.75,
+        "protein": 1.65,
+        "carbs": 5.043750000000001,
+        "fat": 0.375,
+        "fiber": 2.25
+      }
+    },
+    {
+      "name": "Zwiebel",
+      "batchAmount": 100,
+      "unit": "g",
+      "batchGrams": 100,
+      "portionGrams": 25.0,
+      "foodKey": "170000",
+      "excluded": false,
+      "contributionPerPortion": {
+        "kcal": 10.0,
+        "protein": 0.275,
+        "carbs": 1.91,
+        "fat": 0.025,
+        "fiber": 0.425
+      }
+    },
+    {
+      "name": "Knoblauch",
+      "batchAmount": 3,
+      "unit": "g",
+      "batchGrams": 3,
+      "portionGrams": 0.75,
+      "foodKey": "169230",
+      "excluded": false,
+      "contributionPerPortion": {
+        "kcal": 1.1175,
+        "protein": 0.0477,
+        "carbs": 0.2322,
+        "fat": 0.00375,
+        "fiber": 0.01575
+      }
+    },
+    {
+      "name": "Olivenöl",
+      "batchAmount": 60,
+      "unit": "ml",
+      "batchGrams": 54.6,
+      "portionGrams": 13.65,
+      "foodKey": "171413",
+      "excluded": false,
+      "contributionPerPortion": {
+        "kcal": 120.66600000000001,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 13.65,
+        "fiber": 0.0
+      }
+    },
+    {
+      "name": "Oregano, getrocknet",
+      "batchAmount": 1,
+      "unit": "g",
+      "batchGrams": 1,
+      "portionGrams": 0.25,
+      "foodKey": null,
+      "excluded": true,
+      "contributionPerPortion": {
+        "kcal": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 0,
+        "fiber": 0
+      }
+    },
+    {
+      "name": "Salz",
+      "batchAmount": 4,
+      "unit": "g",
+      "batchGrams": 4,
+      "portionGrams": 1.0,
+      "foodKey": "salt",
+      "excluded": false,
+      "contributionPerPortion": {
+        "kcal": 0.0,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 0.0,
+        "fiber": 0.0
+      }
+    },
+    {
+      "name": "Weisser Pfeffer",
+      "batchAmount": 0.2,
+      "unit": "g",
+      "batchGrams": 0.2,
+      "portionGrams": 0.05,
+      "foodKey": null,
+      "excluded": true,
+      "contributionPerPortion": {
+        "kcal": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 0,
+        "fiber": 0
+      }
+    },
+    {
+      "name": "Schwarzer Pfeffer",
+      "batchAmount": 0.2,
+      "unit": "g",
+      "batchGrams": 0.2,
+      "portionGrams": 0.05,
+      "foodKey": null,
+      "excluded": true,
+      "contributionPerPortion": {
+        "kcal": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 0,
+        "fiber": 0
+      }
+    }
+  ],
+  "unroundedPerPortion": {
+    "kcal": 407.3835,
+    "protein": 8.667200000000001,
+    "carbs": 55.87995,
+    "fat": 14.558250000000001,
+    "fiber": 6.39575
+  },
+  "roundedPerPortion": {
+    "kcal": 407.38,
+    "protein": 8.67,
+    "carbs": 55.88,
+    "fat": 14.56,
+    "fiber": 6.4
+  },
+  "exclusions": "1 g Oregano und je 0.2 g weisser/schwarzer Pfeffer pro Gesamtansatz mangels gesicherter Referenz nicht berechnet; kleine zusätzliche Makronährstoffbeiträge fehlen. Kein Nährwert-Nullwert behauptet. Salz im Kochwasser wegen unbekannter Aufnahme nicht berechnet."
+}
