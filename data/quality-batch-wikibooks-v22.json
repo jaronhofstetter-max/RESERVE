@@ -1,0 +1,207 @@
+[
+  {
+    "id": "wikibooks-gnocchi-tomaten-sugo",
+    "name": "Gnocchi in Tomaten-Sugo",
+    "type": "Hauptmahlzeit",
+    "diet": "Vegan",
+    "dish": "🍅",
+    "cuisine": "Italienisch",
+    "mealTimes": [
+      "Mittagessen",
+      "Abendessen"
+    ],
+    "prepMinutes": 25,
+    "cookMinutes": 30,
+    "difficulty": "Mittel",
+    "allergens": [
+      "Gluten"
+    ],
+    "tags": [
+      "Wikibooks",
+      "Gnocchi",
+      "Kartoffeln",
+      "Tomaten",
+      "Selbstgemacht"
+    ],
+    "ingredients": [
+      {
+        "name": "Kartoffeln",
+        "amount": 125,
+        "unit": "g"
+      },
+      {
+        "name": "Weizenmehl",
+        "amount": 40,
+        "unit": "g"
+      },
+      {
+        "name": "Tomaten",
+        "amount": 187.5,
+        "unit": "g"
+      },
+      {
+        "name": "Zwiebel",
+        "amount": 25,
+        "unit": "g"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": 0.75,
+        "unit": "g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "name": "Oregano, getrocknet",
+        "amount": 0.25,
+        "unit": "g"
+      },
+      {
+        "name": "Salz",
+        "amount": 1,
+        "unit": "g"
+      },
+      {
+        "name": "Weisser Pfeffer",
+        "amount": 0.05,
+        "unit": "g"
+      },
+      {
+        "name": "Schwarzer Pfeffer",
+        "amount": 0.05,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kartoffeln waschen und ungeschält in Wasser etwa 20 Minuten kochen, bis sie sich leicht einstechen lassen. Währenddessen die Tomaten kurz mit kochendem Wasser überbrühen, vorsichtig häuten und würfeln. Zwiebel und Knoblauch schälen und fein hacken.",
+      "Olivenöl in einer Pfanne erhitzen. Zwiebel und Knoblauch bei mittlerer Hitze glasig dünsten, ohne sie dunkel werden zu lassen. Tomaten zugeben und etwa 15 Minuten sanft köcheln lassen.",
+      "Kartoffeln abgiessen, kurz kalt abschrecken und noch warm vorsichtig schälen. Durch eine Kartoffelpresse drücken und etwas abkühlen sowie ausdampfen lassen.",
+      "Vom Mehl die kleine Arbeitsflächenmenge zurückbehalten: für vier Personen 150 g in den Teig, bis 10 g für die Fläche. Teigmehl nach und nach mit Kartoffeln, einem Teil des Salzes und weissem Pfeffer zu einem formbaren Teig verkneten. Nicht länger als nötig kneten.",
+      "Auf leicht bemehlter Fläche aus dem Teig Rollen formen. Stücke von 1–2 cm abschneiden und mit einer Gabel leicht eindrücken.",
+      "In einem zweiten Topf Salzwasser zum Sieden bringen. Gnocchi portionsweise hineingeben, sanft sieden lassen und nach etwa 3–5 Minuten, wenn sie oben schwimmen und innen gar sind, mit einer Schaumkelle herausheben und abtropfen lassen. Zuerst ein Stück zur Garprobe durchschneiden; rohe oder mehlige Mitte weitergaren.",
+      "Getrockneten Oregano in die Tomatensauce rühren. Mit dem restlichen Salz und schwarzem Pfeffer abschmecken. Gnocchi mit der Sauce servieren."
+    ],
+    "status": "approved",
+    "description": "Selbstgemachte Kartoffelgnocchi ohne Ei mit Tomaten, Zwiebel, Knoblauch und Oregano. Mengen und geschätzte Nährwerte pro Person; Foto als Serviervorschlag.",
+    "equipment": [
+      "Kochtopf für Kartoffeln",
+      "Kochtopf für Gnocchi",
+      "Pfanne",
+      "Kartoffelpresse",
+      "Schneidebrett",
+      "Küchenmesser",
+      "Schaumkelle",
+      "Gabel",
+      "Küchenwaage und Messlöffel"
+    ],
+    "prepNotes": [
+      "Original für vier Personen: 500 g mehligkochende Kartoffeln, 150 g Mehl, 750 g Tomaten, eine mittlere Zwiebel, eine Knoblauchzehe, 4 EL Olivenöl, ein halber Bund frischer Oregano oder 1 TL getrockneter Oregano sowie Salz und Pfeffer. Die App zeigt ein Viertel; für den Originalansatz auf vier Personen stellen.",
+      "Arbeitsannahmen für vier Personen: Zwiebel 100 g essbar, Knoblauch 3 g, 1 EL Öl = 15 ml (insgesamt 60 ml; bei 0.91 g/ml ≈ 54.6 g), 1 TL getrockneter Oregano ≈ 1 g. Getrockneter Oregano ist die ausdrücklich genannte Originalalternative. Diese Umrechnungen sind keine exakten Grammangaben der Quelle.",
+      "Mehl: 150 g für den Teig plus angenommene 10 g zum Bemehlen der Arbeitsfläche; die App berücksichtigt insgesamt 160 g pro Viereransatz. Die Zusatzmenge fehlt im Original. Nur so viel wie nötig verwenden. Salz bis 4 g pro Ansatz (etwa 2 g Teig, 2 g Sauce), weisser Pfeffer 0.2 g und schwarzer Pfeffer 0.2 g sind frei dokumentierte Arbeitsmengen; zusätzliches Kochwassersalz ohne festgelegte Menge.",
+      "Kartoffeln und Tomaten vor dem Schälen abwiegen; Schäl-, Koch- und Abtropfverluste werden in der Nährwertschätzung nicht modelliert. Mehl und Öl werden vollständig als verzehrt angesetzt. Oregano und Pfeffer sind in den Nährwerten nicht eingerechnet; ihre kleinen Beiträge fehlen. Nährwerte sind Schätzungen pro Person.",
+      "Die Quelle nennt ungefähr 45 Minuten. Für Handarbeit sind 25 Minuten Vorbereitung und etwa 30 Minuten Kochzeit geplant; Sauce parallel zu den Kartoffeln zubereiten. Kartoffelgrösse und Arbeitstempo verändern die Dauer.",
+      "Foto als Serviervorschlag: Gnocchi in Tomatensauce, genaue Rezeptur unbekannt. Aus dem Foto lassen sich weder vegane Zubereitung noch das Fehlen von Ei oder Milch ableiten. Keine zusätzlichen Beilagen eingerechnet."
+    ],
+    "doneness": "Kartoffeln sind weich. Die Gnocchi steigen an die Oberfläche und sind bei der Schnittprobe durchgegart, ohne rohe oder mehlige Mitte. Die Sauce ist leicht eingedickt.",
+    "substitutions": [
+      "Originalalternative: statt 1 g getrocknetem Oregano pro Viereransatz einen halben Bund frischen Oregano hacken und zum Schluss zugeben. Grammmenge und Nährwerte ändern sich; keine exakte Bundmasse behauptet."
+    ],
+    "leftovers": "Reste zügig abkühlen, abgedeckt im Kühlschrank aufbewahren und innerhalb von zwei Tagen verbrauchen. Beim Aufwärmen vollständig durcherhitzen.",
+    "safety": "Vorsicht mit kochendem Wasser und heissen Kartoffeln. Rohen Mehlteig nicht probieren; Gnocchi vollständig durchgaren. Weizen enthält Gluten; Etiketten und Spurenhinweise prüfen.",
+    "recipeCredit": {
+      "author": "Jmoellenhoff und Wikibooks-Mitwirkende (deutsche Fassung)",
+      "provider": "Wikibooks",
+      "source": "https://de.wikibooks.org/w/index.php?title=Kochbuch/_Gnocchi_in_Tomaten-Sugo&oldid=900410",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalServings": 4,
+      "adaptation": "Auf eine Person umgerechnet; Anleitung neu formuliert und Garprobe ergänzt. Getrocknete Originalalternative gewählt; Arbeitsmengen, zusätzliches Mehl für die Fläche und Zeitannahmen dokumentiert. Nährwerte separat geschätzt. Bearbeiteter Rezepttext unter CC BY-SA 4.0. Versionsgeschichte: https://de.wikibooks.org/w/index.php?action=history&title=Kochbuch/_Gnocchi_in_Tomaten-Sugo"
+    },
+    "nutritionEstimate": {
+      "method": "Zutatenbasierte USDA-Referenzrechnung; Schätzung, keine Messung.",
+      "basis": "Eine von vier Portionen. Verfügbare Kohlenhydrate ohne Ballaststoffe; Öl 0.91 g/ml. Schäl- und Kochverluste nicht modelliert. Oregano und Pfeffer nicht berechnet; kleine Beiträge fehlen. Kochwassersalz und Beilagen nicht berechnet.",
+      "sources": "docs/recipe-candidates/import-2026-12-29/nutrition-values.json",
+      "ingredients": [
+        {
+          "name": "Kartoffeln",
+          "grams": 125,
+          "foodKey": "170026",
+          "excluded": false
+        },
+        {
+          "name": "Weizenmehl",
+          "grams": 40,
+          "foodKey": "169761",
+          "excluded": false
+        },
+        {
+          "name": "Tomaten",
+          "grams": 187.5,
+          "foodKey": "170457",
+          "excluded": false
+        },
+        {
+          "name": "Zwiebel",
+          "grams": 25,
+          "foodKey": "170000",
+          "excluded": false
+        },
+        {
+          "name": "Knoblauch",
+          "grams": 0.75,
+          "foodKey": "169230",
+          "excluded": false
+        },
+        {
+          "name": "Olivenöl",
+          "grams": 13.65,
+          "foodKey": "171413",
+          "excluded": false
+        },
+        {
+          "name": "Oregano, getrocknet",
+          "grams": 0.25,
+          "foodKey": null,
+          "excluded": true
+        },
+        {
+          "name": "Salz",
+          "grams": 1,
+          "foodKey": "salt",
+          "excluded": false
+        },
+        {
+          "name": "Weisser Pfeffer",
+          "grams": 0.05,
+          "foodKey": null,
+          "excluded": true
+        },
+        {
+          "name": "Schwarzer Pfeffer",
+          "grams": 0.05,
+          "foodKey": null,
+          "excluded": true
+        }
+      ]
+    },
+    "nutrition": {
+      "kcal": 407.38,
+      "protein": 8.67,
+      "carbs": 55.88,
+      "fat": 14.56,
+      "fiber": 6.4
+    },
+    "image": "assets/recipe-photos/wikibooks-gnocchi-tomaten-sugo.webp",
+    "resilience": {
+      "power": "normal",
+      "refrigeration": "required",
+      "shelfStableShare": 0.3,
+      "waterMl": 500,
+      "noCook": false,
+      "onePot": false
+    }
+  }
+]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-28",
+  "reviewedAt": "2026-12-29",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1536,6 +1536,23 @@
       "reviewedAt": "2026-12-28",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tav%C3%AB_me_fasule_pllaqi.jpg",
       "originalPhotoSha256": "4ed3f5f4b3e6ed01042819cd9770682a2a74b8cbfcd980ac28a22c1a79039781"
+    },
+    {
+      "recipeId": "wikibooks-gnocchi-tomaten-sugo",
+      "path": "assets/recipe-photos/wikibooks-gnocchi-tomaten-sugo.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gnocchi_al_pomodoro_2.jpg",
+      "author": "Corrado Forino (auf Commons: 10Rosso)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Gnocchi al pomodoro 2",
+      "provider": "Wikimedia Commons / Flickr",
+      "adaptation": "Proportional von 2272 × 1704 auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Bildinhalt unverändert. Bearbeitete Bilddatei unter CC BY 2.0.",
+      "review": "Serviervorschlag: Gnocchi in Tomatensauce. Die genaue Rezeptur und insbesondere Zutaten der Gnocchi sind nicht belegt; Ei, Milch und weitere Allergene sind nicht aus dem Foto auszuschliessen. Keine verifizierte vegane Foto-Variante. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept.",
+      "reviewedAt": "2026-12-29",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Gnocchi_al_pomodoro_2.jpg",
+      "originalPhotoSha256": "18021f55a6ef5a4eeac14073e8831e51219097fdfcec119b1506a6cf28b276c1"
     }
   ]
 }

@@ -1,0 +1,94 @@
+{
+  "170026": {
+    "description": "Potato, raw; standard reference flesh and skin as approximation for peeled potato",
+    "per100g": {
+      "kcal": 77,
+      "protein": 2.05,
+      "carbs": 17.5,
+      "fat": 0.09,
+      "fiber": 2.1
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
+    "carbohydrateBasis": "USDA total carbohydrate including fibre",
+    "reusedFrom": "docs/recipe-candidates/import-2026-12-20/nutrition-values.json"
+  },
+  "169761": {
+    "fdcId": 169761,
+    "description": "Wheat flour, white, all-purpose, unenriched",
+    "per100g": {
+      "kcal": 364,
+      "protein": 10.33,
+      "carbs": 76.31,
+      "fat": 0.98,
+      "fiber": 2.7
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+    "carbohydrateBasis": "total-including-fiber",
+    "retrievedAt": "2026-10-12",
+    "reusedFrom": "docs/recipe-candidates/import-2026-12-11/nutrition-values.json"
+  },
+  "170457": {
+    "description": "Tomatoes, red, ripe, raw, year round average",
+    "per100g": {
+      "carbs": 3.89,
+      "kcal": 18.0,
+      "fat": 0.2,
+      "fiber": 1.2,
+      "protein": 0.88
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+    "carbohydrateBasis": "total-including-fiber",
+    "reuseNote": "USDA SR Legacy, bereits im Repository gesicherte Referenzwerte; keine neue Messung.",
+    "reusedFrom": "docs/recipe-candidates/import-2026-12-07/nutrition-values.json"
+  },
+  "170000": {
+    "description": "Onions, raw",
+    "per100g": {
+      "fat": 0.1,
+      "carbs": 9.34,
+      "kcal": 40.0,
+      "protein": 1.1,
+      "fiber": 1.7
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+    "reusedFrom": "docs/recipe-candidates/import-2026-10-25/nutrition-values.json"
+  },
+  "169230": {
+    "description": "Garlic, raw",
+    "per100g": {
+      "kcal": 149,
+      "protein": 6.36,
+      "carbs": 33.06,
+      "fat": 0.5,
+      "fiber": 2.1
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+    "carbohydrateBasis": "total-including-fiber",
+    "reusedFrom": "docs/recipe-candidates/import-2026-11-19/nutrition-values.json"
+  },
+  "171413": {
+    "description": "Oil, olive, salad or cooking",
+    "per100g": {
+      "fat": 100,
+      "carbs": 0.0,
+      "kcal": 884,
+      "protein": 0.0,
+      "fiber": 0.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+    "reusedFrom": "docs/recipe-candidates/import-2026-10-20/nutrition-values.json"
+  },
+  "salt": {
+    "description": "Table salt; 0.5 g planning allowance, adjust or omit for salty broth",
+    "per100g": {
+      "kcal": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "fiber": 0
+    },
+    "source": "Speisesalz: keine Makronährstoffe",
+    "carbohydrateBasis": "USDA total carbohydrate including fibre",
+    "reusedFrom": "docs/recipe-candidates/import-2026-12-20/nutrition-values.json"
+  }
+}
