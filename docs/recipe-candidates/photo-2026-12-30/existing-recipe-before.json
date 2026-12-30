@@ -1,0 +1,76 @@
+{
+  "id": "linsen-reis-pfanne",
+  "name": "Linsen-Reis-Pfanne",
+  "type": "Hauptmahlzeit",
+  "diet": "Vegan",
+  "dish": "🥘",
+  "cuisine": "International",
+  "mealTimes": [
+    "Mittagessen",
+    "Abendessen"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "difficulty": "Einfach",
+  "allergens": [],
+  "tags": [
+    "vegan",
+    "Linsen",
+    "Reis",
+    "ballaststoffreich"
+  ],
+  "ingredients": [
+    {
+      "name": "Linsen",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Reis",
+      "amount": 65,
+      "unit": "g"
+    },
+    {
+      "name": "Karotten",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "name": "Zwiebel",
+      "amount": 50,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    "Linsen und Reis getrennt nach Packungsangabe garen.",
+    "Karotten und Zwiebel klein schneiden.",
+    "Gemüse in einer Pfanne mit etwas Wasser weich dünsten.",
+    "Linsen und Reis untermischen, kräftig abschmecken und servieren."
+  ],
+  "nutrition": {
+    "kcal": 560,
+    "protein": 25,
+    "carbs": 99,
+    "fat": 5,
+    "fiber": 19
+  },
+  "status": "approved",
+  "description": "Linsen-Reis-Pfanne ist ein unkompliziertes Hauptgericht mit Linsen, Reis, Karotten. Die Mengen sind für eine Portion ausgelegt; entscheidend sind die beschriebenen Gar- und Konsistenzmerkmale statt nur die Uhrzeit.",
+  "equipment": [
+    "Kochtopf",
+    "Bratpfanne",
+    "Schneidebrett",
+    "Küchenmesser",
+    "Schüssel oder Rührgefäss"
+  ],
+  "prepNotes": [
+    "Frisches Gemüse oder Obst vor dem Schneiden waschen und beschädigte Stellen entfernen.",
+    "Bei vorgegarten Hülsenfrüchten Flüssigkeit abgiessen und kurz abspülen; bei trockener Ware die Packungsangaben zur Garzeit beachten."
+  ],
+  "doneness": "Der Reis ist weich, aber nicht breiig; die Körner sind gar und es steht keine freie Kochflüssigkeit mehr im Topf.",
+  "substitutions": [
+    "Reis kann durch eine ähnlich portionierte Getreidebeilage ersetzt werden; Garzeit und Flüssigkeitsmenge entsprechend anpassen."
+  ],
+  "leftovers": "Reste rasch abkühlen lassen, abgedeckt im Kühlschrank lagern und innerhalb von 1–2 Tagen vollständig durcherhitzt beziehungsweise passend zum Gericht gekühlt verbrauchen.",
+  "safety": "Für empfindliche Personen Eier vollständig stocken lassen und rohe Eimasse nicht mit verzehrfertigen Lebensmitteln in Kontakt bringen."
+}

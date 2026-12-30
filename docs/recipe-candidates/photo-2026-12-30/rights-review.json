@@ -1,0 +1,41 @@
+{
+  "reviewedAt": "2026-12-30",
+  "recipe": {
+    "id": "linsen-reis-pfanne",
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/93e3174e9a665258097aae425bee52e63ee0adc7/data/quality-batch-02.json",
+    "externalTextImported": false,
+    "licenseConclusion": "Bereits vorhandener RESERVE-Rezepttext; keine externe Textübernahme und keine neue Textlizenz aus der Fotolizenz abgeleitet.",
+    "originalPortionBasis": 1,
+    "ingredientsStepsAllergensNutritionUnchanged": true
+  },
+  "photo": {
+    "recipeId": "linsen-reis-pfanne",
+    "path": "assets/recipe-photos/linsen-reis-pfanne.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ailin13VeganRiceAndLentil.JPG",
+    "author": "AilinParsa",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Ailin13VeganRiceAndLentil",
+    "provider": "Wikimedia Commons",
+    "adaptation": "Proportional von 4000 × 3000 auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Kein Beschnitt oder Austausch von Zutaten. Die Bilddatei bleibt unter CC0 1.0 frei nutzbar.",
+    "review": "Serviervorschlag: Reis mit Linsen, zusätzlich mit frischen Tomaten, Petersilie und gefüllten Paprikastücken angerichtet. Diese Beilagen gehören nicht zum RESERVE-Rezept; dessen Karotten sind nicht erkennbar. Füllung der Paprika, Würzung, Garfette und genaue Mengen sind unbekannt. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept, nicht für die Foto-Variante.",
+    "reviewedAt": "2026-12-30",
+    "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Ailin13VeganRiceAndLentil.JPG",
+    "originalPhotoSha256": "8aacd5f4d1a8c0d2edfaa558d1b647aa30db0bb350a0992aefa69c87f7c07438",
+    "commercialUse": true,
+    "adaptationPermitted": true,
+    "attributionRequired": false,
+    "shareAlikeRequired": false,
+    "voluntaryCredit": true,
+    "sourceDeclaration": "Own work; AilinParsa",
+    "originalSha1": "74e1f110e24574263f6fdf88f0edfbfb2f8c806e",
+    "originalBytes": 2803501,
+    "localBytes": 52018,
+    "visualReview": true,
+    "aiGenerated": false,
+    "camera": "Canon PowerShot A3100 IS",
+    "exifDate": "2012-06-22 16:54:00"
+  }
+}
