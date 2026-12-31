@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-30",
+  "reviewedAt": "2026-12-31",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1570,6 +1570,24 @@
       "reviewedAt": "2026-12-30",
       "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Ailin13VeganRiceAndLentil.JPG",
       "originalPhotoSha256": "8aacd5f4d1a8c0d2edfaa558d1b647aa30db0bb350a0992aefa69c87f7c07438"
+    },
+    {
+      "recipeId": "gemuese-couscous",
+      "path": "assets/recipe-photos/gemuese-couscous.webp",
+      "source": "https://www.pexels.com/photo/cooked-dish-1618929/",
+      "author": "Zak Chapman",
+      "authorWebsite": "https://trtdigital.ma/",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Cooked Dish",
+      "provider": "Pexels",
+      "adaptation": "Proportional von 5616 × 3744 auf 700 × 467 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Kein Beschnitt oder Austausch von Zutaten. Fotografenwebsite: https://trtdigital.ma/.",
+      "review": "Serviervorschlag: Couscous mit Karotten, Zwiebeln und weiteren grossen Gemüsestücken, breiten Bohnen und Kräutergarnitur. Die zusätzlichen Gemüse und Bohnen gehören nicht zum RESERVE-Rezept; Paprika ist nicht eindeutig erkennbar. Genaue Gemüsearten, Würzung, Garfette und Mengen sind nicht vollständig belegt. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept, nicht für die Foto-Variante.",
+      "reviewedAt": "2026-12-31",
+      "originalPhotoUrl": "https://images.pexels.com/photos/1618929/pexels-photo-1618929.jpeg",
+      "originalPhotoSha256": "45e3e0894c4fd0b56ac59af44663c11a90df84726706aad5482412b9dbf412e9"
     }
   ]
 }

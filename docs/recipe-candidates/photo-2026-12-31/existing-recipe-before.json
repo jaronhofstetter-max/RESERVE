@@ -1,0 +1,79 @@
+{
+  "id": "gemuese-couscous",
+  "name": "Gemüse-Couscous",
+  "type": "Hauptmahlzeit",
+  "diet": "Vegan",
+  "dish": "🥣",
+  "cuisine": "Nordafrikanisch",
+  "mealTimes": [
+    "Mittagessen",
+    "Abendessen"
+  ],
+  "prepMinutes": 10,
+  "cookMinutes": 15,
+  "difficulty": "Einfach",
+  "allergens": [
+    "Gluten"
+  ],
+  "tags": [
+    "vegan",
+    "Couscous",
+    "Gemüse",
+    "schnell"
+  ],
+  "ingredients": [
+    {
+      "name": "Couscous",
+      "amount": 90,
+      "unit": "g"
+    },
+    {
+      "name": "Paprika",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "Karotten",
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "name": "Zwiebel",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "Olivenöl",
+      "amount": 10,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    "Couscous nach Packungsangabe mit heißem Wasser quellen lassen.",
+    "Paprika, Karotten und Zwiebel klein schneiden.",
+    "Olivenöl erhitzen und das Gemüse bissfest braten.",
+    "Couscous unterheben, abschmecken und servieren."
+  ],
+  "nutrition": {
+    "kcal": 520,
+    "protein": 15,
+    "carbs": 88,
+    "fat": 13,
+    "fiber": 12
+  },
+  "status": "approved",
+  "description": "Gemüse-Couscous ist ein unkompliziertes Hauptgericht mit Couscous, Paprika, Karotten. Die Mengen sind für eine Portion ausgelegt; entscheidend sind die beschriebenen Gar- und Konsistenzmerkmale statt nur die Uhrzeit.",
+  "equipment": [
+    "Schneidebrett",
+    "Küchenmesser"
+  ],
+  "prepNotes": [
+    "Frisches Gemüse oder Obst vor dem Schneiden waschen und beschädigte Stellen entfernen."
+  ],
+  "doneness": "Das Gericht ist gleichmässig heiss; die Hauptzutaten haben die im letzten Kochschritt beschriebene Konsistenz erreicht.",
+  "substitutions": [
+    "Einzelne Zutaten nur durch funktional ähnliche Alternativen ersetzen und dabei Garzeit, Flüssigkeitsmenge sowie Allergene entsprechend anpassen."
+  ],
+  "leftovers": "Reste rasch abkühlen lassen, abgedeckt im Kühlschrank lagern und innerhalb von 1–2 Tagen vollständig durcherhitzt beziehungsweise passend zum Gericht gekühlt verbrauchen.",
+  "safety": "Verderbliche Zutaten bis zur Verwendung gekühlt halten und zubereitete Speisen nicht unnötig lange bei Raumtemperatur stehen lassen."
+}

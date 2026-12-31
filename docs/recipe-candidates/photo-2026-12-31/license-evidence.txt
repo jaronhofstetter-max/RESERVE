@@ -1,0 +1,8 @@
+Geprüft am 31.12.2026.
+Primärquelle: https://www.pexels.com/license/
+
+Kurze unveränderte Belege:
+"Attribution is not required."
+"You can modify the photos and videos from Pexels."
+
+Die Seite führt App-/Webseiten- und kommerzielle Produktverwendung als Nutzungsfälle auf. Die Bedingungen und Einschränkungen sind separat in rights-review.json und README.md dokumentiert. Kein CC- oder Share-Alike-Status behauptet. Der Beleg bezieht sich auf die Plattformlizenz; die Einzelbildseite verlinkt auf diese Lizenz und wird separat geprüft.

@@ -1,0 +1,53 @@
+{
+  "reviewedAt": "2026-12-31",
+  "recipe": {
+    "id": "gemuese-couscous",
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/49f92cac72c430cb41e4a38beb69a22306c34c29/data/quality-batch-03.json",
+    "externalTextImported": false,
+    "licenseConclusion": "Vorhandener RESERVE-Rezepttext; keine neue Textlizenz behauptet, insbesondere keine Textlizenz aus der Fotolizenz abgeleitet.",
+    "portionBasis": 1,
+    "ingredientsStepsAllergensNutritionUnchanged": true
+  },
+  "photo": {
+    "recipeId": "gemuese-couscous",
+    "path": "assets/recipe-photos/gemuese-couscous.webp",
+    "source": "https://www.pexels.com/photo/cooked-dish-1618929/",
+    "author": "Zak Chapman",
+    "authorWebsite": "https://trtdigital.ma/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Cooked Dish",
+    "provider": "Pexels",
+    "adaptation": "Proportional von 5616 × 3744 auf 700 × 467 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Kein Beschnitt oder Austausch von Zutaten. Fotografenwebsite: https://trtdigital.ma/.",
+    "review": "Serviervorschlag: Couscous mit Karotten, Zwiebeln und weiteren grossen Gemüsestücken, breiten Bohnen und Kräutergarnitur. Die zusätzlichen Gemüse und Bohnen gehören nicht zum RESERVE-Rezept; Paprika ist nicht eindeutig erkennbar. Genaue Gemüsearten, Würzung, Garfette und Mengen sind nicht vollständig belegt. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept, nicht für die Foto-Variante.",
+    "reviewedAt": "2026-12-31",
+    "originalPhotoUrl": "https://images.pexels.com/photos/1618929/pexels-photo-1618929.jpeg",
+    "originalPhotoSha256": "45e3e0894c4fd0b56ac59af44663c11a90df84726706aad5482412b9dbf412e9",
+    "commercialAppUse": true,
+    "adaptationPermitted": true,
+    "attributionRequired": false,
+    "shareAlikeRequired": false,
+    "voluntaryCredit": true,
+    "restrictions": [
+      "Kein unveränderter Einzelverkauf als Bildprodukt.",
+      "Kein Weitervertrieb auf Stockfoto- oder Wallpaper-Plattformen.",
+      "Keine irreführende Empfehlung durch abgebildete Personen oder Marken.",
+      "Keine Verwendung als Marke oder Geschäftskennzeichen.",
+      "Identifizierbare Personen nicht beleidigend oder herabsetzend darstellen."
+    ],
+    "usage": "Illustriert ein Kochrezept in einer App; keine Nutzung als Stockfotoplattform, Einzelbildprodukt oder Markenkennzeichen. Keine identifizierbare Person oder Marke im Foto.",
+    "camera": "Canon EOS 5D Mark II",
+    "takenAt": "2011-02-16",
+    "publishedAt": "2018-11-20",
+    "sourceMetadataDimensions": [
+      5616,
+      3744
+    ],
+    "originalBytes": 1435378,
+    "localBytes": 48756,
+    "visualReview": true,
+    "aiGenerated": false
+  }
+}

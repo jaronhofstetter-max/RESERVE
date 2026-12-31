@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://www.pexels.com/photo/cooked-dish-1618929/",
+    "retrievedAt": "2026-12-31",
+    "nativeError": "HTTPError: HTTP Error 403: Forbidden",
+    "verifiedUsing": "Webwerkzeug: Originalseite und separate Lizenzseite vollständig gelesen. Relevante Tatsachen in rights-review.json."
+  },
+  {
+    "url": "https://www.pexels.com/license/",
+    "retrievedAt": "2026-12-31",
+    "nativeError": "HTTPError: HTTP Error 403: Forbidden",
+    "verifiedUsing": "Webwerkzeug: Originalseite und separate Lizenzseite vollständig gelesen. Relevante Tatsachen in rights-review.json."
+  }
+]
