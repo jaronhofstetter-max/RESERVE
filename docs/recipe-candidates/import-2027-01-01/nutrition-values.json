@@ -1,0 +1,81 @@
+{
+  "171413": {
+    "description": "Oil, olive, salad or cooking",
+    "per100g": {
+      "fat": 100,
+      "carbs": 0.0,
+      "kcal": 884,
+      "protein": 0.0,
+      "fiber": 0.0
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+    "reusedFrom": "docs/recipe-candidates/import-2026-12-29/nutrition-values.json"
+  },
+  "169230": {
+    "description": "Garlic, raw",
+    "per100g": {
+      "kcal": 149,
+      "protein": 6.36,
+      "carbs": 33.06,
+      "fat": 0.5,
+      "fiber": 2.1
+    },
+    "source": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+    "carbohydrateBasis": "total-including-fiber",
+    "reusedFrom": "docs/recipe-candidates/import-2026-12-29/nutrition-values.json"
+  },
+  "lemon-juice": {
+    "description": "Lemon juice, raw",
+    "per100g": {
+      "kcal": 22,
+      "protein": 0.4,
+      "carbs": 6.9,
+      "fat": 0.2,
+      "fiber": 0.3
+    },
+    "source": "USDA FoodData Central generic reference",
+    "carbohydrateBasis": "total-including-fiber",
+    "reusedFrom": "docs/recipe-candidates/import-2026-11-21/nutrition-values.json"
+  },
+  "coop-chickpeas": {
+    "description": "Gegarte, abgetropfte Kichererbsen; Karma Bio als Produktreferenz, keine Kaufvorgabe",
+    "source": "https://www.coop.ch/de/lebensmittel/vorraete/konserven/gemuese/bohnen-huelsenfruechte/karma-bio-kichererbsen/p/6781122",
+    "retrievedAt": "2027-01-01",
+    "carbohydrateBasis": "available",
+    "per100g": {
+      "kcal": 167,
+      "protein": 9,
+      "carbs": 23,
+      "fat": 2.9,
+      "fiber": 6.5
+    },
+    "basisEvidence": "Nährwerte pro 100 g, alternativ Portion 120 g; 240 g Abtropfgewicht, zwei Portionen pro Dose. Nicht das Bruttogewicht der Konserve verwenden.",
+    "allergenEvidence": "Referenzprodukt nennt möglichen Spurenhinweis für glutenhaltiges Getreide. Rezept verlangt keine bestimmte Marke; keine Glutenfrei-Zusage."
+  },
+  "coop-tahini": {
+    "description": "Al Wadi Bio Tahine Sesampaste als Produktreferenz, keine Kaufvorgabe",
+    "source": "https://www.coop.ch/de/lebensmittel/vorraete/brotaufstrich/salzige-brotaufstriche/al-wadi-bio-tahine-sesampaste/p/7191527",
+    "retrievedAt": "2027-01-01",
+    "carbohydrateBasis": "available",
+    "per100g": {
+      "kcal": 700,
+      "protein": 27,
+      "carbs": 10,
+      "fat": 60,
+      "fiber": 5.9
+    },
+    "allergenEvidence": "Sesam"
+  },
+  "salt": {
+    "description": "Reines Speisesalz ohne Makronährstoffe",
+    "source": "Arbeitsannahme: Salz liefert keine Energie oder Makronährstoffe",
+    "carbohydrateBasis": "available",
+    "per100g": {
+      "kcal": 0,
+      "protein": 0,
+      "carbs": 0,
+      "fat": 0,
+      "fiber": 0
+    }
+  }
+}

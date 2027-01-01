@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://www.kochwiki.org/index.php?title=Hummus&oldid=425581",
+    "file": "recipe-original.html.gz",
+    "sha256": "9e26e232e381833297e19d0f80df88a26f1800703b6f91984d8e013c360a6090",
+    "uncompressedHtmlSha256": "9a003a066e5b09f45cbc456617dc081432845e323c0e1bb4d163616023a290a4"
+  },
+  {
+    "url": "https://www.kochwiki.org/index.php?title=Hummus&action=history&limit=500",
+    "file": "recipe-history.html.gz",
+    "sha256": "32936d8a7f7778ea67cb754b647187e4b9425aa42a533b3f995b0b98ca9fbf46",
+    "uncompressedHtmlSha256": "4828dcd0cb8748e36f6fa02dfb80da2f29576646bcc777254d31789b48af8bea"
+  },
+  {
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/deed.de",
+    "file": "text-license.html.gz",
+    "sha256": "49d30758d9af43cc812a80a212a40991cfb540a1f04ff10c25a7847cb3e4ed94",
+    "uncompressedHtmlSha256": "ee300a1c7cf5568a5fb432c977e05ad9ccce902d0cda0e8b798f6a01ab4fb244"
+  },
+  {
+    "url": "https://commons.wikimedia.org/w/index.php?title=File:Hummus_1.JPG&oldid=1305201920",
+    "file": "photo-original.html.gz",
+    "sha256": "80668da907a908571b95974210ab4ab9bfafb296f3e23943076d6b6c5c937ab5",
+    "uncompressedHtmlSha256": "d843525764ae1e32c5c5b5252e0aa151318ddeca4fde74c25d9a79ff15bb9076"
+  },
+  {
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.de",
+    "file": "photo-license.html.gz",
+    "sha256": "f0b0192dd61d2f182c645829131d19c82cdd38a3c4125e3e805edee7561f6b4c",
+    "uncompressedHtmlSha256": "e0cddcf2de691a850a4c667166a0ecf2a94763384e758a999c017b90bebd75c0"
+  }
+]
