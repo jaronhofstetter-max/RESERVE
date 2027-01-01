@@ -1,0 +1,192 @@
+[
+  {
+    "id": "kochwiki-hummus-tahin",
+    "name": "Hummus mit Tahin",
+    "type": "Frühstück",
+    "diet": "Vegan",
+    "dish": "🧆",
+    "cuisine": "Arabisch",
+    "mealTimes": [
+      "Frühstück",
+      "Zwischenmahlzeit"
+    ],
+    "prepMinutes": 20,
+    "cookMinutes": 0,
+    "difficulty": "Sehr einfach",
+    "allergens": [
+      "Sesam"
+    ],
+    "tags": [
+      "Koch-Wiki",
+      "Hummus",
+      "Kichererbsen",
+      "Tahin",
+      "Brotaufstrich",
+      "Dip"
+    ],
+    "ingredients": [
+      {
+        "name": "Kichererbsen, gegart und abgetropft",
+        "amount": 120,
+        "unit": "g"
+      },
+      {
+        "name": "Tahin (Sesammus)",
+        "amount": 11.25,
+        "unit": "g"
+      },
+      {
+        "name": "Olivenöl",
+        "amount": 11.25,
+        "unit": "ml"
+      },
+      {
+        "name": "Zitronensaft",
+        "amount": 3.75,
+        "unit": "ml"
+      },
+      {
+        "name": "Knoblauch",
+        "amount": 3,
+        "unit": "g"
+      },
+      {
+        "name": "Kichererbsensud (Aquafaba)",
+        "amount": 15,
+        "unit": "ml"
+      },
+      {
+        "name": "Salz",
+        "amount": 0.5,
+        "unit": "g"
+      },
+      {
+        "name": "Schwarzer Pfeffer",
+        "amount": 0.05,
+        "unit": "g"
+      },
+      {
+        "name": "Kreuzkümmel, gemahlen",
+        "amount": 0.125,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Vorgegarte Kichererbsen aus der Dose in ein Sieb geben und den Sud in einer sauberen Schüssel auffangen. Kichererbsen abtropfen lassen und das benötigte Abtropfgewicht abwiegen. Knoblauch schälen und grob zerkleinern.",
+      "Kichererbsen, Tahin, Olivenöl, Zitronensaft und Knoblauch in den Mixer geben. Zunächst die Hälfte der angesetzten Sudmenge zufügen und bei geschlossenem Deckel pürieren. Zwischendurch ausschalten und die Masse bei stillstehendem Gerät vom Rand schieben.",
+      "Den restlichen Sud schluckweise nur so weit zugeben, bis ein cremiges, streichfähiges Püree entsteht. Die Masse soll sich verteilen lassen, aber nicht flüssig sein; sie zieht nach dem Mixen noch etwas an.",
+      "Salz, schwarzen Pfeffer und Kreuzkümmel einarbeiten und abschmecken. Als Aufstrich oder Dip servieren. Brot und zusätzliche Garnitur bei Bedarf separat planen; sie sind in den Mengen und Nährwerten nicht enthalten."
+    ],
+    "status": "approved",
+    "description": "Cremiger Kichererbsen-Sesam-Aufstrich mit Olivenöl, Zitrone und Knoblauch nach dem Koch-Wiki. Mengen und geschätzte Nährwerte pro Person, ohne Brot; Foto als Serviervorschlag.",
+    "equipment": [
+      "Standmixer oder kräftiger Mixstab mit hohem Gefäss",
+      "Küchensieb",
+      "Schüssel zum Auffangen des Suds",
+      "Küchenwaage",
+      "Messlöffel",
+      "Küchenmesser",
+      "Teigschaber"
+    ],
+    "prepNotes": [
+      "Original für vier Personen: eine grosse Dose Kichererbsen mit 800 g Bruttoinhalt und ausdrücklich 480 g Abtropfgewicht, 3 EL Tahin, 3 EL Olivenöl, 1 EL Zitronensaft und vier Knoblauchzehen. Die App zeigt eine von vier Portionen; für den vollen Ansatz auf vier Personen stellen. Entscheidend sind 480 g abgetropfte Kichererbsen, unabhängig von Anzahl oder Bruttogewicht gekaufter Dosen.",
+      "Arbeitsannahmen für den Viereransatz: 1 EL Tahin ≈ 15 g, 1 EL Öl/Zitronensaft = 15 ml; Olivenöldichte 0.91 g/ml (45 ml ≈ 40.95 g), Zitronensaft 1 ml ≈ 1 g, Knoblauchzehe ≈ 3 g essbar. Diese Umrechnungen sind keine exakten Original-Grammangaben.",
+      "Die Quelle nennt Kichererbsensud ohne Mengenangabe. Als Arbeitsmenge sind bis 60 ml pro Viereransatz angesetzt: zunächst die Hälfte zugeben und den Rest nur bei Bedarf. 2 g Salz, 0.2 g Pfeffer und 0.5 g Kreuzkümmel sind dokumentierte Arbeitsmengen aus der optionalen Würzung, keine Originalmengen. Chili und Petersilie sind weitere Originaloptionen und in dieser Fassung nicht enthalten.",
+      "Schätzwerte aus Schweizer Produktetiketten für gegarte, abgetropfte Kichererbsen und Tahin sowie dokumentierten USDA-Referenzen für Öl, Knoblauch und Zitronensaft. Die Referenzmarken sind keine Pflichtzutaten. Aquafaba und die kleinen Pfeffer-/Kreuzkümmelmengen sind nicht berechnet; zusätzliche Nährstoffbeiträge fehlen. Nährwerte gelten pro Person.",
+      "Brot, Gemüse zum Dippen, zusätzliches Öl zum Bedecken und die schwarzen Oliven auf dem Foto sind nicht in Zutaten oder Schätzwerten enthalten. Hummus ist hier ein Frühstücksaufstrich beziehungsweise Dip für eine Zwischenmahlzeit, kein vollständig zusammengestelltes Hauptgericht.",
+      "Foto als Serviervorschlag: zusätzlich mit schwarzen Oliven und ganzen Kichererbsen garniert. Genaue Fotorezeptur und Mengen sind unbekannt. Für das Foto werden keine überprüfte vegane Zusammensetzung oder Allergenfreiheit behauptet."
+    ],
+    "doneness": "Das Püree ist gleichmässig cremig und streichfähig. Es bleiben keine groben Kichererbsen- oder Knoblauchstücke zurück; die Masse läuft nicht vom Löffel.",
+    "substitutions": [
+      "Die Quelle erlaubt selbst gekochte Kichererbsen. Dann nach Packungsanleitung vollständig garen und für den Viereransatz 480 g gegarte, abgetropfte Ware abwiegen; nicht 480 g Trockenware verwenden. Garzeit, Sud und Schätzwerte ändern sich."
+    ],
+    "leftovers": "Zügig abgedeckt im Kühlschrank lagern und innerhalb von zwei Tagen verbrauchen. Zum Entnehmen einen sauberen Löffel verwenden. Grössere Mengen portionsweise einfrieren.",
+    "safety": "Enthält Sesam aus Tahin. Produktetiketten und Spurenhinweise prüfen; die verwendete Kichererbsen-Nährwertreferenz nennt mögliche Spuren glutenhaltigen Getreides. Keine Glutenfrei-Zusage. Nur gegarte Kichererbsen verwenden. Nie bei laufendem Mixer hineingreifen; vor dem Ausschaben ausschalten und vom Strom trennen.",
+    "recipeCredit": {
+      "author": "Koch-Wiki-Mitwirkende (u. a. Anka, Jozeil und Awo; vollständige Liste in der Versionsgeschichte)",
+      "provider": "Koch-Wiki",
+      "source": "https://www.kochwiki.org/index.php?title=Hummus&oldid=425581",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalServings": 4,
+      "adaptation": "Auf eine von vier Portionen umgerechnet, Anleitung neu formuliert und sichere Mixerhandhabung ergänzt. Esslöffel, Zehen, Sud und optionale Würzung mit dokumentierten Arbeitsmengen konkretisiert; Chili/Petersilie nicht gewählt. Zitronensaft aus der Zutatenliste ausdrücklich im Pürierschritt berücksichtigt. Schweizer Produktreferenzen für Schätzwerte, ohne Beilagen. Bearbeiteter Rezepttext ebenfalls CC BY-SA 3.0. Autorenhistorie: https://www.kochwiki.org/index.php?title=Hummus&action=history&limit=500"
+    },
+    "nutritionEstimate": {
+      "method": "Zutatenbasierte Referenzrechnung aus Schweizer Produktetiketten und vorhandenen USDA-Daten; Schätzung, keine Messung.",
+      "basis": "Eine von vier Originalportionen. 480 g gegarte, abgetropfte Kichererbsen im Gesamtansatz; verfügbare Kohlenhydrate. Sud und kleine Gewürzmengen ohne gesicherte Referenz nicht berechnet; zusätzliche Beiträge fehlen. Ohne Brot, Oliven und weitere Garnitur.",
+      "sources": "docs/recipe-candidates/import-2027-01-01/nutrition-values.json",
+      "ingredients": [
+        {
+          "name": "Kichererbsen, gegart und abgetropft",
+          "grams": 120,
+          "foodKey": "coop-chickpeas",
+          "excluded": false
+        },
+        {
+          "name": "Tahin (Sesammus)",
+          "grams": 11.25,
+          "foodKey": "coop-tahini",
+          "excluded": false
+        },
+        {
+          "name": "Olivenöl",
+          "grams": 10.2375,
+          "foodKey": "171413",
+          "excluded": false
+        },
+        {
+          "name": "Zitronensaft",
+          "grams": 3.75,
+          "foodKey": "lemon-juice",
+          "excluded": false
+        },
+        {
+          "name": "Knoblauch",
+          "grams": 3,
+          "foodKey": "169230",
+          "excluded": false
+        },
+        {
+          "name": "Kichererbsensud (Aquafaba)",
+          "grams": 15,
+          "foodKey": null,
+          "excluded": true
+        },
+        {
+          "name": "Salz",
+          "grams": 0.5,
+          "foodKey": "salt",
+          "excluded": false
+        },
+        {
+          "name": "Schwarzer Pfeffer",
+          "grams": 0.05,
+          "foodKey": null,
+          "excluded": true
+        },
+        {
+          "name": "Kreuzkümmel, gemahlen",
+          "grams": 0.125,
+          "foodKey": null,
+          "excluded": true
+        }
+      ]
+    },
+    "nutrition": {
+      "kcal": 374.94,
+      "protein": 14.04,
+      "carbs": 29.9,
+      "fat": 20.49,
+      "fiber": 8.54
+    },
+    "image": "assets/recipe-photos/kochwiki-hummus-tahin.webp",
+    "resilience": {
+      "power": "low",
+      "refrigeration": "required",
+      "shelfStableShare": 0.9,
+      "waterMl": 0,
+      "noCook": true,
+      "onePot": true
+    }
+  }
+]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "reviewedAt": "2026-12-31",
+  "reviewedAt": "2027-01-01",
   "photos": [
     {
       "recipeId": "poulet-reis-bowl",
@@ -1588,6 +1588,23 @@
       "reviewedAt": "2026-12-31",
       "originalPhotoUrl": "https://images.pexels.com/photos/1618929/pexels-photo-1618929.jpeg",
       "originalPhotoSha256": "45e3e0894c4fd0b56ac59af44663c11a90df84726706aad5482412b9dbf412e9"
+    },
+    {
+      "recipeId": "kochwiki-hummus-tahin",
+      "path": "assets/recipe-photos/kochwiki-hummus-tahin.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Hummus_1.JPG",
+      "author": "Miansari66",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "kind": "photograph",
+      "servingSuggestion": true,
+      "title": "Hummus 1",
+      "provider": "Wikimedia Commons",
+      "adaptation": "Proportional von 2816 × 2112 auf 700 × 525 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Kein Beschnitt oder Austausch von Zutaten. Die Bilddatei bleibt unter CC0 1.0 frei nutzbar.",
+      "review": "Serviervorschlag: Hummus mit ganzen Kichererbsen und schwarzen Oliven garniert. Oliven gehören nicht zum RESERVE-Rezept; dort werden die Kichererbsen püriert. Genaue Rezeptur, zusätzliche Zutaten und Mengen der Foto-Variante sind unbekannt. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept; keine geprüfte Allergenfreiheit der Foto-Variante behauptet.",
+      "reviewedAt": "2027-01-01",
+      "originalPhotoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Hummus_1.JPG",
+      "originalPhotoSha256": "40e9690d4cb482bc2eeb2b826520a1b7c689037c23c60ca9ead75750bc3cd9e2"
     }
   ]
 }

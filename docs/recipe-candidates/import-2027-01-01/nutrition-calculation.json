@@ -1,0 +1,165 @@
+{
+  "servings": 4,
+  "formula": "Gramm je Gesamtansatz / 4 / 100 × Referenz je 100 g. Schweizer Etikett-Kohlenhydrate unverändert; bei USDA-Gesamtkohlenhydraten Ballaststoffe abziehen.",
+  "rows": [
+    {
+      "name": "Kichererbsen, gegart und abgetropft",
+      "batchAmount": 480,
+      "unit": "g",
+      "batchGrams": 480,
+      "portionGrams": 120.0,
+      "foodKey": "coop-chickpeas",
+      "excluded": false,
+      "contributionPerPortion": {
+        "kcal": 200.4,
+        "protein": 10.799999999999999,
+        "carbs": 27.599999999999998,
+        "fat": 3.48,
+        "fiber": 7.8
+      }
+    },
+    {
+      "name": "Tahin (Sesammus)",
+      "batchAmount": 45,
+      "unit": "g",
+      "batchGrams": 45,
+      "portionGrams": 11.25,
+      "foodKey": "coop-tahini",
+      "excluded": false,
+      "contributionPerPortion": {
+        "kcal": 78.75,
+        "protein": 3.0375,
+        "carbs": 1.125,
+        "fat": 6.75,
+        "fiber": 0.6637500000000001
+      }
+    },
+    {
+      "name": "Olivenöl",
+      "batchAmount": 45,
+      "unit": "ml",
+      "batchGrams": 40.95,
+      "portionGrams": 10.2375,
+      "foodKey": "171413",
+      "excluded": false,
+      "contributionPerPortion": {
+        "kcal": 90.49950000000001,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 10.2375,
+        "fiber": 0.0
+      }
+    },
+    {
+      "name": "Zitronensaft",
+      "batchAmount": 15,
+      "unit": "ml",
+      "batchGrams": 15,
+      "portionGrams": 3.75,
+      "foodKey": "lemon-juice",
+      "excluded": false,
+      "contributionPerPortion": {
+        "kcal": 0.825,
+        "protein": 0.015,
+        "carbs": 0.2475,
+        "fat": 0.0075,
+        "fiber": 0.01125
+      }
+    },
+    {
+      "name": "Knoblauch",
+      "batchAmount": 12,
+      "unit": "g",
+      "batchGrams": 12,
+      "portionGrams": 3.0,
+      "foodKey": "169230",
+      "excluded": false,
+      "contributionPerPortion": {
+        "kcal": 4.47,
+        "protein": 0.1908,
+        "carbs": 0.9288,
+        "fat": 0.015,
+        "fiber": 0.063
+      }
+    },
+    {
+      "name": "Kichererbsensud (Aquafaba)",
+      "batchAmount": 60,
+      "unit": "ml",
+      "batchGrams": 60,
+      "portionGrams": 15.0,
+      "foodKey": null,
+      "excluded": true,
+      "contributionPerPortion": {
+        "kcal": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 0,
+        "fiber": 0
+      }
+    },
+    {
+      "name": "Salz",
+      "batchAmount": 2,
+      "unit": "g",
+      "batchGrams": 2,
+      "portionGrams": 0.5,
+      "foodKey": "salt",
+      "excluded": false,
+      "contributionPerPortion": {
+        "kcal": 0.0,
+        "protein": 0.0,
+        "carbs": 0.0,
+        "fat": 0.0,
+        "fiber": 0.0
+      }
+    },
+    {
+      "name": "Schwarzer Pfeffer",
+      "batchAmount": 0.2,
+      "unit": "g",
+      "batchGrams": 0.2,
+      "portionGrams": 0.05,
+      "foodKey": null,
+      "excluded": true,
+      "contributionPerPortion": {
+        "kcal": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 0,
+        "fiber": 0
+      }
+    },
+    {
+      "name": "Kreuzkümmel, gemahlen",
+      "batchAmount": 0.5,
+      "unit": "g",
+      "batchGrams": 0.5,
+      "portionGrams": 0.125,
+      "foodKey": null,
+      "excluded": true,
+      "contributionPerPortion": {
+        "kcal": 0,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 0,
+        "fiber": 0
+      }
+    }
+  ],
+  "unroundedPerPortion": {
+    "kcal": 374.9445,
+    "protein": 14.043299999999999,
+    "carbs": 29.901299999999996,
+    "fat": 20.490000000000002,
+    "fiber": 8.538
+  },
+  "roundedPerPortion": {
+    "kcal": 374.94,
+    "protein": 14.04,
+    "carbs": 29.9,
+    "fat": 20.49,
+    "fiber": 8.54
+  },
+  "limitations": "Aquafaba, Pfeffer und Kreuzkümmel mangels gesicherter produktspezifischer Referenz nicht berechnet; deren zusätzliche Beiträge fehlen, sie werden nicht als nährstofffrei behauptet. Alle Angaben sind Schätzungen, keine Messwerte. Produktschwankungen, Gewichtsverluste im Mixer, zusätzliche Garnitur und Brot nicht modelliert."
+}
