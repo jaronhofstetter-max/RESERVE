@@ -1,0 +1,49 @@
+{
+  "reviewedAt": "2027-01-02",
+  "recipe": {
+    "id": "tofu-brokkoli-pfanne",
+    "source": "https://github.com/jaronhofstetter-max/RESERVE/blob/cef897283911a38af906610235b1b1f71386d13c/data/quality-batch-04.json",
+    "externalTextImported": false,
+    "licenseConclusion": "Bestehender RESERVE-Rezepttext; keine neue Textlizenz aus der Fotolizenz abgeleitet.",
+    "portionBasis": 1,
+    "ingredientsStepsAllergensNutritionUnchanged": true
+  },
+  "photo": {
+    "recipeId": "tofu-brokkoli-pfanne",
+    "path": "assets/recipe-photos/tofu-brokkoli-pfanne.webp",
+    "source": "https://www.pexels.com/photo/vegan-curry-tofu-with-rice-and-broccoli-dish-37303310/",
+    "author": "Tharun Thejas",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "kind": "photograph",
+    "servingSuggestion": true,
+    "title": "Vegan Curry Tofu with Rice and Broccoli Dish",
+    "provider": "Pexels",
+    "adaptation": "Proportional von 3000 × 4000 auf 525 × 700 Pixel verkleinert, Metadaten entfernt und als WebP komprimiert. Kein Beschnitt oder Austausch von Zutaten.",
+    "review": "Serviervorschlag: gebratene Tofuscheiben mit Brokkoli, Reis mit zusätzlichem Mais und einer curryfarbenen Gemüsesauce. Mais und Sauce gehören nicht zum RESERVE-Rezept, das Tofuwürfel verwendet; dessen Karotten sind nicht eindeutig erkennbar. Saucenzutaten, Garfette, Würzung und genaue Mengen sind unbekannt. Die Quelle bezeichnet das Fotogericht als vegan; eine geprüfte Zutatenliste oder Allergenfreiheit ist damit nicht belegt. Zutaten, Allergene und Nährwerte gelten ausschliesslich für das App-Rezept.",
+    "reviewedAt": "2027-01-02",
+    "originalPhotoUrl": "https://images.pexels.com/photos/37303310/pexels-photo-37303310.jpeg",
+    "originalPhotoSha256": "45cdff3b26eb8b6f5e3ba445c9638e0253bcb6b7b47f8e272bcd2fbead0ea939",
+    "commercialAppUse": true,
+    "adaptationPermitted": true,
+    "attributionRequired": false,
+    "shareAlikeRequired": false,
+    "voluntaryCredit": true,
+    "restrictions": [
+      "Kein unveränderter Einzelverkauf als Bildprodukt.",
+      "Keine Weiterverbreitung auf Stockfoto- oder Wallpaper-Plattformen.",
+      "Keine irreführende Empfehlung durch abgebildete Personen oder Marken.",
+      "Keine Nutzung als Marke oder Geschäftskennzeichen.",
+      "Identifizierbare Menschen nicht beleidigend oder herabsetzend darstellen."
+    ],
+    "usage": "Illustration eines Kochrezepts in einer App; kein Stockdienst oder Einzelbildverkauf. Keine identifizierbare Person oder Marke im Bild.",
+    "cameraEvidence": "Original-Einzelbildseite nennt SM-G998B, ISO 800, 1/17 Sekunde und Software G998BXXU9FWL3. Der heruntergeladene Plattform-JPEG enthält lediglich die normale Ausrichtung; kein eigener Kameradatum-Nachweis aus dessen EXIF behauptet.",
+    "publicationDate": "2026-04-28",
+    "captureDate": "Nicht auf der Einzelbildseite ausgewiesen; nicht mit Veröffentlichungsdatum gleichgesetzt.",
+    "originalBytes": 2157012,
+    "localBytes": 84392,
+    "visualReview": true,
+    "aiGenerated": false,
+    "authenticityBasis": "Als Fotografie auf der Einzelbildseite mit plausiblen Kameraangaben geführt; eigene Sichtprüfung zeigt konsistente Kameraaufnahme. Kein als KI-generiert gekennzeichnetes Bild, keine Bildgenerierung verwendet."
+  }
+}

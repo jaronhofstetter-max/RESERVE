@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://www.pexels.com/photo/vegan-curry-tofu-with-rice-and-broccoli-dish-37303310/",
+    "reviewedAt": "2027-01-02",
+    "access": "Originalseite im Webwerkzeug gelesen",
+    "evidenceFile": "rights-review.json",
+    "facts": "Tharun Thejas; 3000 × 4000; Veröffentlichung 28.04.2026; Kameramodell SM-G998B; Link zur Pexels-Lizenz.",
+    "originalPhotoUrl": "https://images.pexels.com/photos/37303310/pexels-photo-37303310.jpeg",
+    "originalPhotoSha256": "45cdff3b26eb8b6f5e3ba445c9638e0253bcb6b7b47f8e272bcd2fbead0ea939"
+  },
+  {
+    "url": "https://www.pexels.com/license/",
+    "reviewedAt": "2027-01-02",
+    "access": "Separate Original-Lizenzseite im Webwerkzeug gelesen",
+    "evidenceFile": "license-evidence.txt"
+  }
+]
